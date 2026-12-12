@@ -7,6 +7,8 @@ It's meant to do an environment discovery of your codebase, do a static code che
 
 CDAS runs as a local Model Context Protocol (MCP) server. Your AI client starts it on the machine that can see the project files. You work from the client's chat instead of launching a separate CDAS window.
 
+This is my answer to the AI-DLC. While it may not have the performance efficiency of an 11 model agentic AI checkout, it should do everything you need it to do so you can verify your code and carry on with confidence.
+
 ## Get started
 
 1. Download or clone this repository. Open a terminal in the folder containing `package.json`.
