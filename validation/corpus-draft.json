@@ -1,0 +1,4599 @@
+{
+  "schema": "cdas.validation.corpus.draft.v1",
+  "status": "candidate_only",
+  "notice": "Declarations are not independent reference execution results. Eligibility and procedures remain unverified.",
+  "repositories": [
+    {
+      "family": "python",
+      "repository": "pallets/flask",
+      "url": "https://github.com/pallets/flask.git",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.11",
+          "dependencies": [
+            "blinker>=1.9.0",
+            "click>=8.1.3",
+            "itsdangerous>=2.2.0",
+            "jinja2>=3.1.2",
+            "markupsafe>=2.1.1",
+            "werkzeug>=3.1.0"
+          ],
+          "optional-dependencies": {
+            "async": [
+              "asgiref>=3.2"
+            ],
+            "dotenv": [
+              "python-dotenv"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "pallets/flask",
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "status": "collected",
+          "source": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/README.md",
+          "path": "pallets__flask.readme",
+          "bytes": 1639
+        },
+        {
+          "repository": "pallets/flask",
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pallets/flask/49943b5a94413a530761350f04e896f76e8d620e/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pallets__flask__pyproject.toml",
+          "bytes": 6424,
+          "sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pallets__flask__pyproject.toml"
+        },
+        {
+          "repository": "pallets/flask",
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/pallets/flask/49943b5a94413a530761350f04e896f76e8d620e/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/flask",
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/pallets/flask/49943b5a94413a530761350f04e896f76e8d620e/tox.ini",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/flask",
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/pallets/flask/49943b5a94413a530761350f04e896f76e8d620e/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/flask",
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/pallets/flask/49943b5a94413a530761350f04e896f76e8d620e/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "pallets/click",
+      "url": "https://github.com/pallets/click.git",
+      "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.11"
+        }
+      },
+      "evidence": [
+        {
+          "repository": "pallets/click",
+          "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+          "status": "collected",
+          "source": "https://github.com/pallets/click/blob/656c391b60c93f2cb052967f7e9c66a8d678900d/README.md",
+          "path": "pallets__click.readme",
+          "bytes": 1778
+        },
+        {
+          "repository": "pallets/click",
+          "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pallets__click__pyproject.toml",
+          "bytes": 5324,
+          "sha256": "28a3fbc2c4daa98084433780790c2b0223eb95593036c0a41784eaefa5370a30",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pallets__click__pyproject.toml"
+        },
+        {
+          "repository": "pallets/click",
+          "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/click",
+          "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/tox.ini",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/click",
+          "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/click",
+          "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "pallets/jinja",
+      "url": "https://github.com/pallets/jinja.git",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.10",
+          "dependencies": [
+            "MarkupSafe>=3.0"
+          ],
+          "optional-dependencies": {
+            "i18n": [
+              "Babel>=2.17"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "pallets/jinja",
+          "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+          "status": "collected",
+          "source": "https://github.com/pallets/jinja/blob/5ef70112a1ff19c05324ff889dd30405b1002044/README.md",
+          "path": "pallets__jinja.readme",
+          "bytes": 1965
+        },
+        {
+          "repository": "pallets/jinja",
+          "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pallets/jinja/5ef70112a1ff19c05324ff889dd30405b1002044/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pallets__jinja__pyproject.toml",
+          "bytes": 4567,
+          "sha256": "b62064bf51527e22712e9b307c6948ce7261ef9cca65d7d7e5c0e0996630dcb3",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pallets__jinja__pyproject.toml"
+        },
+        {
+          "repository": "pallets/jinja",
+          "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/pallets/jinja/5ef70112a1ff19c05324ff889dd30405b1002044/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/jinja",
+          "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/pallets/jinja/5ef70112a1ff19c05324ff889dd30405b1002044/tox.ini",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/jinja",
+          "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/pallets/jinja/5ef70112a1ff19c05324ff889dd30405b1002044/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/jinja",
+          "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/pallets/jinja/5ef70112a1ff19c05324ff889dd30405b1002044/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "pallets/werkzeug",
+      "url": "https://github.com/pallets/werkzeug.git",
+      "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.11",
+          "dependencies": [
+            "markupsafe>=3.0.3"
+          ],
+          "optional-dependencies": {
+            "watchdog": [
+              "watchdog>=7"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "pallets/werkzeug",
+          "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+          "status": "collected",
+          "source": "https://github.com/pallets/werkzeug/blob/0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f/README.md",
+          "path": "pallets__werkzeug.readme",
+          "bytes": 2753
+        },
+        {
+          "repository": "pallets/werkzeug",
+          "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pallets/werkzeug/0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pallets__werkzeug__pyproject.toml",
+          "bytes": 5409,
+          "sha256": "034eea464e7de4832889cd6268030f576097ad969387b988a40fe9a0be17c56d",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pallets__werkzeug__pyproject.toml"
+        },
+        {
+          "repository": "pallets/werkzeug",
+          "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/pallets/werkzeug/0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/werkzeug",
+          "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/pallets/werkzeug/0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f/tox.ini",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/werkzeug",
+          "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/pallets/werkzeug/0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pallets/werkzeug",
+          "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/pallets/werkzeug/0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "psf/requests",
+      "url": "https://github.com/psf/requests.git",
+      "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.10",
+          "dependencies": [
+            "charset_normalizer>=2,<4",
+            "idna>=2.5,<4",
+            "urllib3>=1.26,<3",
+            "certifi>=2023.5.7"
+          ],
+          "optional-dependencies": {
+            "security": [],
+            "socks": [
+              "PySocks>=1.5.6, !=1.5.7"
+            ],
+            "use_chardet_on_py3": [
+              "chardet>=3.0.2,<8"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "psf/requests",
+          "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+          "status": "collected",
+          "source": "https://github.com/psf/requests/blob/76dfda3dbbe33933fa68700320ad889a3b97aa6a/README.md",
+          "path": "psf__requests.readme",
+          "bytes": 2906
+        },
+        {
+          "repository": "psf/requests",
+          "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/psf/requests/76dfda3dbbe33933fa68700320ad889a3b97aa6a/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "psf__requests__pyproject.toml",
+          "bytes": 3404,
+          "sha256": "345f26b9f691435e39d0eb6f7f4150a390f43175b22f8d61ac95e7f2827f0a77",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\psf__requests__pyproject.toml"
+        },
+        {
+          "repository": "psf/requests",
+          "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/psf/requests/76dfda3dbbe33933fa68700320ad889a3b97aa6a/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "psf/requests",
+          "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/psf/requests/76dfda3dbbe33933fa68700320ad889a3b97aa6a/tox.ini",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "psf__requests__tox.ini",
+          "bytes": 285,
+          "sha256": "65aeb46c94fc5723a9764bb029fdb448539658fe47d3a39550a829b2383804fd",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\psf__requests__tox.ini"
+        },
+        {
+          "repository": "psf/requests",
+          "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/psf/requests/76dfda3dbbe33933fa68700320ad889a3b97aa6a/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "psf/requests",
+          "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/psf/requests/76dfda3dbbe33933fa68700320ad889a3b97aa6a/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "encode/httpx",
+      "url": "https://github.com/encode/httpx.git",
+      "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.10",
+          "dependencies": [
+            "certifi",
+            "httpcore==1.*",
+            "anyio",
+            "idna"
+          ],
+          "optional-dependencies": {
+            "brotli": [
+              "brotli; platform_python_implementation == 'CPython'",
+              "brotlicffi; platform_python_implementation != 'CPython'"
+            ],
+            "cli": [
+              "click==8.*",
+              "pygments==2.*",
+              "rich>=10,<15"
+            ],
+            "http2": [
+              "h2>=3,<5"
+            ],
+            "socks": [
+              "socksio==1.*"
+            ],
+            "zstd": [
+              "zstandard>=0.18.0"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "encode/httpx",
+          "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+          "status": "collected",
+          "source": "https://github.com/encode/httpx/blob/e347fb5e93b91f7cf63a575f595f33db8d90fe20/README.md",
+          "path": "encode__httpx.readme",
+          "bytes": 4944
+        },
+        {
+          "repository": "encode/httpx",
+          "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/encode/httpx/e347fb5e93b91f7cf63a575f595f33db8d90fe20/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "encode__httpx__pyproject.toml",
+          "bytes": 3801,
+          "sha256": "6879a987747f1d03a2e437ca5cc5111c909bd513db6471dd4dd8f4db8586edfe",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\encode__httpx__pyproject.toml"
+        },
+        {
+          "repository": "encode/httpx",
+          "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/encode/httpx/e347fb5e93b91f7cf63a575f595f33db8d90fe20/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "encode/httpx",
+          "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/encode/httpx/e347fb5e93b91f7cf63a575f595f33db8d90fe20/tox.ini",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "encode/httpx",
+          "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/encode/httpx/e347fb5e93b91f7cf63a575f595f33db8d90fe20/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "encode/httpx",
+          "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/encode/httpx/e347fb5e93b91f7cf63a575f595f33db8d90fe20/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "pytest-dev/pytest",
+      "url": "https://github.com/pytest-dev/pytest.git",
+      "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.10",
+          "dependencies": [
+            "colorama>=0.4; sys_platform=='win32'",
+            "exceptiongroup>=1; python_version<'3.11'",
+            "iniconfig>=2",
+            "packaging>=24",
+            "pluggy>=1.6,<2",
+            "pygments>=2.15",
+            "tomli>=2; python_version<'3.11'"
+          ],
+          "optional-dependencies": {
+            "dev": [
+              "argcomplete",
+              "asynctest; python_version<'3.11'",
+              "attrs>=23.1",
+              "coverage>=7.5",
+              "hypothesis>=6.75",
+              "mock",
+              "numpy>=1.26",
+              "pexpect>=4.9",
+              "pytest-xdist>=3.5",
+              "pyyaml",
+              "requests",
+              "setuptools",
+              "xmlschema"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "pytest-dev/pytest",
+          "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+          "status": "collected",
+          "source": "https://github.com/pytest-dev/pytest/blob/29fb1dbcbb1355b15a60022a5670f3c8620789f8/README.rst",
+          "path": "pytest-dev__pytest.readme",
+          "bytes": 5454
+        },
+        {
+          "repository": "pytest-dev/pytest",
+          "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/29fb1dbcbb1355b15a60022a5670f3c8620789f8/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pytest-dev__pytest__pyproject.toml",
+          "bytes": 23524,
+          "sha256": "92d3bdca9684cca5f3eb87f8a2d5d8a972ba697bdb8bd542b93e34d8b24f5b53",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pytest-dev__pytest__pyproject.toml"
+        },
+        {
+          "repository": "pytest-dev/pytest",
+          "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/29fb1dbcbb1355b15a60022a5670f3c8620789f8/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pytest-dev/pytest",
+          "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/29fb1dbcbb1355b15a60022a5670f3c8620789f8/tox.ini",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pytest-dev__pytest__tox.ini",
+          "bytes": 7704,
+          "sha256": "ab08f9444e70fd87f1502d21b9f518a9059fcce6f93b0f1b3ebb1586abe69250",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pytest-dev__pytest__tox.ini"
+        },
+        {
+          "repository": "pytest-dev/pytest",
+          "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/29fb1dbcbb1355b15a60022a5670f3c8620789f8/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pytest-dev/pytest",
+          "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/29fb1dbcbb1355b15a60022a5670f3c8620789f8/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic.git",
+      "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.11",
+          "dependencies": [
+            "typing-extensions>=4.16.0",
+            "annotated-types>=0.6.0",
+            "pydantic-core==2.50.0",
+            "typing-inspection>=0.4.4"
+          ],
+          "optional-dependencies": {
+            "email": [
+              "email-validator>=2.0.0"
+            ],
+            "timezone": [
+              "tzdata; platform_system == \"Windows\""
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "pydantic/pydantic",
+          "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+          "status": "collected",
+          "source": "https://github.com/pydantic/pydantic/blob/5f7bc4174d0e053fc896eea3354e770583961d99/README.md",
+          "path": "pydantic__pydantic.readme",
+          "bytes": 3593
+        },
+        {
+          "repository": "pydantic/pydantic",
+          "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic/5f7bc4174d0e053fc896eea3354e770583961d99/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pydantic__pydantic__pyproject.toml",
+          "bytes": 9209,
+          "sha256": "48115a23734a5857699ee23d1ebe8bdee7a4e979bafd488df54c8f110d04214d",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pydantic__pydantic__pyproject.toml"
+        },
+        {
+          "repository": "pydantic/pydantic",
+          "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic/5f7bc4174d0e053fc896eea3354e770583961d99/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pydantic/pydantic",
+          "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic/5f7bc4174d0e053fc896eea3354e770583961d99/tox.ini",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pydantic/pydantic",
+          "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic/5f7bc4174d0e053fc896eea3354e770583961d99/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pydantic/pydantic",
+          "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic/5f7bc4174d0e053fc896eea3354e770583961d99/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pydantic__pydantic__CONTRIBUTING.md",
+          "bytes": 20,
+          "sha256": "419d79ae7d440d49b3fa5fa7739f5f3a359e3ca42c3fa942e5604ae3474eb35b",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pydantic__pydantic__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "tiangolo/fastapi",
+      "url": "https://github.com/tiangolo/fastapi.git",
+      "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.11",
+          "dependencies": [
+            "starlette>=1.6.0",
+            "anyio>=4.1.0",
+            "pydantic>=2.9.0",
+            "typing-extensions>=4.8.0",
+            "typing-inspection>=0.4.2",
+            "annotated-doc>=0.0.2",
+            "opentelemetry-api>=1.44.0"
+          ],
+          "optional-dependencies": {
+            "opentelemetry": [
+              "opentelemetry-sdk>=1.44.0",
+              "opentelemetry-exporter-otlp-proto-http>=1.44.0"
+            ],
+            "standard": [
+              "opentelemetry-sdk>=1.44.0",
+              "opentelemetry-exporter-otlp-proto-http>=1.44.0",
+              "fastapi-cli[standard] >=0.0.32",
+              "fastar >= 0.9.0",
+              "httpx >=0.23.0,<1.0.0",
+              "httpx2 >=2.0.0",
+              "jinja2 >=3.1.5",
+              "python-multipart >=0.0.18",
+              "email-validator >=2.0.0",
+              "uvicorn[standard] >=0.12.0",
+              "pydantic-settings >=2.0.0",
+              "pydantic-extra-types >=2.0.0"
+            ],
+            "standard-no-fastapi-cloud-cli": [
+              "opentelemetry-sdk>=1.44.0",
+              "opentelemetry-exporter-otlp-proto-http>=1.44.0",
+              "fastapi-cli[standard-no-fastapi-cloud-cli] >=0.0.32",
+              "httpx >=0.23.0,<1.0.0",
+              "httpx2 >=2.0.0",
+              "jinja2 >=3.1.5",
+              "python-multipart >=0.0.18",
+              "email-validator >=2.0.0",
+              "uvicorn[standard] >=0.12.0",
+              "pydantic-settings >=2.0.0",
+              "pydantic-extra-types >=2.0.0"
+            ],
+            "all": [
+              "opentelemetry-sdk>=1.44.0",
+              "opentelemetry-exporter-otlp-proto-http>=1.44.0",
+              "fastapi-cli[standard] >=0.0.32",
+              "httpx >=0.23.0,<1.0.0",
+              "httpx2 >=2.0.0",
+              "jinja2 >=3.1.5",
+              "python-multipart >=0.0.18",
+              "itsdangerous >=1.1.0",
+              "pyyaml >=5.3.1",
+              "email-validator >=2.0.0",
+              "uvicorn[standard] >=0.12.0",
+              "pydantic-settings >=2.0.0",
+              "pydantic-extra-types >=2.0.0"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "tiangolo/fastapi",
+          "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+          "status": "unavailable",
+          "error": "'content'",
+          "source": "https://api.github.com/repos/tiangolo/fastapi/readme?ref=91a970723a78d4d7fc0ec91f67a143c5eb61a616"
+        },
+        {
+          "repository": "tiangolo/fastapi",
+          "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/tiangolo/fastapi/91a970723a78d4d7fc0ec91f67a143c5eb61a616/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "tiangolo__fastapi__pyproject.toml",
+          "bytes": 12549,
+          "sha256": "bccfb900186bd2e7f8825c696e979d1d1c22a04180977e382f70bb5db6231bd0",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\tiangolo__fastapi__pyproject.toml"
+        },
+        {
+          "repository": "tiangolo/fastapi",
+          "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/tiangolo/fastapi/91a970723a78d4d7fc0ec91f67a143c5eb61a616/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "tiangolo/fastapi",
+          "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/tiangolo/fastapi/91a970723a78d4d7fc0ec91f67a143c5eb61a616/tox.ini",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "tiangolo/fastapi",
+          "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/tiangolo/fastapi/91a970723a78d4d7fc0ec91f67a143c5eb61a616/.python-version",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "tiangolo__fastapi__.python-version",
+          "bytes": 5,
+          "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\tiangolo__fastapi__.python-version"
+        },
+        {
+          "repository": "tiangolo/fastapi",
+          "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/tiangolo/fastapi/91a970723a78d4d7fc0ec91f67a143c5eb61a616/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "django/django",
+      "url": "https://github.com/django/django.git",
+      "commit": "27c5302811c4141416842c28ab675a35681187b4",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">= 3.12",
+          "dependencies": [
+            "asgiref>=3.13",
+            "sqlparse>=0.5.0",
+            "tzdata; sys_platform == 'win32'"
+          ],
+          "optional-dependencies": {
+            "argon2": [
+              "argon2-cffi>=23.1.0"
+            ],
+            "bcrypt": [
+              "bcrypt>=4.1.1"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "django/django",
+          "commit": "27c5302811c4141416842c28ab675a35681187b4",
+          "status": "collected",
+          "source": "https://github.com/django/django/blob/27c5302811c4141416842c28ab675a35681187b4/README.rst",
+          "path": "django__django.readme",
+          "bytes": 2179
+        },
+        {
+          "repository": "django/django",
+          "commit": "27c5302811c4141416842c28ab675a35681187b4",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/django/django/27c5302811c4141416842c28ab675a35681187b4/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "django__django__pyproject.toml",
+          "bytes": 2336,
+          "sha256": "20caecb516eb66319d9da758b4ce054eccd015852ca1c3ad4132c892badd4041",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\django__django__pyproject.toml"
+        },
+        {
+          "repository": "django/django",
+          "commit": "27c5302811c4141416842c28ab675a35681187b4",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/django/django/27c5302811c4141416842c28ab675a35681187b4/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "django/django",
+          "commit": "27c5302811c4141416842c28ab675a35681187b4",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/django/django/27c5302811c4141416842c28ab675a35681187b4/tox.ini",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "django__django__tox.ini",
+          "bytes": 2576,
+          "sha256": "f0fd5ef8294fc2728f3752aceb8b3f577053e8f33a778479624850c68d1f7706",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\django__django__tox.ini"
+        },
+        {
+          "repository": "django/django",
+          "commit": "27c5302811c4141416842c28ab675a35681187b4",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/django/django/27c5302811c4141416842c28ab675a35681187b4/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "django/django",
+          "commit": "27c5302811c4141416842c28ab675a35681187b4",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/django/django/27c5302811c4141416842c28ab675a35681187b4/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "psf/black",
+      "url": "https://github.com/psf/black.git",
+      "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.11",
+          "dependencies": [
+            "click>=8.0.0",
+            "mypy-extensions>=0.4.3",
+            "packaging>=22.0",
+            "pathspec>=1.0.0",
+            "platformdirs>=2",
+            "pytokens~=0.4.0"
+          ],
+          "optional-dependencies": {
+            "colorama": [
+              "colorama>=0.4.3"
+            ],
+            "uvloop": [
+              "uvloop>=0.15.2; sys_platform != 'win32'",
+              "winloop>=0.5.0; sys_platform == 'win32'"
+            ],
+            "d": [
+              "aiohttp>=3.10"
+            ],
+            "jupyter": [
+              "ipython>=7.8.0",
+              "tokenize-rt>=3.2.0"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "psf/black",
+          "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+          "status": "collected",
+          "source": "https://github.com/psf/black/blob/6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1/README.md",
+          "path": "psf__black.readme",
+          "bytes": 9879
+        },
+        {
+          "repository": "psf/black",
+          "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/psf/black/6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "psf__black__pyproject.toml",
+          "bytes": 7543,
+          "sha256": "bc11afd4ba3dd699f2d1420e7027db74d3e9e645ff84b8e243a85d351d449cd4",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\psf__black__pyproject.toml"
+        },
+        {
+          "repository": "psf/black",
+          "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/psf/black/6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "psf/black",
+          "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/psf/black/6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1/tox.ini",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "psf__black__tox.ini",
+          "bytes": 1706,
+          "sha256": "22e327e64a2ecd6644b0aa98dbf9d5a9fd734f37cfc8e49cb53a575a65838c98",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\psf__black__tox.ini"
+        },
+        {
+          "repository": "psf/black",
+          "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/psf/black/6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "psf/black",
+          "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/psf/black/6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "psf__black__CONTRIBUTING.md",
+          "bytes": 519,
+          "sha256": "68ec734e3b4fde5e74aed1f0c9df624ffc612f23affdc2b2fdfdabc86ec044a0",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\psf__black__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "python-attrs/attrs",
+      "url": "https://github.com/python-attrs/attrs.git",
+      "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.10",
+          "dependencies": []
+        }
+      },
+      "evidence": [
+        {
+          "repository": "python-attrs/attrs",
+          "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+          "status": "collected",
+          "source": "https://github.com/python-attrs/attrs/blob/024bf0140284fa1c8134d3b0e2d950438c54ee4a/README.md",
+          "path": "python-attrs__attrs.readme",
+          "bytes": 6638
+        },
+        {
+          "repository": "python-attrs/attrs",
+          "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/python-attrs/attrs/024bf0140284fa1c8134d3b0e2d950438c54ee4a/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "python-attrs__attrs__pyproject.toml",
+          "bytes": 9848,
+          "sha256": "5d6bfc184b0b1334cf304f49246491e88b7fc2af38c023067a2c907bbabc523d",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\python-attrs__attrs__pyproject.toml"
+        },
+        {
+          "repository": "python-attrs/attrs",
+          "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/python-attrs/attrs/024bf0140284fa1c8134d3b0e2d950438c54ee4a/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "python-attrs/attrs",
+          "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/python-attrs/attrs/024bf0140284fa1c8134d3b0e2d950438c54ee4a/tox.ini",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "python-attrs__attrs__tox.ini",
+          "bytes": 4280,
+          "sha256": "bdd35b0a4771c137c7c215617d130a11e51be96d64cea58b6e32acde9ab6d730",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\python-attrs__attrs__tox.ini"
+        },
+        {
+          "repository": "python-attrs/attrs",
+          "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/python-attrs/attrs/024bf0140284fa1c8134d3b0e2d950438c54ee4a/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "python-attrs/attrs",
+          "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/python-attrs/attrs/024bf0140284fa1c8134d3b0e2d950438c54ee4a/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "python",
+      "repository": "pypa/packaging",
+      "url": "https://github.com/pypa/packaging.git",
+      "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "python": {
+          "requires-python": ">=3.10",
+          "dependencies": []
+        }
+      },
+      "evidence": [
+        {
+          "repository": "pypa/packaging",
+          "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+          "status": "collected",
+          "source": "https://github.com/pypa/packaging/blob/425291b989abca4e01e429e6ff08c8cc378b6a66/README.rst",
+          "path": "pypa__packaging.readme",
+          "bytes": 2257
+        },
+        {
+          "repository": "pypa/packaging",
+          "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pypa/packaging/425291b989abca4e01e429e6ff08c8cc378b6a66/pyproject.toml",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "pypa__packaging__pyproject.toml",
+          "bytes": 5218,
+          "sha256": "ab5af2143f09deb799107957c233c15313d116ec21ae6bc3ab8bd1c40d7159e7",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\pypa__packaging__pyproject.toml"
+        },
+        {
+          "repository": "pypa/packaging",
+          "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+          "file": "setup.cfg",
+          "url": "https://raw.githubusercontent.com/pypa/packaging/425291b989abca4e01e429e6ff08c8cc378b6a66/setup.cfg",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pypa/packaging",
+          "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+          "file": "tox.ini",
+          "url": "https://raw.githubusercontent.com/pypa/packaging/425291b989abca4e01e429e6ff08c8cc378b6a66/tox.ini",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pypa/packaging",
+          "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+          "file": ".python-version",
+          "url": "https://raw.githubusercontent.com/pypa/packaging/425291b989abca4e01e429e6ff08c8cc378b6a66/.python-version",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "pypa/packaging",
+          "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/pypa/packaging/425291b989abca4e01e429e6ff08c8cc378b6a66/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "expressjs/express",
+      "url": "https://github.com/expressjs/express.git",
+      "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "engines": {
+            "node": ">= 18"
+          },
+          "scripts": {
+            "lint": "eslint .",
+            "lint:fix": "eslint . --fix",
+            "test": "mocha --require test/support/env --reporter spec --check-leaks test/ test/acceptance/",
+            "test-ci": "nyc --exclude examples --exclude test --exclude benchmarks --reporter=lcovonly --reporter=text npm test",
+            "test-cov": "nyc --exclude examples --exclude test --exclude benchmarks --reporter=html --reporter=text npm test",
+            "test-tap": "mocha --require test/support/env --reporter tap --check-leaks test/ test/acceptance/"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "expressjs/express",
+          "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+          "status": "collected",
+          "source": "https://github.com/expressjs/express/blob/43fca52d28a422c8be48fd489cbd4f2d6152bab6/Readme.md",
+          "path": "expressjs__express.readme",
+          "bytes": 10375
+        },
+        {
+          "repository": "expressjs/express",
+          "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/expressjs/express/43fca52d28a422c8be48fd489cbd4f2d6152bab6/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "expressjs__express__package.json",
+          "bytes": 2731,
+          "sha256": "2a97e90ec3834be425b5876f9d53e418a79da180ff860bb0a38992544a01921f",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\expressjs__express__package.json"
+        },
+        {
+          "repository": "expressjs/express",
+          "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/expressjs/express/43fca52d28a422c8be48fd489cbd4f2d6152bab6/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "expressjs/express",
+          "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/expressjs/express/43fca52d28a422c8be48fd489cbd4f2d6152bab6/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "expressjs/express",
+          "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/expressjs/express/43fca52d28a422c8be48fd489cbd4f2d6152bab6/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "expressjs/express",
+          "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/expressjs/express/43fca52d28a422c8be48fd489cbd4f2d6152bab6/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "fastify/fastify",
+      "url": "https://github.com/fastify/fastify.git",
+      "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "scripts": {
+            "bench": "branchcmp -r 2 -g -s \"npm run benchmark\"",
+            "benchmark": "concurrently -k -s first \"node ./examples/benchmark/simple.js\" \"autocannon -c 100 -d 30 -p 10 localhost:3000/\"",
+            "benchmark:parser": "concurrently -k -s first \"node ./examples/benchmark/parser.js\" \"autocannon -c 100 -d 30 -p 10 -i ./examples/benchmark/body.json -H \"content-type:application/jsoff\" -m POST localhost:3000/\"",
+            "benchmark:parser:error": "concurrently -k -s first \"node ./examples/benchmark/parser.js\" \"autocannon -c 100 -d 30 -p 10 -i ./examples/benchmark/body.json -H \"content-type:application/jsoff\" -H \"content-length:123\" -m POST localhost:3000/\"",
+            "build:validation": "node build/build-error-serializer.js && node build/build-validation.js",
+            "build:sync-version": "node build/sync-version.js",
+            "coverage": "c8 --reporter html borp --reporter=@jsumners/line-reporter",
+            "coverage:ci-check-coverage": "borp --reporter=@jsumners/line-reporter --coverage --check-coverage --lines 100",
+            "lint": "npm run lint:eslint",
+            "lint:fix": "eslint --fix",
+            "lint:markdown": "markdownlint-cli2",
+            "lint:eslint": "eslint",
+            "prepublishOnly": "npm run test:version && cross-env PREPUBLISH=true borp --reporter=@jsumners/line-reporter && npm run test:validator:integrity && npm run build:sync-version",
+            "test": "npm run lint && npm run unit && npm run test:types",
+            "test:ci": "npm run unit && npm run test:types",
+            "test:report": "npm run lint && npm run unit:report && npm run test:types",
+            "test:validator:integrity": "npm run build:validation && git diff --quiet --ignore-all-space --ignore-blank-lines --ignore-cr-at-eol lib/error-serializer.js && git diff --quiet --ignore-all-space --ignore-blank-lines --ignore-cr-at-eol lib/config-validator.js",
+            "test:types": "tstyche",
+            "test:version": "node --test test/build/version.test.js",
+            "test:watch": "npm run unit -- --watch --coverage-report=none --reporter=terse",
+            "unit": "borp",
+            "unit:report": "c8 --reporter html borp --reporter=@jsumners/line-reporter",
+            "citgm": "borp --reporter=@jsumners/line-reporter --coverage --check-coverage --concurrency=1"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "fastify/fastify",
+          "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+          "status": "collected",
+          "source": "https://github.com/fastify/fastify/blob/ac21a4c86d3cb750571918ba0fc7f852dbf0e478/README.md",
+          "path": "fastify__fastify.readme",
+          "bytes": 16475
+        },
+        {
+          "repository": "fastify/fastify",
+          "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/fastify/fastify/ac21a4c86d3cb750571918ba0fc7f852dbf0e478/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "fastify__fastify__package.json",
+          "bytes": 7154,
+          "sha256": "c50857107881a80c332488894bb4c139fd7c9a2dbeb3106f25736f90a8746860",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\fastify__fastify__package.json"
+        },
+        {
+          "repository": "fastify/fastify",
+          "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/fastify/fastify/ac21a4c86d3cb750571918ba0fc7f852dbf0e478/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "fastify/fastify",
+          "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/fastify/fastify/ac21a4c86d3cb750571918ba0fc7f852dbf0e478/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "fastify/fastify",
+          "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/fastify/fastify/ac21a4c86d3cb750571918ba0fc7f852dbf0e478/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "fastify/fastify",
+          "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/fastify/fastify/ac21a4c86d3cb750571918ba0fc7f852dbf0e478/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "fastify__fastify__CONTRIBUTING.md",
+          "bytes": 8212,
+          "sha256": "4defbe4c7747549072c3dc02de024a2a956a452f149de5f786ccf411827cc76f",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\fastify__fastify__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "lodash/lodash",
+      "url": "https://github.com/lodash/lodash.git",
+      "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "engines": {
+            "node": ">=4.0.0"
+          },
+          "scripts": {
+            "build": "npm run build:main && npm run build:fp",
+            "build:fp": "node lib/fp/build-dist.js",
+            "build:fp-modules": "node lib/fp/build-modules.js",
+            "build:main": "node lib/main/build-dist.js",
+            "build:main-modules": "node lib/main/build-modules.js",
+            "doc": "node lib/main/build-doc github && npm run test:doc",
+            "doc:fp": "node lib/fp/build-doc",
+            "doc:site": "node lib/main/build-doc site",
+            "doc:sitehtml": "optional-dev-dependency marky-markdown@^9.0.1 && npm run doc:site && node lib/main/build-site",
+            "pretest": "npm run build",
+            "style": "npm run style:main && npm run style:fp && npm run style:perf && npm run style:test",
+            "style:fp": "jscs fp/*.js lib/**/*.js",
+            "style:main": "jscs lodash.js",
+            "style:perf": "jscs perf/*.js perf/**/*.js",
+            "style:test": "jscs test/*.js test/**/*.js",
+            "test": "npm run test:main && npm run test:fp",
+            "test:doc": "markdown-doctest doc/*.md",
+            "test:fp": "node test/test-fp",
+            "test:main": "node test/test",
+            "validate": "npm run style && npm run test"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "lodash/lodash",
+          "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+          "status": "collected",
+          "source": "https://github.com/lodash/lodash/blob/2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8/README.md",
+          "path": "lodash__lodash.readme",
+          "bytes": 3623
+        },
+        {
+          "repository": "lodash/lodash",
+          "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/lodash/lodash/2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "lodash__lodash__package.json",
+          "bytes": 1984,
+          "sha256": "d419382a9fa895e5da1e5146419f9fbc8fd8f579726052a479a010e3a2a5067a",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\lodash__lodash__package.json"
+        },
+        {
+          "repository": "lodash/lodash",
+          "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/lodash/lodash/2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "lodash__lodash__package-lock.json",
+          "bytes": 207142,
+          "sha256": "f8ea883685909c1248fc51b12575fa93ff607d217ff62ea7ed5d810337892e1f",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\lodash__lodash__package-lock.json"
+        },
+        {
+          "repository": "lodash/lodash",
+          "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/lodash/lodash/2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "lodash/lodash",
+          "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/lodash/lodash/2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "lodash/lodash",
+          "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/lodash/lodash/2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "axios/axios",
+      "url": "https://github.com/axios/axios.git",
+      "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "scripts": {
+            "build": "gulp clear && cross-env NODE_ENV=production rollup -c",
+            "version": "npm run build && git add package.json",
+            "preversion": "gulp version",
+            "test": "npm run test:vitest",
+            "test:vitest": "vitest run",
+            "test:vitest:unit": "vitest run --project unit",
+            "test:vitest:browser": "vitest run --project browser",
+            "test:vitest:browser:headless": "vitest run --project browser-headless",
+            "test:vitest:watch": "vitest",
+            "test:smoke:cjs:vitest": "npm --prefix tests/smoke/cjs run test:smoke:cjs:mocha",
+            "test:smoke:esm:vitest": "npm --prefix tests/smoke/esm run test:smoke:esm:vitest",
+            "test:smoke:deno": "deno task --cwd tests/smoke/deno test",
+            "test:smoke:bun": "bun test --cwd tests/smoke/bun",
+            "test:module:cjs": "npm --prefix tests/module/cjs run test:module:cjs",
+            "test:module:esm": "npm --prefix tests/module/esm run test:module:esm",
+            "docs:dev": "cd docs && npm run docs:dev",
+            "start": "node ./sandbox/server.js",
+            "examples": "node ./examples/server.js",
+            "lint": "eslint lib/**/*.js",
+            "fix": "eslint --fix lib/**/*.js",
+            "prepare": "husky"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "axios/axios",
+          "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+          "status": "collected",
+          "source": "https://github.com/axios/axios/blob/26fd9fd43a0c8690341a4254abcd60649c27e9c2/README.md",
+          "path": "axios__axios.readme",
+          "bytes": 114780
+        },
+        {
+          "repository": "axios/axios",
+          "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/axios/axios/26fd9fd43a0c8690341a4254abcd60649c27e9c2/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "axios__axios__package.json",
+          "bytes": 6629,
+          "sha256": "7c37dd9fd6e9deb6b25a966b7bfbcfec5376324fd3c1948cfe02bcc5821d3588",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\axios__axios__package.json"
+        },
+        {
+          "repository": "axios/axios",
+          "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/axios/axios/26fd9fd43a0c8690341a4254abcd60649c27e9c2/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "axios__axios__package-lock.json",
+          "bytes": 355043,
+          "sha256": "3b8e9425f2013920602e80ae17e6f706d92a642911fc81b01a780c58e9c9cfc5",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\axios__axios__package-lock.json"
+        },
+        {
+          "repository": "axios/axios",
+          "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/axios/axios/26fd9fd43a0c8690341a4254abcd60649c27e9c2/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "axios/axios",
+          "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/axios/axios/26fd9fd43a0c8690341a4254abcd60649c27e9c2/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "axios/axios",
+          "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/axios/axios/26fd9fd43a0c8690341a4254abcd60649c27e9c2/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "axios__axios__CONTRIBUTING.md",
+          "bytes": 2681,
+          "sha256": "6eb598d8105699d28f12b8660257d0d6223349385ccbbaa93a7b39e2d4d0b6be",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\axios__axios__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "chalk/chalk",
+      "url": "https://github.com/chalk/chalk.git",
+      "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "engines": {
+            "node": ">=22"
+          },
+          "scripts": {
+            "test": "xo && c8 node --test 'test/[!_]*.js' && tsc --noEmit --types node source/index.d.ts",
+            "bench": "node --experimental-bench --bench benchmark.js"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "chalk/chalk",
+          "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+          "status": "collected",
+          "source": "https://github.com/chalk/chalk/blob/72110019e147683f60e13fa0ff5c14a0c27cd9fe/readme.md",
+          "path": "chalk__chalk.readme",
+          "bytes": 13891
+        },
+        {
+          "repository": "chalk/chalk",
+          "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/chalk/chalk/72110019e147683f60e13fa0ff5c14a0c27cd9fe/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "chalk__chalk__package.json",
+          "bytes": 1753,
+          "sha256": "8941c7c8032a4de58f3dd643906ba9dfac2154146c70990c2eb7b0fe954fc8db",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\chalk__chalk__package.json"
+        },
+        {
+          "repository": "chalk/chalk",
+          "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/chalk/chalk/72110019e147683f60e13fa0ff5c14a0c27cd9fe/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "chalk/chalk",
+          "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/chalk/chalk/72110019e147683f60e13fa0ff5c14a0c27cd9fe/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "chalk/chalk",
+          "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/chalk/chalk/72110019e147683f60e13fa0ff5c14a0c27cd9fe/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "chalk/chalk",
+          "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/chalk/chalk/72110019e147683f60e13fa0ff5c14a0c27cd9fe/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "commander-js/commander.js",
+      "url": "https://github.com/commander-js/commander.js.git",
+      "commit": null,
+      "exit_code": 128,
+      "error": "remote: Repository not found.\nfatal: repository 'https://github.com/commander-js/commander.js.git/' not found",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "commander-js/commander.js",
+          "status": "no_commit"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "motdotla/dotenv",
+      "url": "https://github.com/motdotla/dotenv.git",
+      "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "engines": {
+            "node": ">=12"
+          },
+          "scripts": {
+            "build": "node scripts/build.js",
+            "dts-check": "tsc --project tests/types/tsconfig.json",
+            "lint": "standard",
+            "test": "npm run build && npm run lint && npm run dts-check && tap run tests/**/*.js --allow-empty-coverage --disable-coverage --timeout=60000",
+            "test:perf": "node scripts/parse-perf.js",
+            "prepack": "npm run build",
+            "prepublishOnly": "npm pack --dry-run",
+            "prerelease": "npm test",
+            "release": "standard-version"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "motdotla/dotenv",
+          "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+          "status": "collected",
+          "source": "https://github.com/motdotla/dotenv/blob/4c5450405612e4368e0d46d44da01942cf22a707/README.md",
+          "path": "motdotla__dotenv.readme",
+          "bytes": 26460
+        },
+        {
+          "repository": "motdotla/dotenv",
+          "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/motdotla/dotenv/4c5450405612e4368e0d46d44da01942cf22a707/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "motdotla__dotenv__package.json",
+          "bytes": 2032,
+          "sha256": "99b0931dcb49682a781c9759dce5dd8f37f71a9c52fe8f74ed6f2d91814b7d18",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\motdotla__dotenv__package.json"
+        },
+        {
+          "repository": "motdotla/dotenv",
+          "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/motdotla/dotenv/4c5450405612e4368e0d46d44da01942cf22a707/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "motdotla__dotenv__package-lock.json",
+          "bytes": 615922,
+          "sha256": "9b5ae3ae577dff371c4c4aca1213380f95a9fffd09f3b8477e90f9de8a7883d6",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\motdotla__dotenv__package-lock.json"
+        },
+        {
+          "repository": "motdotla/dotenv",
+          "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/motdotla/dotenv/4c5450405612e4368e0d46d44da01942cf22a707/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "motdotla/dotenv",
+          "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/motdotla/dotenv/4c5450405612e4368e0d46d44da01942cf22a707/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "motdotla/dotenv",
+          "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/motdotla/dotenv/4c5450405612e4368e0d46d44da01942cf22a707/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "motdotla__dotenv__CONTRIBUTING.md",
+          "bytes": 798,
+          "sha256": "17df9056339dd4ba504197e046fb7298ad6c10b488546d5bd5346e5907dc42c8",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\motdotla__dotenv__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "colinhacks/zod",
+      "url": "https://github.com/colinhacks/zod.git",
+      "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "packageManager": "nub@0.8.3",
+          "scripts": {
+            "fix": "nub run format && nub run lint",
+            "format": "nub exec --node biome check --write .",
+            "format:check": "nub exec --node biome check .",
+            "lint": "nub exec --node biome lint --write .",
+            "lint:check": "nub exec --node biome lint .",
+            "clean": "nub run -r clean",
+            "build": "nub run -r --filter zod --filter @zod/mini build",
+            "test:watch": "nub exec --node vitest",
+            "test": "nub exec --node vitest run",
+            "test:compile": "nub exec --node vitest run --config vitest.compile.config.ts",
+            "prepublishOnly": "nub run test && nub run build",
+            "dev": "nub --conditions @zod/source",
+            "dev:watch": "nub --conditions @zod/source --watch",
+            "dev:play": "nub run dev play.ts",
+            "bench": "nub --conditions @zod/source packages/bench/index.ts",
+            "moltar": "nub run bench object-moltar",
+            "prepare": "nub exec --node husky",
+            "postbuild": "nub exec --node biome format --write .",
+            "publish:jsr": "nub exec --node jsr publish --dry-run",
+            "bundle:rollup": "nub exec --node rollup -c",
+            "bundle:esbuild": "nub exec --node esbuild --bundle ./scratch/input.ts --outfile=./scratch/out_esbuild.js --bundle --format=esm",
+            "check:semver": "nub scripts/check-versions.ts",
+            "check:circular": "nub exec --node madge --circular --extensions ts --exclude '(v4/core|v3)' packages/zod/src",
+            "check:comments": "nub scripts/check-comments.ts",
+            "check:lockstep": "nub scripts/check-lockstep.ts",
+            "update:iso4217": "nub scripts/update-iso-4217.ts"
+          },
+          "workspaces": [
+            "packages/*"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "repository": "colinhacks/zod",
+          "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+          "status": "collected",
+          "source": "https://github.com/colinhacks/zod/blob/9758cb66f47e82328f80ca59974dad0707f9ed48/README.md",
+          "path": "colinhacks__zod.readme",
+          "bytes": 7304
+        },
+        {
+          "repository": "colinhacks/zod",
+          "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/colinhacks/zod/9758cb66f47e82328f80ca59974dad0707f9ed48/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "colinhacks__zod__package.json",
+          "bytes": 3251,
+          "sha256": "a9d053bea20a5204230f996e49e469379a303ed9c1d467b74fe706e5a315340e",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\colinhacks__zod__package.json"
+        },
+        {
+          "repository": "colinhacks/zod",
+          "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/colinhacks/zod/9758cb66f47e82328f80ca59974dad0707f9ed48/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "colinhacks/zod",
+          "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/colinhacks/zod/9758cb66f47e82328f80ca59974dad0707f9ed48/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "colinhacks/zod",
+          "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/colinhacks/zod/9758cb66f47e82328f80ca59974dad0707f9ed48/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "colinhacks__zod__.nvmrc",
+          "bytes": 3,
+          "sha256": "68ca3fba3b7e864770cb61aeb306d4bd4354b68ab4dd38450860c5d823e42a53",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\colinhacks__zod__.nvmrc"
+        },
+        {
+          "repository": "colinhacks/zod",
+          "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/colinhacks/zod/9758cb66f47e82328f80ca59974dad0707f9ed48/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "colinhacks__zod__CONTRIBUTING.md",
+          "bytes": 4769,
+          "sha256": "e2f51866fda9c72afb5eace603877d0994ea7332282a8bd3d92db383dfcbda40",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\colinhacks__zod__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "sindresorhus/got",
+      "url": "https://github.com/sindresorhus/got.git",
+      "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "engines": {
+            "node": ">=22"
+          },
+          "scripts": {
+            "test": "xo && tsc --noEmit && NODE_OPTIONS='--import=tsx/esm' node --test --test-timeout=60000 'test/*.ts'",
+            "test:coverage": "xo && tsc --noEmit && NODE_OPTIONS='--import=tsx/esm' c8 node --test --test-timeout=60000 'test/*.ts'",
+            "release": "np",
+            "build": "del-cli dist && tsc --project tsconfig.build.json",
+            "prepare": "npm run build"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "sindresorhus/got",
+          "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+          "status": "collected",
+          "source": "https://github.com/sindresorhus/got/blob/25cb4bfae8cee947865f508cf66bc3fd8ab86569/readme.md",
+          "path": "sindresorhus__got.readme",
+          "bytes": 19378
+        },
+        {
+          "repository": "sindresorhus/got",
+          "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/sindresorhus/got/25cb4bfae8cee947865f508cf66bc3fd8ab86569/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "sindresorhus__got__package.json",
+          "bytes": 4631,
+          "sha256": "611478837e1a91623c0321ed2b7dd8459ab6458d884f3ce681654d751cfa8e50",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\sindresorhus__got__package.json"
+        },
+        {
+          "repository": "sindresorhus/got",
+          "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/sindresorhus/got/25cb4bfae8cee947865f508cf66bc3fd8ab86569/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "sindresorhus/got",
+          "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/sindresorhus/got/25cb4bfae8cee947865f508cf66bc3fd8ab86569/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "sindresorhus/got",
+          "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/sindresorhus/got/25cb4bfae8cee947865f508cf66bc3fd8ab86569/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "sindresorhus/got",
+          "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/sindresorhus/got/25cb4bfae8cee947865f508cf66bc3fd8ab86569/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "jestjs/jest",
+      "url": "https://github.com/jestjs/jest.git",
+      "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "engines": {
+            "node": "^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0"
+          },
+          "packageManager": "yarn@4.18.0",
+          "scripts": {
+            "build-clean": "rimraf --glob './packages/*/build' './packages/*/dist' './packages/*/tsconfig.tsbuildinfo' './packages/*/api-extractor.json' './api-extractor.json'",
+            "build": "yarn build:js && yarn build:ts && yarn bundle:ts",
+            "build:js": "node ./scripts/build.mjs",
+            "build:ts": "node ./scripts/buildTs.mjs",
+            "bundle:ts": "node ./scripts/bundleTs.mjs",
+            "check-changelog": "node ./scripts/checkChangelog.mjs",
+            "check-copyright-headers": "node ./scripts/checkCopyrightHeaders.mjs",
+            "clean-all": "yarn clean-e2e && yarn build-clean && rimraf --glob './packages/*/node_modules' && rimraf './node_modules'",
+            "clean-e2e": "node ./scripts/cleanE2e.mjs",
+            "crowdin:upload": "echo 'Uploading sources to Crowdin' && crowdin upload sources --config ./crowdin.yaml",
+            "crowdin:download": "echo 'Downloading translations from Crowdin' && crowdin download --config ./crowdin.yaml --language ja --language es-ES --language fr --language pt-BR --language ro --language ru --language uk --language zh-CN",
+            "jest": "node ./packages/jest-cli/bin/jest.js",
+            "jest-jasmine": "JEST_JASMINE=1 yarn jest",
+            "jest-jasmine-ci": "yarn jest-jasmine --color --config jest.config.ci.mjs",
+            "jest-runtime-vm-modules": "NODE_OPTIONS=\"--experimental-vm-modules --no-warnings\" yarn jest packages/jest-runtime",
+            "jest-runtime-vm-modules-ci": "yarn jest-runtime-vm-modules --color --config jest.config.ci.mjs --coverage",
+            "jest-coverage": "yarn jest --coverage",
+            "lint": "eslint . --cache --ext js,jsx,cjs,mjs,ts,tsx,md --concurrency auto",
+            "lint:prettier-script": "prettier . \"!**/*.{js,jsx,cjs,mjs,ts,tsx}\" --cache",
+            "lint:prettier": "yarn lint:prettier-script --write",
+            "lint:prettier:ci": "yarn lint:prettier-script --check",
+            "lint-ts-files": "node scripts/lintTs.mjs",
+            "remove-examples": "node ./scripts/remove-examples.mjs",
+            "test-ci-partial": "yarn test-ci-partial:parallel -i",
+            "test-ci-partial:parallel": "yarn jest --color --config jest.config.ci.mjs",
+            "test-leak": "yarn jest -i --detectLeaks --color jest-mock jest-diff jest-source-map pretty-format",
+            "test-ts": "yarn jest --config jest.config.ts.mjs",
+            "test-types": "tstyche",
+            "test-watchman": "yarn jest --color --config jest.config.ci.mjs e2e/__tests__/watchModeWatchman.test.ts packages/jest-haste-map",
+            "test-with-type-info": "yarn jest e2e/__tests__/jest.config.ts.test.ts",
+            "test": "yarn lint && yarn jest",
+            "typecheck": "yarn typecheck:examples && yarn typecheck:tests",
+            "typecheck:examples": "tsc -p examples/expect-extend && tsc -p examples/typescript",
+            "typecheck:tests": "tsc -b packages/{babel-jest,babel-plugin-jest-hoist,create-jest,diff-sequences,expect,expect-utils,jest-circus,jest-cli,jest-config,jest-console,jest-haste-map,jest-runtime,jest-snapshot,jest-source-map,jest-util,jest-validate,jest-watcher,jest-worker,pretty-format}/**/__tests__",
+            "verify-old-ts": "node ./scripts/verifyOldTs.mjs",
+            "verify-pnp": "node ./scripts/verifyPnP.mjs",
+            "watch": "node ./scripts/watch.mjs",
+            "watch:ts": "yarn build:ts --watch"
+          },
+          "workspaces": [
+            "packages/*",
+            "website",
+            "examples/*"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "repository": "jestjs/jest",
+          "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+          "status": "collected",
+          "source": "https://github.com/jestjs/jest/blob/a47fa649a8f20e79f7740d59941e2388cfe89a51/README.md",
+          "path": "jestjs__jest.readme",
+          "bytes": 12794
+        },
+        {
+          "repository": "jestjs/jest",
+          "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/jestjs/jest/a47fa649a8f20e79f7740d59941e2388cfe89a51/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "jestjs__jest__package.json",
+          "bytes": 8795,
+          "sha256": "f4bf62421f956d81e6338cfaad85bc7594beebadbde5a232b9b9e3415cdbeb33",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\jestjs__jest__package.json"
+        },
+        {
+          "repository": "jestjs/jest",
+          "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/jestjs/jest/a47fa649a8f20e79f7740d59941e2388cfe89a51/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "jestjs/jest",
+          "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/jestjs/jest/a47fa649a8f20e79f7740d59941e2388cfe89a51/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "jestjs/jest",
+          "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/jestjs/jest/a47fa649a8f20e79f7740d59941e2388cfe89a51/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "jestjs/jest",
+          "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/jestjs/jest/a47fa649a8f20e79f7740d59941e2388cfe89a51/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "jestjs__jest__CONTRIBUTING.md",
+          "bytes": 12266,
+          "sha256": "9f8dc34277629a05bd54147128006da84f6794112d1a2b8ef18a3354b31c9888",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\jestjs__jest__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "vitest-dev/vitest",
+      "url": "https://github.com/vitest-dev/vitest.git",
+      "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "engines": {
+            "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+          },
+          "packageManager": "pnpm@11.29.0",
+          "scripts": {
+            "ci": "pnpm typecheck && pnpm lint && pnpm build && pnpm test:ci",
+            "ci:docs": "pnpm run build && pnpm run docs:build",
+            "build": "pnpm -r --filter @vitest/ui --filter='./packages/**' run build",
+            "dev": "NODE_OPTIONS=\"--max-old-space-size=8192\" pnpm -r --parallel --filter='./packages/**' run dev",
+            "docs": "pnpm -C docs run dev",
+            "docs:build": "ROLLDOWN_OPTIONS_VALIDATION=loose pnpm -C docs run build",
+            "docs:serve": "pnpm -C docs run serve",
+            "docs:deploy": "pnpm -C docs run deploy",
+            "docs:https": "pnpm -C docs run preview-https",
+            "docs:https-no-prefetch": "pnpm -C docs run preview-https-no-prefetch",
+            "docs:contributors": "node scripts/update-contributors.ts",
+            "knip": "knip --cache --treat-config-hints-as-errors",
+            "lint": "oxlint && oxfmt --check",
+            "lint:fix": "oxlint --fix && oxfmt",
+            "publish-ci": "node scripts/publish-ci.ts",
+            "release": "node scripts/release.ts",
+            "test": "pnpm --filter test-unit test:threads",
+            "test:ci": "CI=true pnpm -r --reporter-hide-prefix --stream --sequential --filter '@vitest/test-*' --filter !test-browser run test",
+            "test:ci:no-bail": "CI=true pnpm -r --no-bail --reporter-hide-prefix --stream --sequential --filter '@vitest/test-*' --filter !test-browser run test",
+            "test:ci:e2e": "CI=true pnpm --filter @vitest/test-e2e run test",
+            "test:ci:coverage": "CI=true pnpm --filter @vitest/test-coverage run test",
+            "test:ci:unit": "CI=true pnpm -r --reporter-hide-prefix --stream --filter '@vitest/test-*' --filter !test-browser --filter !test-e2e --filter !test-coverage --filter !test-ui --filter !test-workspaces-browser run test && CI=true pnpm -r --reporter-hide-prefix --stream --sequential --filter test-ui --filter test-workspaces-browser run test",
+            "test:examples": "CI=true pnpm -r --reporter-hide-prefix --stream --filter '@vitest/example-*' run test",
+            "test:ecosystem-ci": "ECOSYSTEM_CI=true pnpm test:ci",
+            "typebuild": "node ./scripts/explain-types.ts",
+            "typecheck": "tsc -p tsconfig.check.json --noEmit",
+            "typecheck:why": "tsc -p tsconfig.check.json --noEmit --explainFiles > explainTypes.txt",
+            "ui:build": "pnpm -C packages/ui run build:client",
+            "ui:dev": "npm -C packages/ui run dev:client",
+            "ui:test": "npm -C packages/ui run test:run",
+            "override-vite7": "node scripts/override-vite7.ts",
+            "test:browser:playwright": "pnpm -C test/browser run test:playwright"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "vitest-dev/vitest",
+          "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+          "status": "collected",
+          "source": "https://github.com/vitest-dev/vitest/blob/53f2b9da8f4010887345e13379b3f224ee909d24/README.md",
+          "path": "vitest-dev__vitest.readme",
+          "bytes": 4179
+        },
+        {
+          "repository": "vitest-dev/vitest",
+          "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/vitest-dev/vitest/53f2b9da8f4010887345e13379b3f224ee909d24/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "vitest-dev__vitest__package.json",
+          "bytes": 3475,
+          "sha256": "42cc2875e73caec3d922ec15e78144028beab4775cc33c31b18121ba1db4ebd7",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\vitest-dev__vitest__package.json"
+        },
+        {
+          "repository": "vitest-dev/vitest",
+          "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/vitest-dev/vitest/53f2b9da8f4010887345e13379b3f224ee909d24/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "vitest-dev/vitest",
+          "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/vitest-dev/vitest/53f2b9da8f4010887345e13379b3f224ee909d24/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "vitest-dev/vitest",
+          "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/vitest-dev/vitest/53f2b9da8f4010887345e13379b3f224ee909d24/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "vitest-dev/vitest",
+          "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/vitest-dev/vitest/53f2b9da8f4010887345e13379b3f224ee909d24/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "vitest-dev__vitest__CONTRIBUTING.md",
+          "bytes": 20498,
+          "sha256": "97fee64e1c080c64ca82375a598b480154bd6625652d328425cd6322126bec9e",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\vitest-dev__vitest__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "koa/koa",
+      "url": "https://github.com/koa/koa.git",
+      "commit": null,
+      "exit_code": 128,
+      "error": "remote: Repository not found.\nfatal: repository 'https://github.com/koa/koa.git/' not found",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "koa/koa",
+          "status": "no_commit"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "expressjs/cors",
+      "url": "https://github.com/expressjs/cors.git",
+      "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {
+        "node": {
+          "engines": {
+            "node": ">= 0.10"
+          },
+          "scripts": {
+            "test": "npm run lint && npm run test-ci",
+            "test-ci": "nyc --reporter=lcov --reporter=text mocha --require test/support/env",
+            "lint": "eslint lib test"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "repository": "expressjs/cors",
+          "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+          "status": "collected",
+          "source": "https://github.com/expressjs/cors/blob/5317ebe670db2aaebc1d496eb5d33493deefb3ed/README.md",
+          "path": "expressjs__cors.readme",
+          "bytes": 11351
+        },
+        {
+          "repository": "expressjs/cors",
+          "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/expressjs/cors/5317ebe670db2aaebc1d496eb5d33493deefb3ed/package.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "expressjs__cors__package.json",
+          "bytes": 926,
+          "sha256": "b314218cdfc9e9442efd35c74c4176902c0bbd74700ba30d6055e70a76455174",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\expressjs__cors__package.json"
+        },
+        {
+          "repository": "expressjs/cors",
+          "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/expressjs/cors/5317ebe670db2aaebc1d496eb5d33493deefb3ed/package-lock.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "expressjs/cors",
+          "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+          "file": "npm-shrinkwrap.json",
+          "url": "https://raw.githubusercontent.com/expressjs/cors/5317ebe670db2aaebc1d496eb5d33493deefb3ed/npm-shrinkwrap.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "expressjs/cors",
+          "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+          "file": ".nvmrc",
+          "url": "https://raw.githubusercontent.com/expressjs/cors/5317ebe670db2aaebc1d496eb5d33493deefb3ed/.nvmrc",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "expressjs/cors",
+          "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/expressjs/cors/5317ebe670db2aaebc1d496eb5d33493deefb3ed/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "Humanizr/Humanizer",
+      "url": "https://github.com/Humanizr/Humanizer.git",
+      "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "Humanizr/Humanizer",
+          "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+          "status": "collected",
+          "source": "https://github.com/Humanizr/Humanizer/blob/4574b93883bf48e3f0f3bca73297054537317ab2/readme.md",
+          "path": "Humanizr__Humanizer.readme",
+          "bytes": 4025
+        },
+        {
+          "repository": "Humanizr/Humanizer",
+          "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/Humanizr/Humanizer/4574b93883bf48e3f0f3bca73297054537317ab2/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "Humanizr__Humanizer__global.json",
+          "bytes": 185,
+          "sha256": "3b5dc1e1c61936ce702313181e672c16232be02d2bffcb0f3fe6ad6dbc7ee031",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\Humanizr__Humanizer__global.json"
+        },
+        {
+          "repository": "Humanizr/Humanizer",
+          "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/Humanizr/Humanizer/4574b93883bf48e3f0f3bca73297054537317ab2/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "Humanizr__Humanizer__Directory.Build.props",
+          "bytes": 2744,
+          "sha256": "652165aa34442c7ba5dde01a7768a462e1b27fcf8885db8266c512bf0be93ba9",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\Humanizr__Humanizer__Directory.Build.props"
+        },
+        {
+          "repository": "Humanizr/Humanizer",
+          "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/Humanizr/Humanizer/4574b93883bf48e3f0f3bca73297054537317ab2/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "Humanizr__Humanizer__Directory.Packages.props",
+          "bytes": 1658,
+          "sha256": "c4fe6daa01017d94198ad5baf4770950e526f5260efc99b12e496d95d83bf424",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\Humanizr__Humanizer__Directory.Packages.props"
+        },
+        {
+          "repository": "Humanizr/Humanizer",
+          "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/Humanizr/Humanizer/4574b93883bf48e3f0f3bca73297054537317ab2/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "Humanizr/Humanizer",
+          "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/Humanizr/Humanizer/4574b93883bf48e3f0f3bca73297054537317ab2/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "App-vNext/Polly",
+      "url": "https://github.com/App-vNext/Polly.git",
+      "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "App-vNext/Polly",
+          "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+          "status": "collected",
+          "source": "https://github.com/App-vNext/Polly/blob/b10be127a2645fc59655c6df594f8ea1620b5419/README.md",
+          "path": "App-vNext__Polly.readme",
+          "bytes": 25281
+        },
+        {
+          "repository": "App-vNext/Polly",
+          "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/App-vNext/Polly/b10be127a2645fc59655c6df594f8ea1620b5419/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "App-vNext__Polly__global.json",
+          "bytes": 183,
+          "sha256": "c9e3b92fc7c658e80f6edde3c880a9a448f7dc6569c44a7f0cb74610d2f26511",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\App-vNext__Polly__global.json"
+        },
+        {
+          "repository": "App-vNext/Polly",
+          "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/App-vNext/Polly/b10be127a2645fc59655c6df594f8ea1620b5419/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "App-vNext__Polly__Directory.Build.props",
+          "bytes": 482,
+          "sha256": "d2bdaa3b7a061bb4352c236c028ae1ce59d5b7b7993360db2ba460f976f40a62",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\App-vNext__Polly__Directory.Build.props"
+        },
+        {
+          "repository": "App-vNext/Polly",
+          "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/App-vNext/Polly/b10be127a2645fc59655c6df594f8ea1620b5419/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "App-vNext__Polly__Directory.Packages.props",
+          "bytes": 5393,
+          "sha256": "98877ae92f6f4b81a6e5e85321c03ecc0791214a128c945daabb69f4e3382d3b",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\App-vNext__Polly__Directory.Packages.props"
+        },
+        {
+          "repository": "App-vNext/Polly",
+          "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/App-vNext/Polly/b10be127a2645fc59655c6df594f8ea1620b5419/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "App-vNext/Polly",
+          "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/App-vNext/Polly/b10be127a2645fc59655c6df594f8ea1620b5419/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "App-vNext__Polly__CONTRIBUTING.md",
+          "bytes": 874,
+          "sha256": "bdd8687fefa7d1840177b32fba7de445aaecc4349d22823042305020b2eb888e",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\App-vNext__Polly__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "DapperLib/Dapper",
+      "url": "https://github.com/DapperLib/Dapper.git",
+      "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "DapperLib/Dapper",
+          "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+          "status": "collected",
+          "source": "https://github.com/DapperLib/Dapper/blob/050288cf5c186af282848fbe760322c25de9a9ae/Readme.md",
+          "path": "DapperLib__Dapper.readme",
+          "bytes": 26837
+        },
+        {
+          "repository": "DapperLib/Dapper",
+          "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/DapperLib/Dapper/050288cf5c186af282848fbe760322c25de9a9ae/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "DapperLib__Dapper__global.json",
+          "bytes": 79,
+          "sha256": "3540acfbe34f5e98114ed4e2505dfd46e7bef69fb3dd15e9889e055ef6f9f2d9",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\DapperLib__Dapper__global.json"
+        },
+        {
+          "repository": "DapperLib/Dapper",
+          "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/DapperLib/Dapper/050288cf5c186af282848fbe760322c25de9a9ae/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "DapperLib__Dapper__Directory.Build.props",
+          "bytes": 2386,
+          "sha256": "2da6e04ee4e23efd8d81553b97160113af22073cc6c542516170ed1d1edaa0d4",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\DapperLib__Dapper__Directory.Build.props"
+        },
+        {
+          "repository": "DapperLib/Dapper",
+          "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/DapperLib/Dapper/050288cf5c186af282848fbe760322c25de9a9ae/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "DapperLib__Dapper__Directory.Packages.props",
+          "bytes": 3687,
+          "sha256": "b121a84b665edc60f943ad90ca3a033553cf8449e0b7eceb1c0711ec4796af81",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\DapperLib__Dapper__Directory.Packages.props"
+        },
+        {
+          "repository": "DapperLib/Dapper",
+          "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/DapperLib/Dapper/050288cf5c186af282848fbe760322c25de9a9ae/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "DapperLib/Dapper",
+          "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/DapperLib/Dapper/050288cf5c186af282848fbe760322c25de9a9ae/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "FluentValidation/FluentValidation",
+      "url": "https://github.com/FluentValidation/FluentValidation.git",
+      "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "FluentValidation/FluentValidation",
+          "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+          "status": "collected",
+          "source": "https://github.com/FluentValidation/FluentValidation/blob/5903fa65863ec66dabf10646b9c09b33130a03e8/.github/README.md",
+          "path": "FluentValidation__FluentValidation.readme",
+          "bytes": 3438
+        },
+        {
+          "repository": "FluentValidation/FluentValidation",
+          "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/FluentValidation/FluentValidation/5903fa65863ec66dabf10646b9c09b33130a03e8/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "FluentValidation__FluentValidation__global.json",
+          "bytes": 118,
+          "sha256": "f2d3e7dab9d275dd18e2f5bd32314439207cb5e520090cc3b939ddc579e53c2b",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\FluentValidation__FluentValidation__global.json"
+        },
+        {
+          "repository": "FluentValidation/FluentValidation",
+          "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/FluentValidation/FluentValidation/5903fa65863ec66dabf10646b9c09b33130a03e8/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "FluentValidation/FluentValidation",
+          "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/FluentValidation/FluentValidation/5903fa65863ec66dabf10646b9c09b33130a03e8/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "FluentValidation/FluentValidation",
+          "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/FluentValidation/FluentValidation/5903fa65863ec66dabf10646b9c09b33130a03e8/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "FluentValidation/FluentValidation",
+          "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/FluentValidation/FluentValidation/5903fa65863ec66dabf10646b9c09b33130a03e8/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "AutoMapper/AutoMapper",
+      "url": "https://github.com/AutoMapper/AutoMapper.git",
+      "commit": "6fb123e235695267d63355a5871773c206db200b",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "AutoMapper/AutoMapper",
+          "commit": "6fb123e235695267d63355a5871773c206db200b",
+          "status": "unavailable",
+          "error": "'content'",
+          "source": "https://api.github.com/repos/AutoMapper/AutoMapper/readme?ref=6fb123e235695267d63355a5871773c206db200b"
+        },
+        {
+          "repository": "AutoMapper/AutoMapper",
+          "commit": "6fb123e235695267d63355a5871773c206db200b",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/AutoMapper/AutoMapper/6fb123e235695267d63355a5871773c206db200b/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "AutoMapper__AutoMapper__global.json",
+          "bytes": 63,
+          "sha256": "9384d5f057ed52752aa3dc5407e75b2265495154fb3a6597afe70b79f8776f93",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\AutoMapper__AutoMapper__global.json"
+        },
+        {
+          "repository": "AutoMapper/AutoMapper",
+          "commit": "6fb123e235695267d63355a5871773c206db200b",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/AutoMapper/AutoMapper/6fb123e235695267d63355a5871773c206db200b/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "AutoMapper__AutoMapper__Directory.Build.props",
+          "bytes": 1167,
+          "sha256": "f276172f404108a8b441e2c40dd39ef77327e96ea00ca560e32a61270d4ac0b1",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\AutoMapper__AutoMapper__Directory.Build.props"
+        },
+        {
+          "repository": "AutoMapper/AutoMapper",
+          "commit": "6fb123e235695267d63355a5871773c206db200b",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/AutoMapper/AutoMapper/6fb123e235695267d63355a5871773c206db200b/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "AutoMapper__AutoMapper__Directory.Packages.props",
+          "bytes": 1756,
+          "sha256": "a468e232c97f42d156792f4dcf921890436727c93a96435ee4d9c1492147f31b",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\AutoMapper__AutoMapper__Directory.Packages.props"
+        },
+        {
+          "repository": "AutoMapper/AutoMapper",
+          "commit": "6fb123e235695267d63355a5871773c206db200b",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/AutoMapper/AutoMapper/6fb123e235695267d63355a5871773c206db200b/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "AutoMapper/AutoMapper",
+          "commit": "6fb123e235695267d63355a5871773c206db200b",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/AutoMapper/AutoMapper/6fb123e235695267d63355a5871773c206db200b/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "AutoMapper__AutoMapper__CONTRIBUTING.md",
+          "bytes": 3417,
+          "sha256": "093a7764b307d3f141c90d802c6445fa8d601e9d86708e1408f796b8f6015057",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\AutoMapper__AutoMapper__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "JamesNK/Newtonsoft.Json",
+      "url": "https://github.com/JamesNK/Newtonsoft.Json.git",
+      "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "JamesNK/Newtonsoft.Json",
+          "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+          "status": "collected",
+          "source": "https://github.com/JamesNK/Newtonsoft.Json/blob/52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa/README.md",
+          "path": "JamesNK__Newtonsoft.Json.readme",
+          "bytes": 761
+        },
+        {
+          "repository": "JamesNK/Newtonsoft.Json",
+          "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/JamesNK/Newtonsoft.Json/52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa/global.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "JamesNK/Newtonsoft.Json",
+          "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/JamesNK/Newtonsoft.Json/52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "JamesNK/Newtonsoft.Json",
+          "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/JamesNK/Newtonsoft.Json/52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "JamesNK/Newtonsoft.Json",
+          "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/JamesNK/Newtonsoft.Json/52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "JamesNK/Newtonsoft.Json",
+          "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/JamesNK/Newtonsoft.Json/52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "JamesNK__Newtonsoft.Json__CONTRIBUTING.md",
+          "bytes": 4582,
+          "sha256": "1124f52763f2f941c8e66b8de416514f429e9c670dd2cfe5e75e59e2bb346c60",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\JamesNK__Newtonsoft.Json__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "serilog/serilog",
+      "url": "https://github.com/serilog/serilog.git",
+      "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "serilog/serilog",
+          "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+          "status": "collected",
+          "source": "https://github.com/serilog/serilog/blob/85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6/README.md",
+          "path": "serilog__serilog.readme",
+          "bytes": 7222
+        },
+        {
+          "repository": "serilog/serilog",
+          "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/serilog/serilog/85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "serilog__serilog__global.json",
+          "bytes": 110,
+          "sha256": "0261a2baf4453c32dafe7d4380c6b474bdc22de91c81026a0ed9dd4848c8a624",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\serilog__serilog__global.json"
+        },
+        {
+          "repository": "serilog/serilog",
+          "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/serilog/serilog/85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "serilog__serilog__Directory.Build.props",
+          "bytes": 1632,
+          "sha256": "415c554b95883e56d6d2dab7654d8e9e6c720fc18a13ab772ff6bb8468bd942d",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\serilog__serilog__Directory.Build.props"
+        },
+        {
+          "repository": "serilog/serilog",
+          "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/serilog/serilog/85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "serilog/serilog",
+          "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/serilog/serilog/85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "serilog/serilog",
+          "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/serilog/serilog/85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "serilog__serilog__CONTRIBUTING.md",
+          "bytes": 3897,
+          "sha256": "3548d0555875b7489967693838ef62fe957bc98635772ddd7837d344a8681d12",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\serilog__serilog__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "nunit/nunit",
+      "url": "https://github.com/nunit/nunit.git",
+      "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "nunit/nunit",
+          "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+          "status": "collected",
+          "source": "https://github.com/nunit/nunit/blob/c5efff51c633e71400360f027f8f2232c35aa0bd/README.md",
+          "path": "nunit__nunit.readme",
+          "bytes": 6661
+        },
+        {
+          "repository": "nunit/nunit",
+          "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/nunit/nunit/c5efff51c633e71400360f027f8f2232c35aa0bd/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "nunit__nunit__global.json",
+          "bytes": 111,
+          "sha256": "af6deebcc273996f65c0243326313e27eb5b613d0529362f3a1e06856a904e7f",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\nunit__nunit__global.json"
+        },
+        {
+          "repository": "nunit/nunit",
+          "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/nunit/nunit/c5efff51c633e71400360f027f8f2232c35aa0bd/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "nunit/nunit",
+          "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/nunit/nunit/c5efff51c633e71400360f027f8f2232c35aa0bd/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "nunit/nunit",
+          "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/nunit/nunit/c5efff51c633e71400360f027f8f2232c35aa0bd/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "nunit__nunit__BUILDING.md",
+          "bytes": 6327,
+          "sha256": "e64d47386d4be636c385e8bcbf920df585b9949f103714e5b16908dc066ea341",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\nunit__nunit__BUILDING.md"
+        },
+        {
+          "repository": "nunit/nunit",
+          "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/nunit/nunit/c5efff51c633e71400360f027f8f2232c35aa0bd/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "nunit__nunit__CONTRIBUTING.md",
+          "bytes": 13806,
+          "sha256": "f4cb8bb2553cb681fda7f2c7ff5bc669f38ae1f2ebeff2a7846b7aca9b21cc4c",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\nunit__nunit__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "xunit/xunit",
+      "url": "https://github.com/xunit/xunit.git",
+      "commit": "223689559ad749755763f225e229560b05a310fc",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "xunit/xunit",
+          "commit": "223689559ad749755763f225e229560b05a310fc",
+          "status": "collected",
+          "source": "https://github.com/xunit/xunit/blob/223689559ad749755763f225e229560b05a310fc/README.md",
+          "path": "xunit__xunit.readme",
+          "bytes": 5397
+        },
+        {
+          "repository": "xunit/xunit",
+          "commit": "223689559ad749755763f225e229560b05a310fc",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/xunit/xunit/223689559ad749755763f225e229560b05a310fc/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "xunit__xunit__global.json",
+          "bytes": 139,
+          "sha256": "5ce1af8b5da8ec7694c6ea248205fbecf7e8c39e1de42e56cb5de9fbdc253bcb",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\xunit__xunit__global.json"
+        },
+        {
+          "repository": "xunit/xunit",
+          "commit": "223689559ad749755763f225e229560b05a310fc",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/xunit/xunit/223689559ad749755763f225e229560b05a310fc/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "xunit/xunit",
+          "commit": "223689559ad749755763f225e229560b05a310fc",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/xunit/xunit/223689559ad749755763f225e229560b05a310fc/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "xunit/xunit",
+          "commit": "223689559ad749755763f225e229560b05a310fc",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/xunit/xunit/223689559ad749755763f225e229560b05a310fc/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "xunit__xunit__BUILDING.md",
+          "bytes": 2004,
+          "sha256": "533c93b40466baed2511ec57d90d51a730a9b5baf1ee08527bd0a4317917daf4",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\xunit__xunit__BUILDING.md"
+        },
+        {
+          "repository": "xunit/xunit",
+          "commit": "223689559ad749755763f225e229560b05a310fc",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/xunit/xunit/223689559ad749755763f225e229560b05a310fc/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "dotnet/runtime",
+      "url": "https://github.com/dotnet/runtime.git",
+      "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "dotnet/runtime",
+          "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+          "status": "collected",
+          "source": "https://github.com/dotnet/runtime/blob/a136eff423514b6d5009991d0ec4c0ea81ba3a1b/README.md",
+          "path": "dotnet__runtime.readme",
+          "bytes": 4800
+        },
+        {
+          "repository": "dotnet/runtime",
+          "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/dotnet/runtime/a136eff423514b6d5009991d0ec4c0ea81ba3a1b/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "dotnet__runtime__global.json",
+          "bytes": 739,
+          "sha256": "68af536a6d0400333a63947908e68b2c185907ece5e0339da22ba10800394274",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\dotnet__runtime__global.json"
+        },
+        {
+          "repository": "dotnet/runtime",
+          "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/dotnet/runtime/a136eff423514b6d5009991d0ec4c0ea81ba3a1b/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "dotnet__runtime__Directory.Build.props",
+          "bytes": 30305,
+          "sha256": "b01367127b844addf4d51e9b4bef6527d30728a11af24834cd0bcfaabdad37f1",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\dotnet__runtime__Directory.Build.props"
+        },
+        {
+          "repository": "dotnet/runtime",
+          "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/dotnet/runtime/a136eff423514b6d5009991d0ec4c0ea81ba3a1b/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "dotnet/runtime",
+          "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/dotnet/runtime/a136eff423514b6d5009991d0ec4c0ea81ba3a1b/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "dotnet/runtime",
+          "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/dotnet/runtime/a136eff423514b6d5009991d0ec4c0ea81ba3a1b/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "dotnet__runtime__CONTRIBUTING.md",
+          "bytes": 15008,
+          "sha256": "bdb66d609af07adca99c283836b58bfbcfcb873ec03784b93fae46c7821f1969",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\dotnet__runtime__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "dotnet/aspnetcore",
+      "url": "https://github.com/dotnet/aspnetcore.git",
+      "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "dotnet/aspnetcore",
+          "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+          "status": "collected",
+          "source": "https://github.com/dotnet/aspnetcore/blob/f5b1c4753df80c9774b04b69ff908e0360a5b223/README.md",
+          "path": "dotnet__aspnetcore.readme",
+          "bytes": 6797
+        },
+        {
+          "repository": "dotnet/aspnetcore",
+          "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/dotnet/aspnetcore/f5b1c4753df80c9774b04b69ff908e0360a5b223/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "dotnet__aspnetcore__global.json",
+          "bytes": 878,
+          "sha256": "75400997769ee3fa68b30ce326cf677f5b9f3ce6b6a39dc5d6712e959d163636",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\dotnet__aspnetcore__global.json"
+        },
+        {
+          "repository": "dotnet/aspnetcore",
+          "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/dotnet/aspnetcore/f5b1c4753df80c9774b04b69ff908e0360a5b223/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "dotnet__aspnetcore__Directory.Build.props",
+          "bytes": 22460,
+          "sha256": "537c74ceedab6403385cc4cf195dcbf9609b91e8ea55e75bc22ee4c5fd37788d",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\dotnet__aspnetcore__Directory.Build.props"
+        },
+        {
+          "repository": "dotnet/aspnetcore",
+          "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/dotnet/aspnetcore/f5b1c4753df80c9774b04b69ff908e0360a5b223/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "dotnet__aspnetcore__Directory.Packages.props",
+          "bytes": 31891,
+          "sha256": "d8a23daffcf78b1245c73eea3ec4a3c07d6f4f25cab1c0a12d81d19460dc6456",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\dotnet__aspnetcore__Directory.Packages.props"
+        },
+        {
+          "repository": "dotnet/aspnetcore",
+          "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/dotnet/aspnetcore/f5b1c4753df80c9774b04b69ff908e0360a5b223/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "dotnet/aspnetcore",
+          "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/dotnet/aspnetcore/f5b1c4753df80c9774b04b69ff908e0360a5b223/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "dotnet__aspnetcore__CONTRIBUTING.md",
+          "bytes": 10949,
+          "sha256": "5c7fa7e68e0833327fc6f74faf4f43aa865e02608f88268b9b79e001b7569df0",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\dotnet__aspnetcore__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "StackExchange/StackExchange.Redis",
+      "url": "https://github.com/StackExchange/StackExchange.Redis.git",
+      "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "StackExchange/StackExchange.Redis",
+          "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+          "status": "unavailable",
+          "error": "'content'",
+          "source": "https://api.github.com/repos/StackExchange/StackExchange.Redis/readme?ref=8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f"
+        },
+        {
+          "repository": "StackExchange/StackExchange.Redis",
+          "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+          "file": "global.json",
+          "url": "https://raw.githubusercontent.com/StackExchange/StackExchange.Redis/8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f/global.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "StackExchange__StackExchange.Redis__global.json",
+          "bytes": 108,
+          "sha256": "7043e94b289bda2a6836d07fa96801b22ddd933207fccbdfdcf547649c17ea68",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\StackExchange__StackExchange.Redis__global.json"
+        },
+        {
+          "repository": "StackExchange/StackExchange.Redis",
+          "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+          "file": "Directory.Build.props",
+          "url": "https://raw.githubusercontent.com/StackExchange/StackExchange.Redis/8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f/Directory.Build.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "StackExchange__StackExchange.Redis__Directory.Build.props",
+          "bytes": 3445,
+          "sha256": "9660ca8f96adcbc7a31c0ebadd883814143089646e32e09adbc18a5b4d0da671",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\StackExchange__StackExchange.Redis__Directory.Build.props"
+        },
+        {
+          "repository": "StackExchange/StackExchange.Redis",
+          "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+          "file": "Directory.Packages.props",
+          "url": "https://raw.githubusercontent.com/StackExchange/StackExchange.Redis/8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f/Directory.Packages.props",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "StackExchange__StackExchange.Redis__Directory.Packages.props",
+          "bytes": 5078,
+          "sha256": "83257fcb2d9e6cf35c0bd16056ee8998c282816922a8751233d8a208aed3b31b",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\StackExchange__StackExchange.Redis__Directory.Packages.props"
+        },
+        {
+          "repository": "StackExchange/StackExchange.Redis",
+          "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+          "file": "BUILDING.md",
+          "url": "https://raw.githubusercontent.com/StackExchange/StackExchange.Redis/8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f/BUILDING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "StackExchange/StackExchange.Redis",
+          "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/StackExchange/StackExchange.Redis/8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "StackExchange__StackExchange.Redis__CONTRIBUTING.md",
+          "bytes": 833,
+          "sha256": "cde3a446edea39c0d799cebca0ff3e17232c09550707bfb4d4235fac7c38114b",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\StackExchange__StackExchange.Redis__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "fmtlib/fmt",
+      "url": "https://github.com/fmtlib/fmt.git",
+      "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "fmtlib/fmt",
+          "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+          "status": "collected",
+          "source": "https://github.com/fmtlib/fmt/blob/f66293d715a216080032708ff9e725b6d4e5017f/README.md",
+          "path": "fmtlib__fmt.readme",
+          "bytes": 10037
+        },
+        {
+          "repository": "fmtlib/fmt",
+          "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/fmtlib/fmt/f66293d715a216080032708ff9e725b6d4e5017f/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "fmtlib__fmt__CMakeLists.txt",
+          "bytes": 22885,
+          "sha256": "4051d0d72b7bb8283f057d2bbf991dff92f988b08c3055932ddc75f3a05cefa7",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\fmtlib__fmt__CMakeLists.txt"
+        },
+        {
+          "repository": "fmtlib/fmt",
+          "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/fmtlib/fmt/f66293d715a216080032708ff9e725b6d4e5017f/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "fmtlib/fmt",
+          "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/fmtlib/fmt/f66293d715a216080032708ff9e725b6d4e5017f/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "fmtlib/fmt",
+          "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/fmtlib/fmt/f66293d715a216080032708ff9e725b6d4e5017f/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "fmtlib/fmt",
+          "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/fmtlib/fmt/f66293d715a216080032708ff9e725b6d4e5017f/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "fmtlib__fmt__CONTRIBUTING.md",
+          "bytes": 710,
+          "sha256": "be39c4f99e35a65dc2212867fc13a58478c0591e2e1e523cc07a9e77a0c681f3",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\fmtlib__fmt__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "gabime/spdlog",
+      "url": "https://github.com/gabime/spdlog.git",
+      "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "gabime/spdlog",
+          "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+          "status": "collected",
+          "source": "https://github.com/gabime/spdlog/blob/e6a32f33494ee84b6e4357c4a2a29e84337c1555/README.md",
+          "path": "gabime__spdlog.readme",
+          "bytes": 19925
+        },
+        {
+          "repository": "gabime/spdlog",
+          "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/gabime/spdlog/e6a32f33494ee84b6e4357c4a2a29e84337c1555/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "gabime__spdlog__CMakeLists.txt",
+          "bytes": 20847,
+          "sha256": "0b0cf650181f14f05e68d59c0e3f6e2645a9cfa9b327dd8145de63edbfbb4624",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\gabime__spdlog__CMakeLists.txt"
+        },
+        {
+          "repository": "gabime/spdlog",
+          "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/gabime/spdlog/e6a32f33494ee84b6e4357c4a2a29e84337c1555/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "gabime/spdlog",
+          "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/gabime/spdlog/e6a32f33494ee84b6e4357c4a2a29e84337c1555/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "gabime/spdlog",
+          "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/gabime/spdlog/e6a32f33494ee84b6e4357c4a2a29e84337c1555/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "gabime/spdlog",
+          "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/gabime/spdlog/e6a32f33494ee84b6e4357c4a2a29e84337c1555/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "catchorg/Catch2",
+      "url": "https://github.com/catchorg/Catch2.git",
+      "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "catchorg/Catch2",
+          "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+          "status": "collected",
+          "source": "https://github.com/catchorg/Catch2/blob/35d98071b9871d8be82c136e7e4f223be5261ffc/README.md",
+          "path": "catchorg__Catch2.readme",
+          "bytes": 4160
+        },
+        {
+          "repository": "catchorg/Catch2",
+          "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/catchorg/Catch2/35d98071b9871d8be82c136e7e4f223be5261ffc/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "catchorg__Catch2__CMakeLists.txt",
+          "bytes": 8392,
+          "sha256": "3a5dec3ae7408974462331f4d96e8b1f214d2c058950177b6b58c49d66cff892",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\catchorg__Catch2__CMakeLists.txt"
+        },
+        {
+          "repository": "catchorg/Catch2",
+          "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/catchorg/Catch2/35d98071b9871d8be82c136e7e4f223be5261ffc/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "catchorg__Catch2__CMakePresets.json",
+          "bytes": 1482,
+          "sha256": "4ccdbb51701e81baaa7f61202e91b045ef5c1d20e61430018a3f14ca7657494d",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\catchorg__Catch2__CMakePresets.json"
+        },
+        {
+          "repository": "catchorg/Catch2",
+          "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/catchorg/Catch2/35d98071b9871d8be82c136e7e4f223be5261ffc/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "catchorg/Catch2",
+          "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/catchorg/Catch2/35d98071b9871d8be82c136e7e4f223be5261ffc/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "catchorg__Catch2__conanfile.py",
+          "bytes": 5107,
+          "sha256": "587731f9b424c642a78544c83e66dd49f204b717c51621844ffea588eca2c8d3",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\catchorg__Catch2__conanfile.py"
+        },
+        {
+          "repository": "catchorg/Catch2",
+          "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/catchorg/Catch2/35d98071b9871d8be82c136e7e4f223be5261ffc/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "google/googletest",
+      "url": "https://github.com/google/googletest.git",
+      "commit": "c502cb4da473fc2596097cd49317690171900688",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "google/googletest",
+          "commit": "c502cb4da473fc2596097cd49317690171900688",
+          "status": "collected",
+          "source": "https://github.com/google/googletest/blob/c502cb4da473fc2596097cd49317690171900688/README.md",
+          "path": "google__googletest.readme",
+          "bytes": 5270
+        },
+        {
+          "repository": "google/googletest",
+          "commit": "c502cb4da473fc2596097cd49317690171900688",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/google/googletest/c502cb4da473fc2596097cd49317690171900688/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "google__googletest__CMakeLists.txt",
+          "bytes": 986,
+          "sha256": "e75c65d8fc992b3fbc0bdab9669944996166ca64dd4383e2f2eca2ecc345dbd9",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\google__googletest__CMakeLists.txt"
+        },
+        {
+          "repository": "google/googletest",
+          "commit": "c502cb4da473fc2596097cd49317690171900688",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/google/googletest/c502cb4da473fc2596097cd49317690171900688/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "google/googletest",
+          "commit": "c502cb4da473fc2596097cd49317690171900688",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/google/googletest/c502cb4da473fc2596097cd49317690171900688/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "google/googletest",
+          "commit": "c502cb4da473fc2596097cd49317690171900688",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/google/googletest/c502cb4da473fc2596097cd49317690171900688/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "google/googletest",
+          "commit": "c502cb4da473fc2596097cd49317690171900688",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/google/googletest/c502cb4da473fc2596097cd49317690171900688/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "google__googletest__CONTRIBUTING.md",
+          "bytes": 5690,
+          "sha256": "f3ebba9e9dcf173b241a09082c73bccb0f2ea742ae9d7892bbaedaf928bca007",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\google__googletest__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "nlohmann/json",
+      "url": "https://github.com/nlohmann/json.git",
+      "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "nlohmann/json",
+          "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+          "status": "collected",
+          "source": "https://github.com/nlohmann/json/blob/0d64be771432e05b25eca119918c666cf8e9aa0e/README.md",
+          "path": "nlohmann__json.readme",
+          "bytes": 129090
+        },
+        {
+          "repository": "nlohmann/json",
+          "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/nlohmann/json/0d64be771432e05b25eca119918c666cf8e9aa0e/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "nlohmann__json__CMakeLists.txt",
+          "bytes": 11412,
+          "sha256": "aeebc782870174ff2f334ab2dc11693ecc032fd31ce77c78c3d507c00f590377",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\nlohmann__json__CMakeLists.txt"
+        },
+        {
+          "repository": "nlohmann/json",
+          "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/nlohmann/json/0d64be771432e05b25eca119918c666cf8e9aa0e/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "nlohmann/json",
+          "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/nlohmann/json/0d64be771432e05b25eca119918c666cf8e9aa0e/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "nlohmann/json",
+          "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/nlohmann/json/0d64be771432e05b25eca119918c666cf8e9aa0e/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "nlohmann/json",
+          "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/nlohmann/json/0d64be771432e05b25eca119918c666cf8e9aa0e/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "google/benchmark",
+      "url": "https://github.com/google/benchmark.git",
+      "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "google/benchmark",
+          "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+          "status": "collected",
+          "source": "https://github.com/google/benchmark/blob/7440d55e581abea0a69bc29967df8b0dd9a66b97/README.md",
+          "path": "google__benchmark.readme",
+          "bytes": 11364
+        },
+        {
+          "repository": "google/benchmark",
+          "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/google/benchmark/7440d55e581abea0a69bc29967df8b0dd9a66b97/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "google__benchmark__CMakeLists.txt",
+          "bytes": 14921,
+          "sha256": "b8e1413c132360def72b744295b93d31c883c6de65b7093c84fae674ef743833",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\google__benchmark__CMakeLists.txt"
+        },
+        {
+          "repository": "google/benchmark",
+          "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/google/benchmark/7440d55e581abea0a69bc29967df8b0dd9a66b97/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "google/benchmark",
+          "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/google/benchmark/7440d55e581abea0a69bc29967df8b0dd9a66b97/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "google/benchmark",
+          "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/google/benchmark/7440d55e581abea0a69bc29967df8b0dd9a66b97/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "google/benchmark",
+          "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/google/benchmark/7440d55e581abea0a69bc29967df8b0dd9a66b97/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "google__benchmark__CONTRIBUTING.md",
+          "bytes": 2544,
+          "sha256": "f18839c531e20a84e79cff2703de4930a0616bcaa324498d6f121f8bf0003518",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\google__benchmark__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "neargye/magic_enum",
+      "url": "https://github.com/neargye/magic_enum.git",
+      "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "neargye/magic_enum",
+          "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+          "status": "collected",
+          "source": "https://github.com/Neargye/magic_enum/blob/dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3/README.md",
+          "path": "neargye__magic_enum.readme",
+          "bytes": 13285
+        },
+        {
+          "repository": "neargye/magic_enum",
+          "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/neargye/magic_enum/dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "neargye__magic_enum__CMakeLists.txt",
+          "bytes": 16024,
+          "sha256": "da2dc9c2a1240147349bdfa44ae5a67f18bf3cb6911e830b3ec976abb0f987fe",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\neargye__magic_enum__CMakeLists.txt"
+        },
+        {
+          "repository": "neargye/magic_enum",
+          "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/neargye/magic_enum/dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "neargye/magic_enum",
+          "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/neargye/magic_enum/dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "neargye/magic_enum",
+          "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/neargye/magic_enum/dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "neargye/magic_enum",
+          "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/neargye/magic_enum/dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "jarro2783/cxxopts",
+      "url": "https://github.com/jarro2783/cxxopts.git",
+      "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "jarro2783/cxxopts",
+          "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+          "status": "collected",
+          "source": "https://github.com/jarro2783/cxxopts/blob/2f6a03ff0449048091804f3f967b2c6c71ae7d40/README.md",
+          "path": "jarro2783__cxxopts.readme",
+          "bytes": 12920
+        },
+        {
+          "repository": "jarro2783/cxxopts",
+          "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/jarro2783/cxxopts/2f6a03ff0449048091804f3f967b2c6c71ae7d40/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "jarro2783__cxxopts__CMakeLists.txt",
+          "bytes": 2997,
+          "sha256": "df12665ce0cf35052057bbc54adf33db1896f8d59604ee1792ed021789bdbfb5",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\jarro2783__cxxopts__CMakeLists.txt"
+        },
+        {
+          "repository": "jarro2783/cxxopts",
+          "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/jarro2783/cxxopts/2f6a03ff0449048091804f3f967b2c6c71ae7d40/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "jarro2783/cxxopts",
+          "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/jarro2783/cxxopts/2f6a03ff0449048091804f3f967b2c6c71ae7d40/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "jarro2783/cxxopts",
+          "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/jarro2783/cxxopts/2f6a03ff0449048091804f3f967b2c6c71ae7d40/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "jarro2783/cxxopts",
+          "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/jarro2783/cxxopts/2f6a03ff0449048091804f3f967b2c6c71ae7d40/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "CLIUtils/CLI11",
+      "url": "https://github.com/CLIUtils/CLI11.git",
+      "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "CLIUtils/CLI11",
+          "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+          "status": "collected",
+          "source": "https://github.com/CLIUtils/CLI11/blob/e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f/README.md",
+          "path": "CLIUtils__CLI11.readme",
+          "bytes": 144258
+        },
+        {
+          "repository": "CLIUtils/CLI11",
+          "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/CLIUtils/CLI11/e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "CLIUtils__CLI11__CMakeLists.txt",
+          "bytes": 9198,
+          "sha256": "439257f52875d8196f7ffc51c293da4fb5d89077c2675b589f2c8845f00ce0b5",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\CLIUtils__CLI11__CMakeLists.txt"
+        },
+        {
+          "repository": "CLIUtils/CLI11",
+          "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/CLIUtils/CLI11/e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "CLIUtils__CLI11__CMakePresets.json",
+          "bytes": 3204,
+          "sha256": "65039740866543496dd6860f5965ec896ef9112ddb0d07114aa0e537a7f6d036",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\CLIUtils__CLI11__CMakePresets.json"
+        },
+        {
+          "repository": "CLIUtils/CLI11",
+          "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/CLIUtils/CLI11/e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "CLIUtils/CLI11",
+          "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/CLIUtils/CLI11/e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "CLIUtils/CLI11",
+          "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/CLIUtils/CLI11/e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "libuv/libuv",
+      "url": "https://github.com/libuv/libuv.git",
+      "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "libuv/libuv",
+          "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+          "status": "collected",
+          "source": "https://github.com/libuv/libuv/blob/26f0ed0d723770a01cb8057a1f01595e65bd21cc/README.md",
+          "path": "libuv__libuv.readme",
+          "bytes": 9987
+        },
+        {
+          "repository": "libuv/libuv",
+          "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/libuv/libuv/26f0ed0d723770a01cb8057a1f01595e65bd21cc/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "libuv__libuv__CMakeLists.txt",
+          "bytes": 33301,
+          "sha256": "a84cbb48bfcf289b3287b2622852444d7385899dde29dc842bfc5a1c77a9ec26",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\libuv__libuv__CMakeLists.txt"
+        },
+        {
+          "repository": "libuv/libuv",
+          "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/libuv/libuv/26f0ed0d723770a01cb8057a1f01595e65bd21cc/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "libuv/libuv",
+          "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/libuv/libuv/26f0ed0d723770a01cb8057a1f01595e65bd21cc/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "libuv/libuv",
+          "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/libuv/libuv/26f0ed0d723770a01cb8057a1f01595e65bd21cc/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "libuv/libuv",
+          "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/libuv/libuv/26f0ed0d723770a01cb8057a1f01595e65bd21cc/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "libuv__libuv__CONTRIBUTING.md",
+          "bytes": 5740,
+          "sha256": "0bcb9159beff49698e149e0c890a66f4bedcbd7bf3785547d71013a5d8a8605c",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\libuv__libuv__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "madler/zlib",
+      "url": "https://github.com/madler/zlib.git",
+      "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "madler/zlib",
+          "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+          "status": "collected",
+          "source": "https://github.com/madler/zlib/blob/358aaf67b33c3f87cbf03e6bd988507f896e05f6/README",
+          "path": "madler__zlib.readme",
+          "bytes": 5295
+        },
+        {
+          "repository": "madler/zlib",
+          "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/madler/zlib/358aaf67b33c3f87cbf03e6bd988507f896e05f6/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "madler__zlib__CMakeLists.txt",
+          "bytes": 13502,
+          "sha256": "6d84708a1181978fef260922ce207ce1fb3a67d23b54fc247efe6092a7bee474",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\madler__zlib__CMakeLists.txt"
+        },
+        {
+          "repository": "madler/zlib",
+          "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/madler/zlib/358aaf67b33c3f87cbf03e6bd988507f896e05f6/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "madler/zlib",
+          "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/madler/zlib/358aaf67b33c3f87cbf03e6bd988507f896e05f6/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "madler/zlib",
+          "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/madler/zlib/358aaf67b33c3f87cbf03e6bd988507f896e05f6/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "madler/zlib",
+          "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/madler/zlib/358aaf67b33c3f87cbf03e6bd988507f896e05f6/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "madler__zlib__CONTRIBUTING.md",
+          "bytes": 601,
+          "sha256": "e05837c38d1f598e60401fd1800269c4b8b1ffb80fdb56c8e9389bd7b99c3131",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\madler__zlib__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "Cyan4973/xxHash",
+      "url": "https://github.com/Cyan4973/xxHash.git",
+      "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "Cyan4973/xxHash",
+          "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+          "status": "collected",
+          "source": "https://github.com/Cyan4973/xxHash/blob/2ec67caeb18ec15ae60c0853174331089acddfc0/README.md",
+          "path": "Cyan4973__xxHash.readme",
+          "bytes": 18267
+        },
+        {
+          "repository": "Cyan4973/xxHash",
+          "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/Cyan4973/xxHash/2ec67caeb18ec15ae60c0853174331089acddfc0/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "Cyan4973/xxHash",
+          "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/Cyan4973/xxHash/2ec67caeb18ec15ae60c0853174331089acddfc0/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "Cyan4973/xxHash",
+          "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/Cyan4973/xxHash/2ec67caeb18ec15ae60c0853174331089acddfc0/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "Cyan4973/xxHash",
+          "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/Cyan4973/xxHash/2ec67caeb18ec15ae60c0853174331089acddfc0/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "Cyan4973/xxHash",
+          "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/Cyan4973/xxHash/2ec67caeb18ec15ae60c0853174331089acddfc0/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "404"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "p-ranav/indicators",
+      "url": "https://github.com/p-ranav/indicators.git",
+      "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "p-ranav/indicators",
+          "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+          "status": "collected",
+          "source": "https://github.com/p-ranav/indicators/blob/3872f37abd90d7557bac5f834bfb45bd6c75259a/README.md",
+          "path": "p-ranav__indicators.readme",
+          "bytes": 30929
+        },
+        {
+          "repository": "p-ranav/indicators",
+          "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/p-ranav/indicators/3872f37abd90d7557bac5f834bfb45bd6c75259a/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "p-ranav__indicators__CMakeLists.txt",
+          "bytes": 4052,
+          "sha256": "15ff88589eb4f79ad1c1b8e839fcb547d108f2e0c1d16de0c34e178cbe57ee81",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\p-ranav__indicators__CMakeLists.txt"
+        },
+        {
+          "repository": "p-ranav/indicators",
+          "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/p-ranav/indicators/3872f37abd90d7557bac5f834bfb45bd6c75259a/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "p-ranav/indicators",
+          "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/p-ranav/indicators/3872f37abd90d7557bac5f834bfb45bd6c75259a/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "p-ranav/indicators",
+          "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/p-ranav/indicators/3872f37abd90d7557bac5f834bfb45bd6c75259a/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "p-ranav__indicators__conanfile.py",
+          "bytes": 2983,
+          "sha256": "d4f15af4af547001280eea187ea59dd468abf7e71560997c160f343d20a04932",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\p-ranav__indicators__conanfile.py"
+        },
+        {
+          "repository": "p-ranav/indicators",
+          "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/p-ranav/indicators/3872f37abd90d7557bac5f834bfb45bd6c75259a/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "p-ranav__indicators__CONTRIBUTING.md",
+          "bytes": 314,
+          "sha256": "c060a93be8a71fc2bf8639efa9c5a998acc79a7527d4db374865e0c3a0889c77",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\p-ranav__indicators__CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "family": "cpp",
+      "repository": "onqtam/doctest",
+      "url": "https://github.com/onqtam/doctest.git",
+      "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified",
+      "reference_build": {
+        "status": "not_run",
+        "commands": null,
+        "prerequisites": null,
+        "expected_outcome": null
+      },
+      "reference_test": {
+        "status": "not_run",
+        "commands": null,
+        "expected_counts": null
+      },
+      "declared_metadata": {},
+      "evidence": [
+        {
+          "repository": "onqtam/doctest",
+          "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+          "status": "unavailable",
+          "error": "'content'",
+          "source": "https://api.github.com/repos/onqtam/doctest/readme?ref=d44d4f6e66232d716af82f00a063759e9d0e50d6"
+        },
+        {
+          "repository": "onqtam/doctest",
+          "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+          "file": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/onqtam/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/CMakeLists.txt",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "onqtam__doctest__CMakeLists.txt",
+          "bytes": 7711,
+          "sha256": "0e916bb765aad32e26ad9d7a99e122414ecfc650832ab17b291f02591bbb4e8c",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\onqtam__doctest__CMakeLists.txt"
+        },
+        {
+          "repository": "onqtam/doctest",
+          "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+          "file": "CMakePresets.json",
+          "url": "https://raw.githubusercontent.com/onqtam/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/CMakePresets.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "onqtam/doctest",
+          "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+          "file": "vcpkg.json",
+          "url": "https://raw.githubusercontent.com/onqtam/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/vcpkg.json",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "onqtam/doctest",
+          "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+          "file": "conanfile.py",
+          "url": "https://raw.githubusercontent.com/onqtam/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/conanfile.py",
+          "curl_exit": 0,
+          "http_status": "404"
+        },
+        {
+          "repository": "onqtam/doctest",
+          "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+          "file": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/onqtam/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/CONTRIBUTING.md",
+          "curl_exit": 0,
+          "http_status": "200",
+          "evidence_file": "onqtam__doctest__CONTRIBUTING.md",
+          "bytes": 8574,
+          "sha256": "88c3f2c24836f7d8a6635aef56068c63385c6ef16b9e1febb416b783f5f89844",
+          "evidence_path": "E:\\temp\\cdas-validation-evidence\\candidate-manifests-attempt-1\\onqtam__doctest__CONTRIBUTING.md"
+        }
+      ]
+    }
+  ]
+}

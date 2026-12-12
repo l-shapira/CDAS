@@ -1,0 +1,81 @@
+{
+  "schema": "cdas.validation.repository-assessment.v1",
+  "assessment_state": "partial_candidate_evidence",
+  "repository": "Cyan4973/xxHash",
+  "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+  "source_root": "E:\\temp\\cdas-validation-corpus\\Cyan4973__xxHash--a51a1440-c1ee-4bfe-a909-7af5b7d6dbb6",
+  "source_completeness": "acquired at exact pin, clean checkout, no submodules",
+  "ground_truth": {
+    "build": {"source": "README.md: Getting started", "command": "make", "expected": "Build library and xxhsum"},
+    "tests": {"source": "Makefile:256, 611-612", "command": "make check", "expected": "Project check target exits successfully"},
+    "reference": {
+      "record": "E:\\temp\\cdas-validation-evidence\\xxhash-reference-attempt-1\\02e086fe-54f0-4a4c-917e-5199bb453cfb\\reference.json",
+      "command": "make check",
+      "image_id": "sha256:435c3cbc2ad1c25fbc1684c367808ff0ca2035a1bed56734a40165ab5cd7e3bd",
+      "state": "native_command_observed",
+      "exit_code": 0,
+      "tests_reported_in_native_stderr": 49948,
+      "cleanup": "absent"
+    }
+  },
+  "cdas": {
+    "source_binding_digest": "cfe1eda98b5da51e4fe1145ed6ef5719388fb73f98e28f082f1b7c197e65af3e",
+    "preview": {
+      "record": "E:\\temp\\cdas-validation-evidence\\xxhash-cdas-preview\\batch-5000d4c6-efa2-4bee-aa7d-f5b8d2ed5ffc.json",
+      "state": "discovery_captured",
+      "environment_units": ["make:tests/bench/Makefile", "make:tests/collisions/Makefile"],
+      "root_makefile": "captured as collector evidence but absent from environment units",
+      "root_cause_source": {
+        "file": "packages/runner/src/env-discover.ts",
+        "lines": "544; within helper at line 39",
+        "mechanism": "makeRoots tests whether a parent directory contains a nested Makefile using within(dirOf(p), dirOf(q)). For the root Makefile, dirOf(p) is the empty string and within('', childPath) returns true, so the root Makefile is incorrectly discarded whenever a nested Makefile exists.",
+        "reproduced_with_compiled_parser": "validation/probe_environment_discovery.mjs emitted cmake:build/cmake/CMakeLists.txt and the two nested Make units, but no make:Makefile, although git ls-files includes Makefile."
+      },
+      "uncovered_sources": {"cpp": 64},
+      "configuration_blockers": 0,
+      "discovery_problems": 0
+    },
+    "build_attempt": {
+      "review_id": "0daabd94-49ae-4bf9-a616-c55e9a9c4ed0",
+      "environment_plan_identity": "sha256:36fc814e43774042568602a3d6d9d1d4f02544675a66908ff6b5f094499a2c5a",
+      "status": "BLOCKED",
+      "reason": "MCP caller timed out at 900 seconds and canceled the active request; CDAS later confirmed worker canceled before start",
+      "commands_executed": 0,
+      "resource_events": "A toolchain image was built and marked BUILT_UNAPPROVED; no project package was planned. Container cleanup was observed.",
+      "toolchain_plan": {
+        "image_digest": "sha256:1ec22d33e8025a8f852f3cff672c132b8b49a1a1e22385eb1184413e0321c5f1",
+        "requirements": ["GCC 14.4.0 (existing base)", "Make 4.4.1 (existing base)", "CMake 3.31.12 (verified archive)", "Clang 19.1.7 (verified archive)", "Node 26.12.1 (verified archive)", "C++ standard 14"],
+        "project_packages": 0,
+      "approval_state": "user approved all downloads for this testing; explicit per-run download approval was supplied"
+      }
+    }
+  },
+  "cdas_test_attempt": {
+    "review_id": "51c44355-25a9-4f7c-aa61-651a1ecb82c7",
+    "environment_plan_identity": "sha256:8b786c47c5287098c40ddee07aa404ca96f84d7b308f297d824e05864d0b5e1d",
+    "source_binding_digest": "cfe1eda98b5da51e4fe1145ed6ef5719388fb73f98e28f082f1b7c197e65af3e",
+    "status": "EXECUTION_FAILED",
+    "execution_complete": false,
+    "elapsed_ms": 903815,
+    "commands": [
+      {"command": "node .cdas-tools/audit_cdas_cpp_makefile.mjs tests/bench --allow-make --full", "exit_code": 2, "kind": "CDAS-generated preflight"},
+      {"command": "make -C tests/bench", "state": "PREREQUISITE_BLOCKED"},
+      {"command": "make -C tests/collisions test", "state": "FETCH_CANCELLED before start"}
+    ],
+    "evidence": {
+      "report": "E:\\temp\\reports\\cdas-report-Cyan4973__xxHash--a51a1440-c1ee-4bfe-a909-7af5b7d6dbb6.txt",
+      "report_sha256": "C9874D3FBAF2D0E4BAF0CF2DC6FA95ACBEA2EE843348CA651CA7F6A4612F7034",
+      "raw": "E:\\temp\\reports\\cdas-report-Cyan4973__xxHash--a51a1440-c1ee-4bfe-a909-7af5b7d6dbb6.details\\cdas_test.txt",
+      "raw_sha256": "D22710BA6A6DBA06B27230C52C94D41F9F2F30520CB04D17DC68589EDB1F50CD",
+      "run_manifest": "E:\\temp\\cache\\dede\\51c44355-25a9-4f7c-aa61-651a1ecb82c7\\run-cc6b768e-5031-430a-adb6-d64400f9ee9a\\run-manifest.json"
+    },
+    "observed_failure": "Two generated make builds in tests/bench failed because the root xxhash.h was absent in the nested-unit context; planned bench build was prerequisite-blocked."
+  },
+  "assessment": {
+    "classification": "confirmed_cdas_caused_supported_path_failure",
+    "finding": true,
+    "finding_id": "CDAS-ENV-MAKE-ROOT-001",
+    "severity": "High",
+    "reason": "The supported root Make workflow is omitted when nested Makefiles exist. CDAS then selects nested benchmark scope, its generated preflight fails twice against the missing root header, the planned build is blocked, and no root check runs. Independent root make check passes 49,948 checks. The separate collisions group was canceled by the caller timeout; no outcome is claimed for that group."
+  }
+}

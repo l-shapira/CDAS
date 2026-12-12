@@ -1,0 +1,16 @@
+{
+  "name": "@cdas/requirements",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "dependencies": {
+    "@cdas/core": "^0.0.0",
+    "@cdas/findings": "^0.0.0",
+    "@cdas/repo-intel": "^0.0.0",
+    "@cdas/store": "^0.0.0",
+    "zod": "^4.6.5"
+  }
+}

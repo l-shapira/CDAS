@@ -1,0 +1,8 @@
+# Golden files are compared byte-for-byte; never convert line endings.
+packages/*/test/golden/** -text
+# Pinned scanner configuration is verified by SHA-256; never convert line endings.
+scanner-config/** -text
+# Shipped advisory determinations list their evidence files by SHA-256; never convert line endings.
+packages/runner/determinations/** -text
+# The DEDE runtime fingerprint identifies the checked-in distribution bytes.
+packages/dede/dist/** -text

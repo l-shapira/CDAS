@@ -1,0 +1,13 @@
+{
+  "name": "@cdas/findings",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@cdas/core": "^0.0.0",
+    "@cdas/store": "^0.0.0",
+    "zod": "^4.6.5"
+  }
+}

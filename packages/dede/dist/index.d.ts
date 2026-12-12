@@ -1,0 +1,13 @@
+export * from './types.js';
+export { canonical, digest, digestBytes, relativePath } from './canonical.js';
+export { selectVersion } from './versions.js';
+export { discoveryCoverage } from './coverage.js';
+export { capture } from './capture.js';
+export { plan } from './plan.js';
+export { reconcile, type ReconcileInputs } from './reconcile.js';
+export { sanitizer, type PrivacyPolicy } from './privacy.js';
+export { diagnostics } from './diagnostics.js';
+export { parserFor, workspacePatterns } from './discovery.js';
+export { createDocument, exportBundle, loadBundle, renderMarkdown, prepareDispatch, environmentSchema, validate, type LoadContext, type ArtifactReader, type PortableOptions } from './portable.js';
+export type { CollectorAdapter } from './capture.js';
+export { associateProjects, projectIdentity, CAPABILITIES } from './association.js';

@@ -1,0 +1,18 @@
+{
+  "schema": "cdas.validation.pin-reconciliation.v1",
+  "candidate_pin_count": 50,
+  "unresolved_pin_lookups": 2,
+  "acquired_count": 50,
+  "cataloged_complete_count": 50,
+  "pin_to_acquisition_match": true,
+  "acquisition_to_catalog_match": true,
+  "missing_from_acquisition": [],
+  "extra_in_acquisition": [],
+  "missing_from_catalog": [],
+  "extra_in_catalog": [],
+  "evidence": [
+    "validation/candidate_pins.json",
+    "E:\\temp\\cdas-validation-corpus\\acquisition-reconciled-20261211-v2.json",
+    "E:\\temp\\cdas-validation-evidence\\source-catalog-recheck-20261211.json"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "cdas.validation.repository-assessment.v1",
+  "assessment_state": "partial_candidate_evidence",
+  "repository": "madler/zlib",
+  "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+  "source_root": "E:\\temp\\cdas-validation-corpus\\madler__zlib--a87ab0c7-ef8c-4d28-ac5a-18f03dbb9aba",
+  "source_completeness": "pinned clean checkout; gitlinks verified by acquisition/catalog harness",
+  "ground_truth": {
+    "primary_procedure": {
+      "source": "README:16-17",
+      "text": "./configure; make test",
+      "runtime": "GCC toolchain in digest-pinned gcc image",
+      "prerequisites": "No project dependencies fetched; offline native build completed in the image",
+      "expected_outcome": "Configure, compile, and test commands exit successfully"
+    },
+    "reference_attempts": [
+      {
+        "state": "incomplete",
+        "record": "E:\\temp\\cdas-validation-evidence\\reference-zlib-attempt-2\\3b7a3e1f-9f33-4d80-b7a6-03f995508e00\\reference.json",
+        "reason": "Git checkout command treated FETCH_HEAD as a path"
+      },
+      {
+        "state": "incomplete",
+        "record": "E:\\temp\\cdas-validation-evidence\\reference-zlib-attempt-3\\d9cd466b-d1f1-4f3e-8ad6-4cc9c3f4d9fb\\reference.json",
+        "reason": "Shallow local source fetch did not update shallow boundaries"
+      },
+      {
+        "state": "native_command_observed",
+        "record": "E:\\temp\\cdas-validation-evidence\\reference-zlib-attempt-4\\cdc924c6-2366-47dd-8b05-fcefa8a40c15\\reference.json",
+        "command": "./configure && make test",
+        "image_id": "sha256:435c3cbc2ad1c25fbc1684c367808ff0ca2035a1bed56734a40165ab5cd7e3bd",
+        "exit_code": 0,
+        "observed": ["zlib test OK", "zlib shared test OK", "zlib 64-bit test OK"],
+        "cleanup": "absent",
+        "resource_sample_method": "docker stats sampled maxima; lower bound, not exact peak"
+      }
+    ]
+  },
+  "cdas": {
+    "source_binding_digest": "846d716ad6c274b2cb37eb5b8c747587bc94f5cd0b0b0e8dfacb7d052893573d",
+    "preview": {
+      "state": "discovery_captured",
+      "record": "E:\\temp\\cdas-validation-evidence\\zlib-cdas-preview\\batch-a116a6f5-147f-49a1-96fa-afa917d9cd1e.json",
+      "configuration_blockers": 0,
+      "discovery_problems": 0,
+      "notes": "Identified 194 environment units across the repository; preview only."
+    },
+    "build_and_test": {
+      "state": "NEEDS_SPECIFICATION",
+      "report": "E:\\temp\\reports\\cdas-report-madler__zlib--a87ab0c7-ef8c-4d28-ac5a-18f03dbb9aba.txt",
+      "execution_complete": false,
+      "commands_executed": 0,
+      "host_results": "absent",
+      "blockers": [
+        "CMake contribution requires a C++ standard; the repository has no applicable exact/default specification for that unit.",
+        "The checkout contains .NET contribution projects, including a target without an approved Linux runtime."
+      ]
+    }
+  },
+  "assessment": {
+    "classification": "inconclusive",
+    "finding": false,
+    "reason": "The native root procedure passed independently. CDAS did not execute. Whether whole-repository contribution blockers should prevent root-project execution has not been established as a requirement."
+  }
+}

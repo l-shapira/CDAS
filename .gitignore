@@ -1,0 +1,16 @@
+node_modules/
+dist/
+!/packages/dede/dist/
+*.tsbuildinfo
+archive.ignore/
+packages/airmf/
+tools/cdas-roslyn/bin/
+tools/cdas-roslyn/obj/
+temp/
+.codex/config.toml
+.claude/settings.local.json
+/.mcp.json
+/cdas-config.json
+/reports/
+/legacy/
+${CDAS_TEMP_DIR}/

@@ -1,0 +1,437 @@
+{
+  "schema": "cdas.validation.metrics-input.v1",
+  "records": [
+    {
+      "repository": "pallets/flask",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {
+        "attempt_status": "INCOMPLETE",
+        "final_status": "INCOMPLETE",
+        "build_status": "NOT_RUN",
+        "test_status": "NOT_RUN",
+        "environment_preparation_status": "BLOCKED",
+        "dependency_resolution_status": "BLOCKED"
+      },
+      "pin": "49943b5a94413a530761350f04e896f76e8d620e"
+    },
+    {
+      "repository": "pallets/click",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "656c391b60c93f2cb052967f7e9c66a8d678900d"
+    },
+    {
+      "repository": "pallets/jinja",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "5ef70112a1ff19c05324ff889dd30405b1002044"
+    },
+    {
+      "repository": "pallets/werkzeug",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f"
+    },
+    {
+      "repository": "psf/requests",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "76dfda3dbbe33933fa68700320ad889a3b97aa6a"
+    },
+    {
+      "repository": "encode/httpx",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "e347fb5e93b91f7cf63a575f595f33db8d90fe20"
+    },
+    {
+      "repository": "pytest-dev/pytest",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "29fb1dbcbb1355b15a60022a5670f3c8620789f8"
+    },
+    {
+      "repository": "pydantic/pydantic",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "5f7bc4174d0e053fc896eea3354e770583961d99"
+    },
+    {
+      "repository": "tiangolo/fastapi",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "91a970723a78d4d7fc0ec91f67a143c5eb61a616"
+    },
+    {
+      "repository": "django/django",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "27c5302811c4141416842c28ab675a35681187b4"
+    },
+    {
+      "repository": "psf/black",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1"
+    },
+    {
+      "repository": "python-attrs/attrs",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "024bf0140284fa1c8134d3b0e2d950438c54ee4a"
+    },
+    {
+      "repository": "pypa/packaging",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "425291b989abca4e01e429e6ff08c8cc378b6a66"
+    },
+    {
+      "repository": "expressjs/express",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "43fca52d28a422c8be48fd489cbd4f2d6152bab6"
+    },
+    {
+      "repository": "fastify/fastify",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478"
+    },
+    {
+      "repository": "lodash/lodash",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8"
+    },
+    {
+      "repository": "axios/axios",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "26fd9fd43a0c8690341a4254abcd60649c27e9c2"
+    },
+    {
+      "repository": "chalk/chalk",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "72110019e147683f60e13fa0ff5c14a0c27cd9fe"
+    },
+    {
+      "repository": "motdotla/dotenv",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {
+        "attempt_status": "INCOMPLETE",
+        "final_status": "INCOMPLETE",
+        "build_status": "NOT_RUN",
+        "test_status": "NOT_RUN",
+        "environment_preparation_status": "BLOCKED",
+        "dependency_resolution_status": "BLOCKED"
+      },
+      "pin": "4c5450405612e4368e0d46d44da01942cf22a707"
+    },
+    {
+      "repository": "colinhacks/zod",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "9758cb66f47e82328f80ca59974dad0707f9ed48"
+    },
+    {
+      "repository": "sindresorhus/got",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "25cb4bfae8cee947865f508cf66bc3fd8ab86569"
+    },
+    {
+      "repository": "jestjs/jest",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "a47fa649a8f20e79f7740d59941e2388cfe89a51"
+    },
+    {
+      "repository": "vitest-dev/vitest",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "53f2b9da8f4010887345e13379b3f224ee909d24"
+    },
+    {
+      "repository": "expressjs/cors",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "5317ebe670db2aaebc1d496eb5d33493deefb3ed"
+    },
+    {
+      "repository": "Humanizr/Humanizer",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "4574b93883bf48e3f0f3bca73297054537317ab2"
+    },
+    {
+      "repository": "App-vNext/Polly",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "b10be127a2645fc59655c6df594f8ea1620b5419"
+    },
+    {
+      "repository": "DapperLib/Dapper",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "050288cf5c186af282848fbe760322c25de9a9ae"
+    },
+    {
+      "repository": "FluentValidation/FluentValidation",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "5903fa65863ec66dabf10646b9c09b33130a03e8"
+    },
+    {
+      "repository": "AutoMapper/AutoMapper",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "6fb123e235695267d63355a5871773c206db200b"
+    },
+    {
+      "repository": "JamesNK/Newtonsoft.Json",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa"
+    },
+    {
+      "repository": "serilog/serilog",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6"
+    },
+    {
+      "repository": "nunit/nunit",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "c5efff51c633e71400360f027f8f2232c35aa0bd"
+    },
+    {
+      "repository": "xunit/xunit",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "223689559ad749755763f225e229560b05a310fc"
+    },
+    {
+      "repository": "dotnet/runtime",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b"
+    },
+    {
+      "repository": "dotnet/aspnetcore",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "f5b1c4753df80c9774b04b69ff908e0360a5b223"
+    },
+    {
+      "repository": "StackExchange/StackExchange.Redis",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f"
+    },
+    {
+      "repository": "fmtlib/fmt",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "f66293d715a216080032708ff9e725b6d4e5017f"
+    },
+    {
+      "repository": "gabime/spdlog",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "e6a32f33494ee84b6e4357c4a2a29e84337c1555"
+    },
+    {
+      "repository": "catchorg/Catch2",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "35d98071b9871d8be82c136e7e4f223be5261ffc"
+    },
+    {
+      "repository": "google/googletest",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "c502cb4da473fc2596097cd49317690171900688"
+    },
+    {
+      "repository": "nlohmann/json",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "0d64be771432e05b25eca119918c666cf8e9aa0e"
+    },
+    {
+      "repository": "google/benchmark",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "7440d55e581abea0a69bc29967df8b0dd9a66b97"
+    },
+    {
+      "repository": "neargye/magic_enum",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3"
+    },
+    {
+      "repository": "jarro2783/cxxopts",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "2f6a03ff0449048091804f3f967b2c6c71ae7d40"
+    },
+    {
+      "repository": "CLIUtils/CLI11",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f"
+    },
+    {
+      "repository": "libuv/libuv",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "26f0ed0d723770a01cb8057a1f01595e65bd21cc"
+    },
+    {
+      "repository": "madler/zlib",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "358aaf67b33c3f87cbf03e6bd988507f896e05f6"
+    },
+    {
+      "repository": "Cyan4973/xxHash",
+      "attempt": 1,
+      "eligibility": "supported",
+      "ground_truth": {
+        "build_status": "PASS",
+        "test_status": "PASS",
+        "failure_classification": null
+      },
+      "actual": {
+        "attempt_status": "INCOMPLETE",
+        "workflow_attempted": true,
+        "final_status": "INCOMPLETE",
+        "ingestion_status": "PASS",
+        "environment_preparation_status": "PASS",
+        "dependency_resolution_status": "PASS",
+        "build_status": "FAIL",
+        "test_status": "NOT_RUN",
+        "failure_classification": "INFRASTRUCTURE_FAILURE",
+        "manual_intervention_count": 1,
+        "notes": "CDAS generated preflight performed two nested benchmark compile attempts, both failed due missing root header; planned build was prerequisite-blocked. Root Makefile absent in discovery. Overall attempt incomplete because collisions scope was canceled before start."
+      },
+      "pin": "2ec67caeb18ec15ae60c0853174331089acddfc0"
+    },
+    {
+      "repository": "p-ranav/indicators",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "3872f37abd90d7557bac5f834bfb45bd6c75259a"
+    },
+    {
+      "repository": "onqtam/doctest",
+      "attempt": 1,
+      "eligibility": "unknown",
+      "ground_truth": {},
+      "actual": {},
+      "pin": "d44d4f6e66232d716af82f00a063759e9d0e50d6"
+    }
+  ],
+  "source": "validation/candidate_pins.json",
+  "note": "All 50 exact-pin candidates retain unverified feature-level eligibility; no preview-only outcomes are mapped to workflow outcomes."
+}

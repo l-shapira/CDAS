@@ -1,0 +1,10 @@
+{
+  "fixture/failing-node-app-tap": [
+    {"tool":"cdas_test","pointer":"/status","equals":"EXECUTION_FAILED","source":"E:/temp/cdas-validation-evidence/boundary-fixtures-3/reference-tap-attempt-1.log"},
+    {"tool":"cdas_test","pointer":"/commands/2/command","equals":"npm test","source":"fixture/failing-node-app-tap/package.json"},
+    {"tool":"cdas_test","pointer":"/commands/2/outcome","equals":"EXITED","source":"E:/temp/cdas-validation-evidence/boundary-fixtures-3/reference-tap-attempt-1.log"},
+    {"tool":"cdas_test","pointer":"/commands/2/exit_code","equals":1,"source":"E:/temp/cdas-validation-evidence/boundary-fixtures-3/reference-tap-attempt-1.json"},
+    {"tool":"cdas_test","pointer":"/commands/2/stdout","contains":"# tests 1","source":"E:/temp/cdas-validation-evidence/boundary-fixtures-3/reference-tap-attempt-1.log"},
+    {"tool":"cdas_test","pointer":"/commands/2/stdout","contains":"# fail 1","source":"E:/temp/cdas-validation-evidence/boundary-fixtures-3/reference-tap-attempt-1.log"}
+  ]
+}

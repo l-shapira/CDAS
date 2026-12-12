@@ -1,0 +1,14 @@
+{
+  "fixture/empty": [
+    {"tool": "cdas_environment_plan", "pointer": "/discovery/units", "equals": [], "source": "Empty committed fixture contains no manifests"}
+  ],
+  "fixture/invalid-npm": [
+    {"tool": "cdas_environment_plan", "pointer": "/discovery/problems/0/path", "equals": "package.json", "source": "fixture/invalid-npm/package.json is invalid JSON"}
+  ],
+  "fixture/unsupported-go": [
+    {"tool": "cdas_environment_plan", "pointer": "/discovery_evidence/unresolved_requirements/0/disposition", "equals": "unsupported", "source": "fixture/unsupported-go/go.mod; unsupported-build classification in packages/runner/src/env-discover.ts"}
+  ],
+  "fixture/failing-node-test": [
+    {"tool": "cdas_environment_plan", "pointer": "/discovery/units/0/ecosystem", "equals": "node", "source": "fixture/failing-node-test/package.json"}
+  ]
+}

@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20)
+project(svc CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_compile_options(-fno-stack-protector)
+find_package(Crow CONFIG REQUIRED)
+add_executable(svc src/crow_routes.cpp src/httplib_routes.cpp src/defects.cpp src/native.cpp src/conditional.cpp)
+target_link_libraries(svc PRIVATE Crow::Crow)

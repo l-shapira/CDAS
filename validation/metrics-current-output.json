@@ -1,0 +1,131 @@
+{
+  "schema": "cdas.validation.efficacy-metrics.v1",
+  "records": 50,
+  "first_attempt_repositories": 50,
+  "supported_first_attempts": 1,
+  "unsupported_first_attempts": 0,
+  "unknown_eligibility_first_attempts": 49,
+  "completed_attempts": 0,
+  "incomplete_attempts": 3,
+  "metrics": {
+    "environment_discovery_accuracy": {
+      "numerator": null,
+      "denominator": 0,
+      "rate": null,
+      "status": "not_computable",
+      "methodology": "Exact canonical JSON equality for ground_truth.discovery and actual.discovery; attempted discoveries with missing actual payload count as incorrect; only attempted discoveries with independently declared ground truth are included."
+    },
+    "supported_repository_ingestion_success_rate": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1.0,
+      "status": "computed",
+      "methodology": "First attempt; PASS count over all 1 supported corpus repositories. Missing, blocked, incomplete, failed, or unrun stage outcomes count as non-pass."
+    },
+    "environment_preparation_success_rate": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1.0,
+      "status": "computed",
+      "methodology": "First attempt; PASS count over all 1 supported corpus repositories. Missing, blocked, incomplete, failed, or unrun stage outcomes count as non-pass."
+    },
+    "dependency_resolution_success_rate": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1.0,
+      "status": "computed",
+      "methodology": "First attempt over all supported corpus repositories; missing or non-pass states count as non-pass."
+    },
+    "build_success_rate": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0.0,
+      "status": "computed",
+      "methodology": "First-attempt CDAS build PASS over all supported repositories with an independently established native build outcome (PASS or FAIL); native build failures remain in the denominator and are attributed separately."
+    },
+    "test_discovery_accuracy": {
+      "numerator": null,
+      "denominator": 0,
+      "rate": null,
+      "status": "not_computable",
+      "methodology": "Exact canonical JSON equality for ground_truth.test_discovery and actual.test_discovery; attempted discoveries with missing actual payload count as incorrect; exact canonical comparison of independently established native test discovery and CDAS test discovery."
+    },
+    "test_execution_success_rate": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0.0,
+      "status": "computed",
+      "methodology": "First-attempt CDAS test PASS over all supported repositories with independently established native test outcomes (PASS or FAIL); native test failures remain in the denominator and are attributed separately."
+    },
+    "end_to_end_execution_success_rate": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0.0,
+      "status": "computed",
+      "methodology": "First attempt; PASS count over all 1 supported corpus repositories. Missing, blocked, incomplete, failed, or unrun stage outcomes count as non-pass."
+    },
+    "correct_failure_classification_rate": {
+      "numerator": null,
+      "denominator": 0,
+      "rate": null,
+      "status": "not_computable",
+      "methodology": "Matching CDAS and independently established failure class over supported CDAS failure reports with known native failure class."
+    },
+    "false_success_rate": {
+      "numerator": null,
+      "denominator": 0,
+      "rate": null,
+      "status": "not_computable",
+      "methodology": "CDAS final PASS with independently observed native build or test FAIL divided by CDAS final PASS results with both native outcomes known."
+    },
+    "false_failure_rate": {
+      "numerator": null,
+      "denominator": 0,
+      "rate": null,
+      "status": "not_computable",
+      "methodology": "CDAS final FAIL while independently observed native build and tests both PASS divided by CDAS final FAIL results with both native outcomes known."
+    },
+    "repeatability_rate": {
+      "numerator": null,
+      "denominator": 0,
+      "rate": null,
+      "status": "not_computable",
+      "methodology": "Repositories with at least five completed supported attempts, each with a non-null caller-supplied reproducibility_key, and identical keys across all attempts; incomplete or unkeyed attempts do not qualify."
+    },
+    "manual_intervention_rate": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1.0,
+      "status": "computed",
+      "methodology": "Supported first-attempt CDAS workflows with one or more recorded manual interventions over all supported workflows that were actually attempted; unattempted corpus entries are not presumed intervention-free."
+    },
+    "unsupported_repository_classification_accuracy": {
+      "numerator": null,
+      "denominator": 0,
+      "rate": null,
+      "status": "not_computable",
+      "methodology": "Correct UNSUPPORTED classifications over repositories independently established to be outside supported scope."
+    }
+  },
+  "supplemental_metrics": {
+    "build_success_rate_when_native_build_passed": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0.0,
+      "status": "computed",
+      "methodology": "Conditional first-attempt CDAS build PASS over repositories whose independent native build passed; attribution view supplemental to the aggregate build-success rate."
+    },
+    "test_execution_success_rate_when_native_tests_passed": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0.0,
+      "status": "computed",
+      "methodology": "Conditional first-attempt CDAS test PASS over repositories whose independent native tests passed; attribution view supplemental to the aggregate test-success rate."
+    }
+  },
+  "limitations": [
+    "This calculator does not validate the truth of supplied ground truth, source citations, or CDAS evidence; those must be independently audited.",
+    "The first attempt is the corpus efficacy result; repeatability uses all completed attempts with at least five per repository.",
+    "Unsupported and unknown eligibility records are excluded from supported-project rates and reported separately."
+  ]
+}

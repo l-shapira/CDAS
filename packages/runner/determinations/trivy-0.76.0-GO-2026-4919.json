@@ -1,0 +1,46 @@
+{
+  "schema": "cdas.advisory_determination.v1",
+  "determination_id": "trivy-0.76.0-GO-2026-4919",
+  "status": "NOT_AFFECTED",
+  "advisory": {
+    "id": "GO-2026-4919",
+    "source": "OSV",
+    "record_modified": "2026-06-16T13:29:16.436842048Z",
+    "record_sha256": "5d9f738b24085524cfdc4699c426758d9e830e695c34b625acfca9c24c93aa47"
+  },
+  "subject": {
+    "id": "cdas.supply_chain.trivy",
+    "version": "0.76.0",
+    "sha256": "1f889576636db0623539cb339df7d06c40ebf39e7919489eafa1160e29808f19"
+  },
+  "evidence": [
+    {
+      "path": "evidence/github-advisory-GHSA-69fq-xp46-6x23.json",
+      "sha256": "568c0c99c90d421be3d974a174720c80a28492837f77463642eadfa87c952e79"
+    },
+    {
+      "path": "evidence/osv-GHSA-69fq-xp46-6x23.json",
+      "sha256": "71b96db9bc07ff5f93bc99ccc71fc49e8cf31cb054adc8d1db0b768fd84800fa"
+    },
+    {
+      "path": "evidence/osv-GO-2026-4919.json",
+      "sha256": "b8d13418f9df5a9639f1fa40e88f7b48bbcba96e78f6e5cb26ec48cc9aafaec6"
+    },
+    {
+      "path": "evidence/osv-query-trivy-0.69.4.json",
+      "sha256": "626a4699dd3fb6d23620554caad563b7ae7655f7c40f0d951cc9ffa4ff41a775"
+    },
+    {
+      "path": "evidence/osv-query-trivy-0.76.0.json",
+      "sha256": "ce24397c847127c1c0842eed104d0c50fab3ae714254c4c536b667d2debbb7cc"
+    },
+    {
+      "path": "evidence/trivy-CVE-2026-33634-provenance.md",
+      "sha256": "f4be59c1422b1a319d671a9e771ee062044c60150896bb7dc02f6eab1fc6ca80"
+    }
+  ],
+  "justification": "Reviewed by the CDAS maintainer (provenance review recorded 2026-10-21, re-checked 2026-10-31). GitHub advisory GHSA-69fq-xp46-6x23 limits the affected Go versions of aquasecurity/trivy to exactly 0.69.4. The Go vulnerability database record GO-2026-4919 says 'introduced 0.69.4' with no fixed version, which OSV reads as every later version. CDAS pins Trivy 0.76.0, which is not an affected version.",
+  "signer_principal": "CDAS maintainer",
+  "created_at": "2026-11-01T01:26:49Z",
+  "expires_at": "2027-11-01T01:26:49Z"
+}

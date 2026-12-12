@@ -1,0 +1,38 @@
+{
+  "schema": "cdas.validation.repository-assessment.v1",
+  "repository": "CLIUtils/CLI11",
+  "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+  "source_root": "E:\\temp\\cdas-validation-corpus\\CLIUtils__CLI11--bbb41f3a-af32-4e01-9bbd-66b335c25eb7",
+  "source_completeness": "exact pinned clean checkout; no submodules",
+  "scope_evidence": {
+    "readme": "C++11 or later project; reports GCC/Clang support",
+    "cmakelists": "root project declares LANGUAGES CXX",
+    "cdas_scope": "CMake and C/C++ are within documented implementation scope; feature-level eligibility not fully established"
+  },
+  "attempts": [
+    {
+      "record": "E:\\temp\\cdas-validation-evidence\\preview-cross-language-attempt-1\\041b4f48-3f2f-427a-8118-8987e9267f50",
+      "raw_stage0": "cdas_stage0_preflight.json",
+      "status": "ERROR",
+      "reason": "Duplicate discovery identity"
+    },
+    {
+      "record": "E:\\temp\\cdas-validation-evidence\\preview-cli11-retry-1\\fdf7946a-7be2-4b9b-94a7-961c6797c1e2",
+      "raw_stage0": "cdas_stage0_preflight.json",
+      "status": "ERROR",
+      "reason": "Duplicate discovery identity"
+    }
+  ],
+  "cdas_report": "E:\\temp\\reports\\cdas-report-CLIUtils__CLI11--bbb41f3a-af32-4e01-9bbd-66b335c25eb7.txt",
+  "cdas_report_classification": "tool fault in CDAS or environment; report recommends reporting as defect",
+  "commands_executed": 0,
+  "native_reference": "not run",
+  "assessment": {
+    "classification": "reproducible_stage0_tool_error",
+    "finding_severity": "observation_pending_scope_and_root_cause_verification",
+    "cause": "The pinned DEDE distribution checks that generated project IDs and requirement IDs are unique (package/dist/capture.js lines 298-299) and throws INVALID_INPUT 'Duplicate discovery identity' when either set contains a collision. The error response does not identify which set or pair collided, and no Dede export was produced for this attempt; the precise collision remains unknown.",
+    "impact": "Stage 0 failure prevented inventory, environment planning, build and test calls in both recorded attempts.",
+    "next_evidence_needed": "Establish which duplicate discovery identity is rejected and independently verify the project's exact CMake build/test prerequisites before assigning remediation severity."
+  },
+  "reproduction": "With CDAS_TEMP_DIR, TEMP, TMP and TMPDIR set to E:\\temp, invoke node validation/harness.mjs E:\\temp\\cdas-validation-evidence\\preview-cross-language-manifest.json E:\\temp\\cdas-validation-evidence\\preview-cli11-retry-1 2 preview 1. The second cdas_stage0_preflight returns ERROR: Duplicate discovery identity."
+}

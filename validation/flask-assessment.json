@@ -1,0 +1,152 @@
+{
+  "schema": "cdas.validation.repository-assessment.v1",
+  "repository": "pallets/flask",
+  "url": "https://github.com/pallets/flask.git",
+  "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+  "cdas": {
+    "stage0": {
+      "review_id": "1eeb20d2-6fe3-499a-b949-c36717b88abf",
+      "artifact": "E:\\temp\\cache\\reviews\\99f9c160-ff5f-428f-a6b6-b97dc8cf52b4\\stage0\\1eeb20d2-6fe3-499a-b949-c36717b88abf.json",
+      "binding_hash": "6906aad85610ba48294df0d04c7ad0a039d92918b9935956986559982c7c9ddc",
+      "files": 138
+    },
+    "stage4a": {
+      "status": "completed",
+      "projects": 5,
+      "python_files": 83,
+      "dede_coverage": {
+        "required": 27,
+        "resolved": 16,
+        "status": "PARTIAL"
+      },
+      "notes": [
+        "Unresolved declarations include three nested pyproject dependency entries and unsupported/unavailable static configuration collectors.",
+        "Inventory report lists pyproject.toml and uv.lock as unparsed formats in Stage 4a while downstream environment resolution separately reads uv.lock."
+      ]
+    },
+    "stage15a_test_preview": {
+      "plan_identity": "sha256:597ce71a32cfae0d23ee953c79ee299fdc687cb01a5d4844dc47ee112b22cae7",
+      "units": [
+        {
+          "id": "make:docs/Makefile",
+          "status": "NEEDS_SPECIFICATION",
+          "build": [
+            "make"
+          ],
+          "test": []
+        },
+        {
+          "id": "python:examples/celery/pyproject.toml",
+          "status": "RESOLVED",
+          "build": [],
+          "test": [],
+          "python": "3.14.8",
+          "dependencies": "DEDE_INTEGRITY_REQUIRED"
+        },
+        {
+          "id": "python:examples/javascript/pyproject.toml",
+          "status": "RESOLVED",
+          "build": [],
+          "test": [],
+          "python": "3.14.8",
+          "dependencies": "DEDE_INTEGRITY_REQUIRED"
+        },
+        {
+          "id": "python:examples/tutorial/pyproject.toml",
+          "status": "RESOLVED",
+          "build": [],
+          "test": [],
+          "python": "3.14.8",
+          "dependencies": "DEDE_INTEGRITY_REQUIRED"
+        },
+        {
+          "id": "python:pyproject.toml",
+          "status": "RESOLVED",
+          "build": [],
+          "test": [],
+          "python": "3.14.8",
+          "dependencies": "EVIDENCE_AVAILABLE",
+          "lockfiles": [
+            "uv.lock"
+          ]
+        }
+      ],
+      "generated_harness": {
+        "generated": true,
+        "runner_count": 22,
+        "path": ".cdas-test-harness.py"
+      },
+      "execution": "not performed"
+    },
+    "stage15_test_attempt": {
+      "status": "AWAITING_APPROVAL",
+      "commands_executed": 0,
+      "report": "E:\\temp\\reports\\cdas-report-pallets__flask--62b9de78-5054-4592-91a8-6089f2df6b58.txt",
+      "downloads": [
+        {
+          "id": "dependency-list:python:examples/celery/pyproject.toml",
+          "package_count": 21,
+          "source": [
+            "pypi.org",
+            "files.pythonhosted.org"
+          ],
+          "estimated_size": "unknown"
+        },
+        {
+          "id": "dependency-list:python:examples/javascript/pyproject.toml",
+          "package_count": 1,
+          "package": "flask@(any)",
+          "source": [
+            "pypi.org",
+            "files.pythonhosted.org"
+          ],
+          "estimated_size": "unknown"
+        },
+        {
+          "id": "dependency-list:python:examples/tutorial/pyproject.toml",
+          "package_count": 1,
+          "package": "flask@(any)",
+          "source": [
+            "pypi.org",
+            "files.pythonhosted.org"
+          ],
+          "estimated_size": "unknown"
+        }
+      ],
+      "approval": "A later user instruction explicitly approved all testing downloads; approve_download:true was sent"
+    }
+  },
+  "independent_ground_truth": {
+    "source": "pinned .github/workflows/tests.yaml and pyproject.toml",
+    "runtime": "Python >=3.11; CI matrix spans 3.11-3.15 plus PyPy, free-threaded, Windows and macOS",
+    "test_command": "uv run --locked --no-default-groups --group dev tox run",
+    "typing_command": "uv run --locked --no-default-groups --group dev tox run -e typing",
+    "lockfile": "uv.lock"
+  },
+  "stage15_test_attempt_2": {
+    "review_id": "66cde617-3fee-406d-b46a-c030bc455f7d",
+    "elapsed_ms": 204486,
+    "status": "EXECUTION_FAILED",
+    "execution_complete": false,
+    "commands_executed": 0,
+    "command_outcomes": [
+      {"purpose": "prepare", "command": "python3 -I -m venv --copies /work/.cdas-python/5beb277d5b226996", "outcome": "PREREQUISITE_BLOCKED", "exit_code": null},
+      {"purpose": "install", "command": "python3 offline locked wheel install uv.lock", "outcome": "PREREQUISITE_BLOCKED", "exit_code": null},
+      {"purpose": "test", "command": "/work/.cdas-python/5beb277d5b226996/bin/python -I .cdas-test-harness.py", "outcome": "PREREQUISITE_BLOCKED", "exit_code": null}
+    ],
+    "reason": "DedeError: Combined action or execution group requires resolution",
+    "report": "E:\\temp\\reports\\cdas-report-pallets__flask--62b9de78-5054-4592-91a8-6089f2df6b58.txt",
+    "report_sha256": "7208f909ccf8d5a2a0fa3f26a311725e9c9e779046590757682487f60bc50e6d",
+    "raw_tool_result": "E:\\temp\\reports\\cdas-report-pallets__flask--62b9de78-5054-4592-91a8-6089f2df6b58.details\\cdas_test.txt",
+    "raw_tool_result_sha256": "e0268576676673f56e69f4c893713681cbdc9cc3ef8cd1dc3eb5f55233b45510",
+    "independent_test_command": "uv run --locked --no-default-groups --group dev tox run",
+    "comparison": "inconclusive; no repository test command executed"
+  },
+  "assessment": "The pinned CI command and 22 discovered test runners are authoritative expectations, but CDAS selected no Python test command and did not execute its generated harness. It returned EXECUTION_FAILED with all three Stage 15 commands PREREQUISITE_BLOCKED (Combined action or execution group requires resolution); this is an execution-path failure, not a Flask test failure. The independent native reference remains unrun. Discovery coverage is PARTIAL (16/27). The default Python 3.14.8 is within >=3.11 but does not cover the CI matrix.",
+  "evidence_limits": [
+    "No native reference execution was run.",
+    "The CDAS attempt ran but no project build or test command executed.",
+    "Preview discovery coverage is PARTIAL (16/27).",
+    "The CI matrix is wider than this preview and no per-platform execution was attempted."
+  ]
+}

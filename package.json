@@ -1,0 +1,41 @@
+{
+  "name": "cdas",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "supportedArchitectures": {
+    "os": [
+      "win32",
+      "linux"
+    ],
+    "cpu": [
+      "x64"
+    ]
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "node scripts/typecheck.mjs",
+    "lint": "eslint .",
+    "maintenance:deps:audit": "npm audit --workspaces --include-workspace-root",
+    "maintenance:deps:outdated": "npm outdated --workspaces --include-workspace-root",
+    "build:roslyn": "node scripts/build-roslyn.mjs",
+    "test:dede-contract": "node --test packages/mcp/test/dede-contract/*.test.mjs",
+    "test": "npm run typecheck && npm run test:dede-contract && vitest run",
+    "check": "npm run typecheck && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.1",
+    "eslint": "^10.12.0",
+    "typescript": "6.0",
+    "typescript-eslint": "^8.71.1",
+    "vitest": "^5.0.3"
+  },
+  "optionalDependencies": {
+    "@rolldown/binding-linux-x64-gnu": "^1.3.0",
+    "@rolldown/binding-linux-x64-musl": "^1.3.0",
+    "lightningcss-linux-x64-gnu": "^1.33.0",
+    "lightningcss-linux-x64-musl": "^1.33.0"
+  }
+}

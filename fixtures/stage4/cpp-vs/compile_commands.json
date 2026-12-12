@@ -1,0 +1,1 @@
+[ { "directory": "C:/build", "file": "C:/src/cpp-vs/Native/server.cpp", "arguments": ["cl.exe", "/std:c++17", "/GS-", "/c", "server.cpp"] } ]

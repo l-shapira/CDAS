@@ -1,0 +1,66 @@
+/**
+ * Plain-language statement of what each CDAS tool checks, used by the report so that a tool that did not run is never
+ * shown as a bare name. `needs` says what has to be supplied for the tool to run (only for tools the sweep cannot feed itself).
+ */
+export interface ToolPurpose { what: string; needs?: string }
+
+export const TOOL_PURPOSE: Record<string, ToolPurpose> = {
+  cdas_get_status: { what: "Shows the CDAS settings in effect (cache folder, dependency source, downloads, run approval, logging). It is setup, not a test of the code.", needs: "No project folder; run it to see or change settings." },
+  cdas_build: { what: "Builds the project in the container. cdas_test performs this same build first, so its result is recorded under cdas_test (Section 3 and 5), not as a separate run." },
+  cdas_record_inception_snapshot: { what: "Reports retirement of the historical inception tool for older clients." },
+  cdas_acknowledge_submission: { what: "Records that the submission (the file list and digest in cdas_submission_report) was opened and accepted, which unlocks the tools that execute repository code.", needs: "Done by the run itself when authorize is true; it is not a test." },
+  cdas_replay_request: { what: "Re-runs chosen adversarial cases against the declared service in the sandbox to confirm a result repeats.", needs: "Case ids from cdas_mutate_request and a service that can be started." },
+  cdas_validate_finding: { what: "Checks one finding against a stated hypothesis: is its source binding fresh, is the target in scope.", needs: "A finding id, an authorization id, a target id and a hypothesis. None of these can be derived from the code." },
+  cdas_run_poc: { what: "Runs a proof-of-concept (cdas.poc.v1) in the sandbox twice to produce replayable evidence for a finding.", needs: "A PoC definition written for a specific finding." },
+  cdas_chain_findings: { what: "Links findings into an attack chain (which finding enables which) and checks depth, cycles and authorization.", needs: "Finding ids, proposed links and an authorization id." },
+  cdas_request_human_decision: { what: "Opens a release decision for a person to approve or reject.", needs: "A person. CDAS never decides a release by itself." },
+  cdas_submit_human_decision: { what: "Records the person's signed release decision.", needs: "A person." },
+  cdas_verify_release_authorization: { what: "Verifies a signed release decision before a release is allowed.", needs: "A signed decision." },
+  cdas_get_decision_receipt: { what: "Fetches the signed receipt of a past release decision.", needs: "A decision id." },
+  cdas_revoke_decision: { what: "Revokes a past release decision.", needs: "A person." },
+  cdas_view_reports: { what: "Opens the report viewer. It displays reports; it tests nothing." },
+};
+
+/** DEDE evidence required by each registered MCP operation. */
+export const TOOL_DEDE = {
+  cdas_get_status: "none",
+  cdas_toolchain: "none",
+  cdas_view_reports: "none",
+  cdas_record_inception_snapshot: "none",
+  cdas_acknowledge_submission: "none",
+  cdas_stage0_preflight: "discovery",
+  cdas_inventory: "discovery",
+  cdas_environment_plan: "planning",
+  cdas_analyze_python: "discovery",
+  cdas_get_context: "discovery",
+  cdas_build: "execution",
+  cdas_test: "execution",
+  cdas_trace_dataflow: "discovery",
+  cdas_get_attack_graph: "discovery",
+  cdas_challenge_plan: "discovery",
+  cdas_sandbox_status: "boundary",
+  cdas_submission_report: "boundary",
+  cdas_mutate_request: "discovery",
+  cdas_replay_request: "discovery",
+  cdas_test_contract: "discovery",
+  cdas_run_adversarial: "discovery",
+  cdas_test_authorization: "discovery",
+  cdas_test_workflow: "discovery",
+  cdas_test_concurrency: "discovery",
+  cdas_endpoint_coverage: "discovery",
+  cdas_test_webhooks: "discovery",
+  cdas_test_transport: "discovery",
+  cdas_test_buffer: "discovery",
+  cdas_test_crash: "discovery",
+  cdas_test_offline_license: "boundary",
+  cdas_validate_finding: "boundary",
+  cdas_run_poc: "boundary",
+  cdas_chain_findings: "boundary",
+  cdas_evaluate_design: "discovery",
+  cdas_supply_chain_review: "discovery",
+  cdas_request_human_decision: "boundary",
+  cdas_submit_human_decision: "boundary",
+  cdas_verify_release_authorization: "boundary",
+  cdas_get_decision_receipt: "none",
+  cdas_revoke_decision: "none",
+} as const satisfies Record<(typeof import("./status.js").TOOL_NAMES)[number], "none" | "boundary" | "discovery" | "planning" | "execution">;

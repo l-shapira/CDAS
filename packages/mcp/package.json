@@ -1,0 +1,26 @@
+{
+  "name": "@cdas/mcp",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "cdas-mcp": "dist/main.js"
+  },
+  "dependencies": {
+    "@cdas/adversary": "^0.0.0",
+    "@cdas/core": "^0.0.0",
+    "@cdas/dede": "0.4.0-dev.7",
+    "@cdas/design": "^0.0.0",
+    "@cdas/release": "^0.0.0",
+    "@cdas/repo-intel": "^0.0.0",
+    "@cdas/requirements": "^0.0.0",
+    "@cdas/runner": "^0.0.0",
+    "@cdas/sensors": "^0.0.0",
+    "@cdas/store": "^0.0.0",
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "typescript": "6.0.3",
+    "zod": "^4.6.5"
+  }
+}

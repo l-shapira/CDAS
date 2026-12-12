@@ -1,0 +1,36 @@
+{
+  "schema": "cdas.validation.repository-assessment.v1",
+  "repository": "pallets/click",
+  "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+  "source_root": "E:\\temp\\cdas-validation-corpus\\pallets__click--2e2f6d83-9a64-4d37-a917-744da76536bb",
+  "ground_truth": {
+    "runtime": {"source": "pyproject.toml: requires-python", "constraint": ">=3.11"},
+    "build": {"source": ".github/workflows/publish.yaml:25", "command": "uv build"},
+    "test": {"source": ".github/workflows/tests.yaml:39", "command": "uv run --locked --no-default-groups --group dev tox run"},
+    "typing": {"source": ".github/workflows/tests.yaml:59", "command": "uv run --locked --no-default-groups --group dev tox run -e typing"},
+    "dependency_lock": "uv.lock",
+    "build_backend": "flit_core.buildapi"
+  },
+  "cdas": {
+    "preview_record": "E:\\temp\\cdas-validation-evidence\\preview-cross-language-attempt-1\\787275aa-3f56-40e5-9360-76a078c0902f",
+    "state": "discovery_captured",
+    "stage0_files": 161,
+    "captured_configuration_files": 17,
+    "discovered_python_units": 11,
+    "root_unit": {
+      "id": "python:pyproject.toml",
+      "status": "RESOLVED",
+      "python_constraint": ">=3.11",
+      "selected_python": "3.14.8",
+      "lockfiles": ["uv.lock"],
+      "build_commands": [],
+      "test_commands": []
+    },
+    "preview_call_ms": {"stage0": 2544, "inventory": 3000, "environment_plan": 3112}
+  },
+  "assessment": {
+    "classification": "discovery_observation_pending_scope_and_impact",
+    "finding": false,
+    "reason": "The runtime constraint and uv.lock were discovered, but the authoritative CI build/test commands and uv workflow were not reflected in the root unit command plan. CDAS did not execute. The supported contract for discovering uv/tox commands and downstream execution impact are unverified."
+  }
+}

@@ -1,0 +1,360 @@
+[
+  {
+    "repository": "pallets/flask",
+    "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/pallets/flask/readme?ref=49943b5a94413a530761350f04e896f76e8d620e"
+  },
+  {
+    "repository": "pallets/click",
+    "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/pallets/click/readme?ref=656c391b60c93f2cb052967f7e9c66a8d678900d"
+  },
+  {
+    "repository": "pallets/jinja",
+    "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/pallets/jinja/readme?ref=5ef70112a1ff19c05324ff889dd30405b1002044"
+  },
+  {
+    "repository": "pallets/werkzeug",
+    "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/pallets/werkzeug/readme?ref=0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f"
+  },
+  {
+    "repository": "psf/requests",
+    "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/psf/requests/readme?ref=76dfda3dbbe33933fa68700320ad889a3b97aa6a"
+  },
+  {
+    "repository": "encode/httpx",
+    "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/encode/httpx/readme?ref=e347fb5e93b91f7cf63a575f595f33db8d90fe20"
+  },
+  {
+    "repository": "pytest-dev/pytest",
+    "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/pytest-dev/pytest/readme?ref=29fb1dbcbb1355b15a60022a5670f3c8620789f8"
+  },
+  {
+    "repository": "pydantic/pydantic",
+    "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/pydantic/pydantic/readme?ref=5f7bc4174d0e053fc896eea3354e770583961d99"
+  },
+  {
+    "repository": "tiangolo/fastapi",
+    "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/tiangolo/fastapi/readme?ref=91a970723a78d4d7fc0ec91f67a143c5eb61a616"
+  },
+  {
+    "repository": "django/django",
+    "commit": "27c5302811c4141416842c28ab675a35681187b4",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/django/django/readme?ref=27c5302811c4141416842c28ab675a35681187b4"
+  },
+  {
+    "repository": "psf/black",
+    "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/psf/black/readme?ref=6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1"
+  },
+  {
+    "repository": "python-attrs/attrs",
+    "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/python-attrs/attrs/readme?ref=024bf0140284fa1c8134d3b0e2d950438c54ee4a"
+  },
+  {
+    "repository": "pypa/packaging",
+    "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/pypa/packaging/readme?ref=425291b989abca4e01e429e6ff08c8cc378b6a66"
+  },
+  {
+    "repository": "expressjs/express",
+    "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/expressjs/express/readme?ref=43fca52d28a422c8be48fd489cbd4f2d6152bab6"
+  },
+  {
+    "repository": "fastify/fastify",
+    "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/fastify/fastify/readme?ref=ac21a4c86d3cb750571918ba0fc7f852dbf0e478"
+  },
+  {
+    "repository": "lodash/lodash",
+    "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/lodash/lodash/readme?ref=2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8"
+  },
+  {
+    "repository": "axios/axios",
+    "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/axios/axios/readme?ref=26fd9fd43a0c8690341a4254abcd60649c27e9c2"
+  },
+  {
+    "repository": "chalk/chalk",
+    "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/chalk/chalk/readme?ref=72110019e147683f60e13fa0ff5c14a0c27cd9fe"
+  },
+  {
+    "repository": "commander-js/commander.js",
+    "status": "no_commit"
+  },
+  {
+    "repository": "motdotla/dotenv",
+    "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/motdotla/dotenv/readme?ref=4c5450405612e4368e0d46d44da01942cf22a707"
+  },
+  {
+    "repository": "colinhacks/zod",
+    "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/colinhacks/zod/readme?ref=9758cb66f47e82328f80ca59974dad0707f9ed48"
+  },
+  {
+    "repository": "sindresorhus/got",
+    "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/sindresorhus/got/readme?ref=25cb4bfae8cee947865f508cf66bc3fd8ab86569"
+  },
+  {
+    "repository": "jestjs/jest",
+    "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/jestjs/jest/readme?ref=a47fa649a8f20e79f7740d59941e2388cfe89a51"
+  },
+  {
+    "repository": "vitest-dev/vitest",
+    "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/vitest-dev/vitest/readme?ref=53f2b9da8f4010887345e13379b3f224ee909d24"
+  },
+  {
+    "repository": "koa/koa",
+    "status": "no_commit"
+  },
+  {
+    "repository": "expressjs/cors",
+    "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/expressjs/cors/readme?ref=5317ebe670db2aaebc1d496eb5d33493deefb3ed"
+  },
+  {
+    "repository": "Humanizr/Humanizer",
+    "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/Humanizr/Humanizer/readme?ref=4574b93883bf48e3f0f3bca73297054537317ab2"
+  },
+  {
+    "repository": "App-vNext/Polly",
+    "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/App-vNext/Polly/readme?ref=b10be127a2645fc59655c6df594f8ea1620b5419"
+  },
+  {
+    "repository": "DapperLib/Dapper",
+    "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/DapperLib/Dapper/readme?ref=050288cf5c186af282848fbe760322c25de9a9ae"
+  },
+  {
+    "repository": "FluentValidation/FluentValidation",
+    "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/FluentValidation/FluentValidation/readme?ref=5903fa65863ec66dabf10646b9c09b33130a03e8"
+  },
+  {
+    "repository": "AutoMapper/AutoMapper",
+    "commit": "6fb123e235695267d63355a5871773c206db200b",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/AutoMapper/AutoMapper/readme?ref=6fb123e235695267d63355a5871773c206db200b"
+  },
+  {
+    "repository": "JamesNK/Newtonsoft.Json",
+    "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/JamesNK/Newtonsoft.Json/readme?ref=52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa"
+  },
+  {
+    "repository": "serilog/serilog",
+    "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/serilog/serilog/readme?ref=85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6"
+  },
+  {
+    "repository": "nunit/nunit",
+    "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/nunit/nunit/readme?ref=c5efff51c633e71400360f027f8f2232c35aa0bd"
+  },
+  {
+    "repository": "xunit/xunit",
+    "commit": "223689559ad749755763f225e229560b05a310fc",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/xunit/xunit/readme?ref=223689559ad749755763f225e229560b05a310fc"
+  },
+  {
+    "repository": "dotnet/runtime",
+    "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/dotnet/runtime/readme?ref=a136eff423514b6d5009991d0ec4c0ea81ba3a1b"
+  },
+  {
+    "repository": "dotnet/aspnetcore",
+    "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/dotnet/aspnetcore/readme?ref=f5b1c4753df80c9774b04b69ff908e0360a5b223"
+  },
+  {
+    "repository": "StackExchange/StackExchange.Redis",
+    "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/StackExchange/StackExchange.Redis/readme?ref=8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f"
+  },
+  {
+    "repository": "fmtlib/fmt",
+    "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/fmtlib/fmt/readme?ref=f66293d715a216080032708ff9e725b6d4e5017f"
+  },
+  {
+    "repository": "gabime/spdlog",
+    "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/gabime/spdlog/readme?ref=e6a32f33494ee84b6e4357c4a2a29e84337c1555"
+  },
+  {
+    "repository": "catchorg/Catch2",
+    "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/catchorg/Catch2/readme?ref=35d98071b9871d8be82c136e7e4f223be5261ffc"
+  },
+  {
+    "repository": "google/googletest",
+    "commit": "c502cb4da473fc2596097cd49317690171900688",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/google/googletest/readme?ref=c502cb4da473fc2596097cd49317690171900688"
+  },
+  {
+    "repository": "nlohmann/json",
+    "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/nlohmann/json/readme?ref=0d64be771432e05b25eca119918c666cf8e9aa0e"
+  },
+  {
+    "repository": "google/benchmark",
+    "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/google/benchmark/readme?ref=7440d55e581abea0a69bc29967df8b0dd9a66b97"
+  },
+  {
+    "repository": "neargye/magic_enum",
+    "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/neargye/magic_enum/readme?ref=dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3"
+  },
+  {
+    "repository": "jarro2783/cxxopts",
+    "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/jarro2783/cxxopts/readme?ref=2f6a03ff0449048091804f3f967b2c6c71ae7d40"
+  },
+  {
+    "repository": "CLIUtils/CLI11",
+    "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/CLIUtils/CLI11/readme?ref=e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f"
+  },
+  {
+    "repository": "libuv/libuv",
+    "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/libuv/libuv/readme?ref=26f0ed0d723770a01cb8057a1f01595e65bd21cc"
+  },
+  {
+    "repository": "madler/zlib",
+    "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/madler/zlib/readme?ref=358aaf67b33c3f87cbf03e6bd988507f896e05f6"
+  },
+  {
+    "repository": "Cyan4973/xxHash",
+    "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/Cyan4973/xxHash/readme?ref=2ec67caeb18ec15ae60c0853174331089acddfc0"
+  },
+  {
+    "repository": "p-ranav/indicators",
+    "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/p-ranav/indicators/readme?ref=3872f37abd90d7557bac5f834bfb45bd6c75259a"
+  },
+  {
+    "repository": "onqtam/doctest",
+    "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+    "status": "unavailable",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1006)>",
+    "source": "https://api.github.com/repos/onqtam/doctest/readme?ref=d44d4f6e66232d716af82f00a063759e9d0e50d6"
+  }
+]

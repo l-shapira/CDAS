@@ -1,0 +1,63 @@
+{
+  "schema": "cdas.validation.repository-assessment.v1",
+  "repository": "motdotla/dotenv",
+  "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+  "source_root": "E:\\temp\\cdas-validation-corpus\\motdotla__dotenv--4b6099e0-4445-4406-9775-10712a4efa24",
+  "ground_truth": {
+    "runtime": {"source": "package.json:engines.node", "constraint": ">=12"},
+    "build": {"source": "package.json:scripts.build", "command": "node scripts/build.js"},
+    "test": {"source": "package.json:scripts.test", "command": "npm test", "expansion": "npm run build && npm run lint && npm run dts-check && tap run tests/**/*.js --allow-empty-coverage --disable-coverage --timeout=60000"},
+    "lockfile": "package-lock.json"
+  },
+  "cdas": {
+    "preview_record": "E:\\temp\\cdas-validation-evidence\\preview-cross-language-attempt-1\\64a94d5b-3414-41c1-af66-b31f0dec6a61",
+    "state": "discovery_captured",
+    "discovered_node_units": 1,
+    "root_unit_status": "RESOLVED",
+    "runtime": "Node 26.12.1",
+    "package_manager": "npm@11.20.0",
+    "lockfile_detected": "package-lock.json",
+    "build_command": "npm run build",
+    "test_command": "npm test",
+    "preview_call_ms": {"stage0": 1725, "inventory": 2385, "environment_plan": 2293}
+  },
+  "assessment": {
+    "classification": "discovery_expectations_match_at_declared_command_level",
+    "native_execution": "not_run",
+    "limitation": "Command expansion, dependency preparation, build outcome and native TAP test counts were not exercised or independently reconciled."
+  },
+  "cdas_execution_attempt_1": {
+    "review_id": "d79f52ab-711a-482d-b62b-22f117bd2d4c",
+    "binding_hash": "1aa5353d7fbdfd02acf5f872a684b39433cb0691df0ad3356ab52bca1f117c7f",
+    "plan_identity": "sha256:067c3e18535ee12886ac22d239a5feffd373ce8eae2668b067b71719bad24786",
+    "elapsed_ms": 71634,
+    "status": "NOT_APPLICABLE",
+    "execution_complete": false,
+    "commands_executed": 0,
+    "command_outcomes": [
+      {"purpose": "build", "command": "npm run build", "outcome": "PREREQUISITE_BLOCKED", "exit_code": null},
+      {"purpose": "test", "command": "npm test", "outcome": "PREREQUISITE_BLOCKED", "exit_code": null}
+    ],
+    "reason": "DedeError: Combined action or execution group requires resolution",
+    "dependency_evidence": {
+      "package_lock": "package-lock.json",
+      "reported_status": "unsupported",
+      "reported_reason": "Invalid or unsupported npm lock shape/version",
+      "declared_dependencies_resolved": 0,
+      "expected_integrity_available": false
+    },
+    "environment": {
+      "runtime": "Node 26.12.1",
+      "runtime_probe": "PASS",
+      "package_manager": "npm 11.20.0",
+      "package_manager_probe": "PASS",
+      "image_digest": "sha256:e72bf5cf1509035851214b31c6b77db25550fb2cc805e93b9031d0302ff7d89b",
+      "provisioning": "BUILT_UNAPPROVED"
+    },
+    "report": "E:\\temp\\reports\\cdas-report-motdotla__dotenv--4b6099e0-4445-4406-9775-10712a4efa24.txt",
+    "report_sha256": "303666fd35ecf47eaaff70f243a935f552689fb32714abee7e7745cf65a460652",
+    "raw_tool_result": "E:\\temp\\reports\\cdas-report-motdotla__dotenv--4b6099e0-4445-4406-9775-10712a4efa24.details\\cdas_test.txt",
+    "raw_tool_result_sha256": "fafe44a80be93e5179c01deef21ef1c83ac9faadc36493a0a8cc9418bc61ab67",
+    "comparison": "inconclusive; neither build nor tests ran"
+  }
+}

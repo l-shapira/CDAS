@@ -1,0 +1,1 @@
+{ "extends": "../../tsconfig.base.json", "compilerOptions": { "rootDir": "src", "outDir": "dist" }, "include": ["src"], "references": [{ "path": "../adversary" }, { "path": "../core" }, { "path": "../design" }, { "path": "../release" }, { "path": "../store" }, { "path": "../repo-intel" }, { "path": "../requirements" }, { "path": "../sensors" }] }

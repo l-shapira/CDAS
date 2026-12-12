@@ -1,0 +1,300 @@
+{
+  "schema": "cdas.validation.skip-audit.v1",
+  "source_log": "E:\\temp\\cdas-validation-evidence\\npm-test-attempt-2.log",
+  "encoding": "utf-16",
+  "reported_totals": {
+    "test_files": 276,
+    "passed_files": 243,
+    "failed_files": 8,
+    "skipped_files": 25,
+    "tests": 3007,
+    "passed": 2867,
+    "failed": 9,
+    "skipped": 131
+  },
+  "file_summary_reconciliation": {
+    "files_with_nonzero_skips": 44,
+    "summed_skips": 131,
+    "matches_reported_total": true
+  },
+  "reporter_attributed": [
+    {
+      "reason": "INTEGRATION_DISABLED",
+      "file": "packages/runner/test/fetch-faucet.test.ts",
+      "skipped": 1
+    }
+  ],
+  "unattributed_skips": 130,
+  "notes": [
+    "The reporter explicitly attributes one skip to INTEGRATION_DISABLED.",
+    "The log emits SANDBOX_UNAVAILABLE image messages for Docker dependent groups; Vitest summary does not map those reasons to individual skipped test cases, so those skips remain unattributed in the official report.",
+    "One additional live OWASP test is skipped because verified templates are missing. Windows and other flag gated cases appear in skipped test summaries, but exact per-test attribution is not emitted.",
+    "Skipped tests are not counted as passed."
+  ],
+  "files": [
+    {
+      "line": 493,
+      "file": "packages/mcp/test/dependency-rungs-mcp.test.ts",
+      "tests": 7,
+      "skipped": 1
+    },
+    {
+      "line": 825,
+      "file": "packages/sensors/test/sandboxed.test.ts",
+      "tests": 9,
+      "skipped": 4
+    },
+    {
+      "line": 958,
+      "file": "packages/adversary/test/isolation.test.ts",
+      "tests": 13,
+      "skipped": 5
+    },
+    {
+      "line": 985,
+      "file": "packages/adversary/test/stage8d.test.ts",
+      "tests": 21,
+      "skipped": 4
+    },
+    {
+      "line": 1097,
+      "file": "packages/adversary/test/stage9a.test.ts",
+      "tests": 36,
+      "skipped": 10
+    },
+    {
+      "line": 1153,
+      "file": "packages/mcp/test/db-provision.test.ts",
+      "tests": 9,
+      "skipped": 3
+    },
+    {
+      "line": 1163,
+      "file": "packages/adversary/test/magnitude.test.ts",
+      "tests": 20,
+      "skipped": 4
+    },
+    {
+      "line": 1178,
+      "file": "packages/adversary/test/adversary.test.ts",
+      "tests": 26,
+      "skipped": 6
+    },
+    {
+      "line": 1193,
+      "file": "packages/runner/test/runner.test.ts",
+      "tests": 19,
+      "skipped": 11
+    },
+    {
+      "line": 1204,
+      "file": "packages/runner/test/scratch.test.ts",
+      "tests": 9,
+      "skipped": 1
+    },
+    {
+      "line": 1206,
+      "file": "packages/runner/test/toolchain-docker.test.ts",
+      "tests": 10,
+      "skipped": 2
+    },
+    {
+      "line": 1216,
+      "file": "packages/runner/test/python-supply.test.ts",
+      "tests": 46,
+      "skipped": 3
+    },
+    {
+      "line": 1248,
+      "file": "packages/runner/test/sandbox-windows.test.ts",
+      "tests": 10,
+      "skipped": 1
+    },
+    {
+      "line": 1261,
+      "file": "packages/runner/test/fetch-faucet.test.ts",
+      "tests": 20,
+      "skipped": 1
+    },
+    {
+      "line": 1266,
+      "file": "packages/adversary/test/owasp.test.ts",
+      "tests": 17,
+      "skipped": 1
+    },
+    {
+      "line": 1279,
+      "file": "packages/sensors/test/gitleaks-pinned-config.test.ts",
+      "tests": 5,
+      "skipped": 1
+    },
+    {
+      "line": 1289,
+      "file": "packages/mcp/test/toolchain.test.ts",
+      "tests": 2,
+      "skipped": 1
+    },
+    {
+      "line": 1325,
+      "file": "packages/runner/test/db-companion.test.ts",
+      "tests": 9,
+      "skipped": 4
+    },
+    {
+      "line": 1327,
+      "file": "packages/mcp/test/archfix-diagnostics.test.ts",
+      "tests": 4,
+      "skipped": 1
+    },
+    {
+      "line": 1333,
+      "file": "packages/adversary/test/stage9bDocker.test.ts",
+      "tests": 6,
+      "skipped": 6
+    },
+    {
+      "line": 1339,
+      "file": "packages/adversary/test/stage9cDocker.test.ts",
+      "tests": 8,
+      "skipped": 8
+    },
+    {
+      "line": 1345,
+      "file": "packages/adversary/test/stage9dCorruptionDocker.test.ts",
+      "tests": 2,
+      "skipped": 2
+    },
+    {
+      "line": 1351,
+      "file": "packages/adversary/test/stage9dCrashDocker.test.ts",
+      "tests": 2,
+      "skipped": 2
+    },
+    {
+      "line": 1357,
+      "file": "packages/adversary/test/stage9dDriver.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1363,
+      "file": "packages/adversary/test/stage9eDocker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1369,
+      "file": "packages/adversary/test/stage9dRecoveryDocker.test.ts",
+      "tests": 3,
+      "skipped": 3
+    },
+    {
+      "line": 1370,
+      "file": "packages/mcp/test/dede-configured-cmake-docker.test.ts",
+      "tests": 5,
+      "skipped": 5
+    },
+    {
+      "line": 1371,
+      "file": "packages/mcp/test/dede-acquisition.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1372,
+      "file": "packages/mcp/test/archfix-docker.test.ts",
+      "tests": 4,
+      "skipped": 4
+    },
+    {
+      "line": 1373,
+      "file": "packages/mcp/test/dede-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1374,
+      "file": "packages/mcp/test/dede-four-language-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1375,
+      "file": "packages/mcp/test/dede-five-ecosystem-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1376,
+      "file": "packages/mcp/test/dede-mixed-blocked-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1377,
+      "file": "packages/mcp/test/dede-mcp-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1378,
+      "file": "packages/mcp/test/dede-polyglot-worker-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1379,
+      "file": "packages/mcp/test/dede-python-wheel-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1380,
+      "file": "packages/mcp/test/dede-real-repo-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1381,
+      "file": "packages/mcp/test/dede-service-docker.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1382,
+      "file": "packages/mcp/test/dede-two-axis-matrix-docker.test.ts",
+      "tests": 6,
+      "skipped": 6
+    },
+    {
+      "line": 1383,
+      "file": "packages/runner/test/archfix-live.test.ts",
+      "tests": 10,
+      "skipped": 10
+    },
+    {
+      "line": 1384,
+      "file": "packages/mcp/test/dede-windows-docker.test.ts",
+      "tests": 3,
+      "skipped": 3
+    },
+    {
+      "line": 1385,
+      "file": "packages/runner/test/sandbox-session-docker.test.ts",
+      "tests": 3,
+      "skipped": 3
+    },
+    {
+      "line": 1391,
+      "file": "packages/runner/test/stress.test.ts",
+      "tests": 1,
+      "skipped": 1
+    },
+    {
+      "line": 1392,
+      "file": "packages/sensors/test/stage11-end-to-end-runner.test.ts",
+      "tests": 2,
+      "skipped": 2
+    }
+  ]
+}

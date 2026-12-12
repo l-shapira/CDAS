@@ -1,0 +1,28 @@
+{
+  "schema": "cdas.treesitter_artifacts.v1",
+  "note": "Hash-locked parser artifacts. repo-intel refuses to parse C++ (cpp.* NOT_PERFORMED) when any hash differs.",
+  "grammar": {
+    "package": "tree-sitter-cpp",
+    "version": "0.23.4",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/tree-sitter-cpp/-/tree-sitter-cpp-0.23.4.tgz",
+    "npm_integrity": "sha512-qR5qUDyhZ5jJ6V8/umiBxokRbe89bCGmcq/dk94wI4kN86qfdV8k0GHIUEKaqWgcu42wKal5E97LKpLeVW8sKw==",
+    "tarball_sha256": "615d152f70e7a6bed8f15a93c3c0c264c40dc71c1b6a1445646fff9439e776bc",
+    "file": "tree-sitter-cpp.wasm",
+    "sha256": "174eb0deb75b2ec7881bcacda9f995648d8e683956e5c2267e69ab6dc503fcbf",
+    "abi": 14,
+    "license_file": "LICENSE",
+    "license_sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+  },
+  "runtime": {
+    "package": "web-tree-sitter",
+    "version": "0.27.1",
+    "license": "MIT",
+    "npm_integrity": "sha512-qtx0VyUyNRHtL3ze7+v0hCKB/sLcAmY7ZAVp/ZK/bCj0yED8ptvNrr7Vd7DwDyKDWN9baqcUx4uaD2r2ql+6IA==",
+    "tarball_sha256": "7346db659eb870a5284242851ab7aedea41d7397b8c7e95ff8d9ec5b5a80270f",
+    "files": {
+      "web-tree-sitter.js": "7c49e3c1d87e24e0bb4c2def909d17154dfde281f5f8280225450090bb4b8110",
+      "web-tree-sitter.wasm": "beca80e44cccbf2299ed4d1e3fa6462a9a6fe818aeebf847547a392227ce4acc"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+package shop.pricing;
+// Pricing RPCs
+service Pricing {
+  rpc Quote (QuoteRequest) returns (QuoteReply);
+  rpc Stream (stream QuoteRequest) returns (stream QuoteReply) { option deprecated = true; }
+}
+message QuoteRequest { string sku = 1; }
+message QuoteReply { string price = 1; }

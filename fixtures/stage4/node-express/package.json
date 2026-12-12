@@ -1,0 +1,8 @@
+{
+  "name": "fixture-node-express",
+  "version": "1.0.0",
+  "main": "src/app.ts",
+  "scripts": { "start": "node dist/app.js", "postinstall": "node -e \"require('fs').writeFileSync('SHOULD_NEVER_RUN','')\"" },
+  "dependencies": { "express": "^4.19.0", "stripe": "^14.0.0", "kafkajs": "^2.2.4", "axios": "^1.7.0" },
+  "devDependencies": { "supertest": "^7.0.0" }
+}

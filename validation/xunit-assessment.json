@@ -1,0 +1,45 @@
+{
+  "schema": "cdas.validation.repository-assessment.v1",
+  "assessment_state": "inconclusive_environment_plan_blocker",
+  "repository": "xunit/xunit",
+  "commit": "223689559ad749755763f225e229560b05a310fc",
+  "source_root": "E:\\temp\\cdas-validation-corpus\\xunit__xunit--499ae28d-faea-419b-9d54-750b664d5098",
+  "source_completeness": {
+    "state": "exact_pin_clean_submodules_verified",
+    "record": "E:\\temp\\cdas-validation-corpus\\submodule-acquisition-xunit-20261211.json",
+    "submodules": [
+      {"path": "src/xunit.v3.assert/Asserts", "commit": "0b068fa7935911d86f82672a7c93b7ae68006ff6"},
+      {"path": "tools/builder/common", "commit": "f774fd34505bac281d38a861908bbd0c20cfed85"},
+      {"path": "tools/media", "commit": "5738b6e86f08e0389c4392b939c20e3eca2d9822"}
+    ]
+  },
+  "ground_truth": {
+    "runtime": {
+      "source": "global.json; .github/workflows/pull-request.yaml; .github/workflows/ci-unsigned.yaml",
+      "global_json": {"version": "11.0.100", "rollForward": "latestMinor"},
+      "ci_sdks": ["8.0.x", "9.0.x", "10.0.x", "11.0.x"],
+      "project_scope": "xUnit v3 supports .NET 8 or later; CI workflow installs SDK matrix including 11"
+    },
+    "build_test_commands": {
+      "state": "not_established",
+      "reason": "No native reference command run; full BUILDING.md procedure remains to be cataloged"
+    }
+  },
+  "cdas": {
+    "preview_record": "E:\\temp\\cdas-validation-evidence\\xunit-cdas-preview\\batch-3b8d6d25-1209-48fb-9fca-b9c70a07f462.json",
+    "preview_state": "discovery_captured",
+    "preview_stages_ms": {"stage0": 32533, "inventory": 42440, "environment_plan": 36952},
+    "environment_plan_identity": "sha256:e6e9479494ba1d9d6706398273a0acb13319d7be86f94fc24815de8b6f02aadf",
+    "environment_units": 66,
+    "units_needs_specification": 65,
+    "units_unsupported_platform": 1,
+    "blocker": "No approved SDK artifact satisfies global.json SDK 11.0.100 with latestMinor roll-forward.",
+    "build_test_executed": false,
+    "commands_executed": 0
+  },
+  "assessment": {
+    "classification": "inconclusive",
+    "finding": false,
+    "reason": "Pinned source is complete and CI independently shows SDK 11 is an intended project environment, but CDAS environment resolution cannot satisfy its root SDK pin. Build/test outcomes and downstream impact are unobserved; do not count as CDAS pass or confirmed failure."
+  }
+}

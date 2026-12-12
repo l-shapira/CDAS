@@ -1,0 +1,2 @@
+{ "files": [], "references": [{ "path": "packages/core" }, { "path": "packages/store" }, { "path": "packages/findings" }, { "path": "packages/sensors" }, { "path": "packages/runner" }, { "path": "packages/adversary" }, { "path": "packages/repo-intel" }, { "path": "packages/requirements" }, { "path": "packages/design" }, { "path": "packages/release" }, { "path": "packages/mcp" }] }
+

@@ -1,0 +1,12 @@
+export * from './types.js';
+export { canonical, digest, digestBytes, relativePath } from './canonical.js';
+export { selectVersion } from './versions.js';
+export { discoveryCoverage } from './coverage.js';
+export { capture } from './capture.js';
+export { plan } from './plan.js';
+export { reconcile } from './reconcile.js';
+export { sanitizer } from './privacy.js';
+export { diagnostics } from './diagnostics.js';
+export { parserFor, workspacePatterns } from './discovery.js';
+export { createDocument, exportBundle, loadBundle, renderMarkdown, prepareDispatch, environmentSchema, validate } from './portable.js';
+export { associateProjects, projectIdentity, CAPABILITIES } from './association.js';

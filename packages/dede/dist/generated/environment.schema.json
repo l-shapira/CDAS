@@ -1,0 +1,4306 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "definitions": {
+        "Digest": {
+            "type": "string"
+        },
+        "Availability": {
+            "type": "string",
+            "enum": [
+                "available",
+                "absent",
+                "denied",
+                "unreadable",
+                "unsupported",
+                "truncated",
+                "conflicting",
+                "unprobed"
+            ]
+        },
+        "SourceReference": {
+            "type": "object",
+            "properties": {
+                "path": {
+                    "type": "string"
+                },
+                "digest": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "key": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "path",
+                "digest",
+                "key"
+            ],
+            "additionalProperties": false
+        },
+        "VersionDeclaration": {
+            "type": "object",
+            "properties": {
+                "constraint": {
+                    "type": "string"
+                },
+                "context": {
+                    "type": "string",
+                    "enum": [
+                        "requirement",
+                        "ci-matrix",
+                        "advisory"
+                    ]
+                },
+                "evidence": {
+                    "$ref": "#/definitions/SourceReference"
+                }
+            },
+            "required": [
+                "constraint",
+                "context",
+                "evidence"
+            ],
+            "additionalProperties": false
+        },
+        "ToolPolicy": {
+            "type": "object",
+            "properties": {
+                "allowed": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "denied": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "required": [
+                "allowed",
+                "denied"
+            ],
+            "additionalProperties": false
+        },
+        "Catalog": {
+            "type": "object",
+            "properties": {
+                "revision": {
+                    "type": "string"
+                },
+                "tools": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2Cstructure-src_types.ts-1220-1282-src_types.ts-1220-1284-src_types.ts-1211-1284-src_types.ts-1197-1285-src_types.ts-1187-1286-src_types.ts-1169-1287-src_types.ts-1113-1289-src_types.ts-0-21290%5B%5D%3E%3E"
+                }
+            },
+            "required": [
+                "revision",
+                "tools"
+            ],
+            "additionalProperties": false
+        },
+        "Readonly<Record<string,structure-src_types.ts-1220-1282-src_types.ts-1220-1284-src_types.ts-1211-1284-src_types.ts-1197-1285-src_types.ts-1187-1286-src_types.ts-1169-1287-src_types.ts-1113-1289-src_types.ts-0-21290[]>>": {
+            "type": "object",
+            "additionalProperties": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "version": {
+                            "type": "string"
+                        },
+                        "testedDefault": {
+                            "type": "boolean"
+                        }
+                    },
+                    "required": [
+                        "version",
+                        "testedDefault"
+                    ],
+                    "additionalProperties": false
+                }
+            }
+        },
+        "Policy": {
+            "type": "object",
+            "properties": {
+                "identity": {
+                    "type": "string"
+                },
+                "tools": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2CToolPolicy%3E%3E"
+                }
+            },
+            "required": [
+                "identity",
+                "tools"
+            ],
+            "additionalProperties": false
+        },
+        "Readonly<Record<string,ToolPolicy>>": {
+            "type": "object",
+            "additionalProperties": {
+                "$ref": "#/definitions/ToolPolicy"
+            }
+        },
+        "VersionInput": {
+            "type": "object",
+            "properties": {
+                "tool": {
+                    "type": "string"
+                },
+                "declarations": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/VersionDeclaration"
+                    }
+                },
+                "userChoice": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "catalog": {
+                    "$ref": "#/definitions/Catalog"
+                },
+                "policy": {
+                    "$ref": "#/definitions/Policy"
+                }
+            },
+            "required": [
+                "tool",
+                "declarations",
+                "userChoice",
+                "catalog",
+                "policy"
+            ],
+            "additionalProperties": false
+        },
+        "VersionSelection": {
+            "type": "object",
+            "properties": {
+                "tool": {
+                    "type": "string"
+                },
+                "declarations": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/VersionDeclaration"
+                    }
+                },
+                "userChoice": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "selected": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "status": {
+                    "type": "string",
+                    "enum": [
+                        "selected",
+                        "policy-rejected",
+                        "unresolved"
+                    ]
+                },
+                "origin": {
+                    "type": [
+                        "string",
+                        "null"
+                    ],
+                    "enum": [
+                        "user",
+                        "repository",
+                        "tested-default",
+                        null
+                    ]
+                },
+                "testedDefault": {
+                    "type": "boolean"
+                },
+                "alternatives": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "mismatches": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "declaration": {
+                                "$ref": "#/definitions/VersionDeclaration"
+                            },
+                            "comparison": {
+                                "type": "string",
+                                "enum": [
+                                    "mismatch",
+                                    "unknown"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "declaration",
+                            "comparison"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "reasons": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "catalogRevision": {
+                    "type": "string"
+                },
+                "policyIdentity": {
+                    "type": "string"
+                },
+                "rulesVersion": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "tool",
+                "declarations",
+                "userChoice",
+                "selected",
+                "status",
+                "origin",
+                "testedDefault",
+                "alternatives",
+                "mismatches",
+                "reasons",
+                "catalogRevision",
+                "policyIdentity",
+                "rulesVersion"
+            ],
+            "additionalProperties": false
+        },
+        "InventoryEntry": {
+            "type": "object",
+            "properties": {
+                "path": {
+                    "type": "string"
+                },
+                "type": {
+                    "type": "string",
+                    "enum": [
+                        "file",
+                        "directory",
+                        "symlink"
+                    ]
+                },
+                "status": {
+                    "$ref": "#/definitions/Availability"
+                },
+                "digest": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/Digest"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "bytes": {
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "path",
+                "type",
+                "status",
+                "digest",
+                "bytes"
+            ],
+            "additionalProperties": false
+        },
+        "Inventory": {
+            "type": "object",
+            "properties": {
+                "rootIdentity": {
+                    "type": "string"
+                },
+                "scopeIdentity": {
+                    "type": "string"
+                },
+                "binding": {
+                    "type": "string"
+                },
+                "entries": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/InventoryEntry"
+                    }
+                },
+                "limits": {
+                    "type": "object",
+                    "properties": {
+                        "maxFiles": {
+                            "type": "number"
+                        },
+                        "maxFileBytes": {
+                            "type": "number"
+                        },
+                        "maxTotalBytes": {
+                            "type": "number"
+                        }
+                    },
+                    "required": [
+                        "maxFiles",
+                        "maxFileBytes",
+                        "maxTotalBytes"
+                    ],
+                    "additionalProperties": false
+                },
+                "git": {
+                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-2805-2899-src_types.ts-2797-2900-src_types.ts-2781-2901-src_types.ts-2497-3007-src_types.ts-0-21290%3E"
+                },
+                "submoduleMetadata": {
+                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-2948-3001-src_types.ts-2948-3003-src_types.ts-2940-3003-src_types.ts-2932-3004-src_types.ts-2901-3005-src_types.ts-2497-3007-src_types.ts-0-21290%5B%5D%3E"
+                }
+            },
+            "required": [
+                "rootIdentity",
+                "scopeIdentity",
+                "binding",
+                "entries",
+                "limits",
+                "git"
+            ],
+            "additionalProperties": false
+        },
+        "Result<structure-src_types.ts-2805-2899-src_types.ts-2797-2900-src_types.ts-2781-2901-src_types.ts-2497-3007-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "revision": {
+                                    "type": "string"
+                                },
+                                "dirty": {
+                                    "type": "boolean"
+                                },
+                                "submodules": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "string"
+                                    }
+                                }
+                            },
+                            "required": [
+                                "revision",
+                                "dirty",
+                                "submodules"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Exclude<Availability,\"available\">": {
+            "type": "string",
+            "enum": [
+                "absent",
+                "denied",
+                "unreadable",
+                "unsupported",
+                "truncated",
+                "conflicting",
+                "unprobed"
+            ]
+        },
+        "Result<structure-src_types.ts-2948-3001-src_types.ts-2948-3003-src_types.ts-2940-3003-src_types.ts-2932-3004-src_types.ts-2901-3005-src_types.ts-2497-3007-src_types.ts-0-21290[]>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "properties": {
+                                    "path": {
+                                        "type": "string"
+                                    },
+                                    "revision": {
+                                        "type": "string"
+                                    }
+                                },
+                                "required": [
+                                    "path",
+                                    "revision"
+                                ],
+                                "additionalProperties": false
+                            }
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "BoundReader": {
+            "type": "object",
+            "properties": {
+                "binding": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "binding"
+            ],
+            "additionalProperties": false
+        },
+        "Diagnostic": {
+            "type": "object",
+            "properties": {
+                "level": {
+                    "type": "string",
+                    "enum": [
+                        "debug",
+                        "info",
+                        "warn",
+                        "error"
+                    ]
+                },
+                "operation": {
+                    "type": "string"
+                },
+                "source": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/Digest"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "project": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "outcome": {
+                    "type": "string"
+                },
+                "correlation": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "level",
+                "operation",
+                "source",
+                "project",
+                "outcome"
+            ],
+            "additionalProperties": false
+        },
+        "Logger": {
+            "type": "object",
+            "additionalProperties": false
+        },
+        "Requirement": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "subject": {
+                    "type": "string"
+                },
+                "domain": {
+                    "type": "string",
+                    "enum": [
+                        "discovery",
+                        "setup"
+                    ]
+                },
+                "applicability": {
+                    "type": "string",
+                    "enum": [
+                        "applicable",
+                        "unknown",
+                        "not-applicable"
+                    ]
+                },
+                "required": {
+                    "type": "boolean"
+                },
+                "disposition": {
+                    "type": "string",
+                    "enum": [
+                        "resolved",
+                        "unresolved",
+                        "unsupported",
+                        "unavailable",
+                        "blocked",
+                        "waived"
+                    ]
+                },
+                "predicate": {
+                    "type": "string"
+                },
+                "evidenceNeeded": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "evidence": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/SourceReference"
+                    }
+                },
+                "severity": {
+                    "type": "string",
+                    "enum": [
+                        "required",
+                        "advisory"
+                    ]
+                },
+                "policy": {
+                    "type": "string"
+                },
+                "owner": {
+                    "type": "string",
+                    "enum": [
+                        "DEDE",
+                        "CDAS"
+                    ]
+                },
+                "prerequisites": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "reason": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "id",
+                "subject",
+                "domain",
+                "applicability",
+                "required",
+                "disposition",
+                "predicate",
+                "evidenceNeeded",
+                "evidence",
+                "severity",
+                "policy",
+                "owner",
+                "prerequisites",
+                "reason"
+            ],
+            "additionalProperties": false
+        },
+        "Coverage": {
+            "type": "object",
+            "properties": {
+                "status": {
+                    "type": "string",
+                    "enum": [
+                        "COMPLETE",
+                        "PARTIAL",
+                        "BLOCKED",
+                        "CANCELLED"
+                    ]
+                },
+                "required": {
+                    "type": "number"
+                },
+                "resolved": {
+                    "type": "number"
+                },
+                "unresolved": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "required": [
+                "status",
+                "required",
+                "resolved",
+                "unresolved"
+            ],
+            "additionalProperties": false
+        },
+        "Dependency": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "relationship": {
+                    "type": "string",
+                    "enum": [
+                        "direct",
+                        "dev",
+                        "peer",
+                        "optional",
+                        "transitive"
+                    ]
+                },
+                "constraint": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "version": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "integrity": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "location": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "evidence": {
+                    "$ref": "#/definitions/SourceReference"
+                },
+                "resolvedSource": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "conditions": {
+                    "type": "object",
+                    "properties": {
+                        "os": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "cpu": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "required": [
+                        "os",
+                        "cpu"
+                    ],
+                    "additionalProperties": false
+                },
+                "nativePrerequisites": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "link": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "edges": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "name": {
+                                "type": "string"
+                            },
+                            "constraint": {
+                                "type": "string"
+                            },
+                            "relationship": {
+                                "type": "string",
+                                "enum": [
+                                    "direct",
+                                    "optional",
+                                    "peer"
+                                ]
+                            },
+                            "target": {
+                                "type": [
+                                    "string",
+                                    "null"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "name",
+                            "constraint",
+                            "relationship",
+                            "target"
+                        ],
+                        "additionalProperties": false
+                    }
+                }
+            },
+            "required": [
+                "name",
+                "relationship",
+                "constraint",
+                "version",
+                "integrity",
+                "location",
+                "evidence"
+            ],
+            "additionalProperties": false
+        },
+        "Command": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                        "kind": {
+                            "type": "string",
+                            "const": "exec"
+                        },
+                        "executable": {
+                            "type": "string"
+                        },
+                        "argv": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "id": {
+                            "type": "string"
+                        },
+                        "purpose": {
+                            "type": "string"
+                        },
+                        "cwd": {
+                            "type": "string"
+                        },
+                        "prerequisites": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "evidence": {
+                            "type": "array",
+                            "items": {
+                                "$ref": "#/definitions/SourceReference"
+                            }
+                        },
+                        "parser": {
+                            "$ref": "#/definitions/Result%3Cstructure-src_types.ts-5219-5352-src_types.ts-5211-5353-src_types.ts-5192-5354-src_types.ts-5021-5356-src_types.ts-5021-5509-src_types.ts-4999-5510-src_types.ts-0-21290%3E"
+                        }
+                    },
+                    "required": [
+                        "argv",
+                        "cwd",
+                        "evidence",
+                        "executable",
+                        "id",
+                        "kind",
+                        "parser",
+                        "prerequisites",
+                        "purpose"
+                    ]
+                },
+                {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                        "kind": {
+                            "type": "string",
+                            "const": "shell"
+                        },
+                        "expression": {
+                            "type": "string"
+                        },
+                        "id": {
+                            "type": "string"
+                        },
+                        "purpose": {
+                            "type": "string"
+                        },
+                        "cwd": {
+                            "type": "string"
+                        },
+                        "prerequisites": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "evidence": {
+                            "type": "array",
+                            "items": {
+                                "$ref": "#/definitions/SourceReference"
+                            }
+                        },
+                        "parser": {
+                            "$ref": "#/definitions/Result%3Cstructure-src_types.ts-5219-5352-src_types.ts-5211-5353-src_types.ts-5192-5354-src_types.ts-5021-5356-src_types.ts-5021-5509-src_types.ts-4999-5510-src_types.ts-0-21290%3E"
+                        }
+                    },
+                    "required": [
+                        "cwd",
+                        "evidence",
+                        "expression",
+                        "id",
+                        "kind",
+                        "parser",
+                        "prerequisites",
+                        "purpose"
+                    ]
+                }
+            ]
+        },
+        "Result<structure-src_types.ts-5219-5352-src_types.ts-5211-5353-src_types.ts-5192-5354-src_types.ts-5021-5356-src_types.ts-5021-5509-src_types.ts-4999-5510-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "id": {
+                                    "type": "string"
+                                },
+                                "version": {
+                                    "type": "string"
+                                },
+                                "format": {
+                                    "type": "string"
+                                },
+                                "configuration": {
+                                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2Cstring%3E%3E"
+                                }
+                            },
+                            "required": [
+                                "id",
+                                "version",
+                                "format"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Readonly<Record<string,string>>": {
+            "type": "object",
+            "additionalProperties": {
+                "type": "string"
+            }
+        },
+        "Project": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "root": {
+                    "type": "string"
+                },
+                "manifest": {
+                    "$ref": "#/definitions/SourceReference"
+                },
+                "languages": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Fact%3Cstring%3E"
+                    }
+                },
+                "runtime": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/VersionDeclaration"
+                    }
+                },
+                "dependencies": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Dependency"
+                    }
+                },
+                "commands": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Command"
+                    }
+                },
+                "lock": {
+                    "$ref": "#/definitions/Result%3CSourceReference%3E"
+                },
+                "workspaces": {
+                    "$ref": "#/definitions/Result%3Cstring%5B%5D%3E"
+                },
+                "details": {
+                    "$ref": "#/definitions/ProjectDetails"
+                }
+            },
+            "required": [
+                "id",
+                "root",
+                "manifest",
+                "languages",
+                "runtime",
+                "dependencies",
+                "commands",
+                "lock",
+                "workspaces"
+            ],
+            "additionalProperties": false
+        },
+        "Fact<string>": {
+            "type": "object",
+            "properties": {
+                "subject": {
+                    "type": "string"
+                },
+                "value": {
+                    "type": "string"
+                },
+                "evidenceClass": {
+                    "type": "string",
+                    "enum": [
+                        "declared",
+                        "observed",
+                        "inferred",
+                        "verified"
+                    ]
+                },
+                "collector": {
+                    "type": "object",
+                    "properties": {
+                        "name": {
+                            "type": "string"
+                        },
+                        "version": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "name",
+                        "version"
+                    ],
+                    "additionalProperties": false
+                },
+                "source": {
+                    "$ref": "#/definitions/SourceReference"
+                },
+                "limitations": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "required": [
+                "subject",
+                "value",
+                "evidenceClass",
+                "collector",
+                "source",
+                "limitations"
+            ],
+            "additionalProperties": false
+        },
+        "Result<SourceReference>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "$ref": "#/definitions/SourceReference"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Result<string[]>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "ProjectDetails": {
+            "type": "object",
+            "properties": {
+                "ecosystem": {
+                    "type": "string"
+                },
+                "dependencySetup": {
+                    "type": "object",
+                    "properties": {
+                        "kind": {
+                            "type": "string",
+                            "const": "none"
+                        },
+                        "ecosystem": {
+                            "type": "string",
+                            "enum": [
+                                "cpp",
+                                "npm"
+                            ]
+                        },
+                        "provider": {
+                            "type": "string"
+                        },
+                        "evidence": {
+                            "type": "array",
+                            "items": {
+                                "$ref": "#/definitions/SourceReference"
+                            }
+                        }
+                    },
+                    "required": [
+                        "kind",
+                        "ecosystem",
+                        "provider",
+                        "evidence"
+                    ],
+                    "additionalProperties": false,
+                    "description": "Required semantics when present. Absence never implies no installation."
+                },
+                "frameworks": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Fact%3Cstring%3E"
+                    }
+                },
+                "entryPoints": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Fact%3Cstring%3E"
+                    }
+                },
+                "files": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "path": {
+                                "type": "string"
+                            },
+                            "classification": {
+                                "type": "string",
+                                "enum": [
+                                    "source",
+                                    "test",
+                                    "vendor",
+                                    "generated"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "path",
+                            "classification"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "changedFiles": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "workspaceRoot": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "relationships": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "project": {
+                                "type": "string"
+                            },
+                            "kind": {
+                                "type": "string",
+                                "enum": [
+                                    "workspace",
+                                    "dependency"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "project",
+                            "kind"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "target": {
+                    "type": "object",
+                    "properties": {
+                        "os": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "cpu": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "required": [
+                        "os",
+                        "cpu"
+                    ],
+                    "additionalProperties": false
+                },
+                "packageManager": {
+                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-6802-6863-src_types.ts-6794-6864-src_types.ts-6767-6865-src_types.ts-5941-7044-src_types.ts-0-21290%3E"
+                },
+                "lockOrigin": {
+                    "type": "string",
+                    "enum": [
+                        "repository",
+                        "cached",
+                        "generated",
+                        "absent"
+                    ]
+                },
+                "services": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/ServiceDeclaration"
+                    }
+                },
+                "components": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/SourceComponent"
+                    }
+                }
+            },
+            "required": [
+                "ecosystem",
+                "frameworks",
+                "entryPoints",
+                "files",
+                "changedFiles",
+                "workspaceRoot",
+                "relationships",
+                "target",
+                "packageManager",
+                "lockOrigin",
+                "services"
+            ],
+            "additionalProperties": false
+        },
+        "Result<structure-src_types.ts-6802-6863-src_types.ts-6794-6864-src_types.ts-6767-6865-src_types.ts-5941-7044-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "name": {
+                                    "type": "string"
+                                },
+                                "constraint": {
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            },
+                            "required": [
+                                "name",
+                                "constraint"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "ServiceDeclaration": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "image": {
+                    "$ref": "#/definitions/Result%3Cstring%3E"
+                },
+                "ports": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "volumes": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "prerequisites": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "health": {
+                    "$ref": "#/definitions/Result%3Cstring%3E"
+                },
+                "evidence": {
+                    "$ref": "#/definitions/SourceReference"
+                }
+            },
+            "required": [
+                "name",
+                "image",
+                "ports",
+                "volumes",
+                "prerequisites",
+                "health",
+                "evidence"
+            ],
+            "additionalProperties": false
+        },
+        "Result<string>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "SourceComponent": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "evidence": {
+                    "$ref": "#/definitions/SourceReference"
+                },
+                "roles": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "role": {
+                                "type": "string",
+                                "enum": [
+                                    "application",
+                                    "library",
+                                    "test",
+                                    "benchmark",
+                                    "harness",
+                                    "tool",
+                                    "generated",
+                                    "unknown"
+                                ]
+                            },
+                            "confidence": {
+                                "type": "string",
+                                "enum": [
+                                    "declaration",
+                                    "indicator"
+                                ]
+                            },
+                            "evidence": {
+                                "$ref": "#/definitions/SourceReference"
+                            }
+                        },
+                        "required": [
+                            "role",
+                            "confidence",
+                            "evidence"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "sources": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "path": {
+                                "type": "string"
+                            },
+                            "status": {
+                                "type": "string",
+                                "enum": [
+                                    "available",
+                                    "missing",
+                                    "generated",
+                                    "unresolved"
+                                ]
+                            },
+                            "evidence": {
+                                "$ref": "#/definitions/SourceReference"
+                            }
+                        },
+                        "required": [
+                            "path",
+                            "status",
+                            "evidence"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "prerequisites": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "scopeDecision": {
+                    "type": "string",
+                    "const": "pending-user-review"
+                },
+                "inclusionReason": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "id",
+                "name",
+                "evidence",
+                "roles",
+                "sources",
+                "prerequisites",
+                "scopeDecision",
+                "inclusionReason"
+            ],
+            "additionalProperties": false
+        },
+        "Profile": {
+            "type": "object",
+            "properties": {
+                "schemaVersion": {
+                    "type": "string"
+                },
+                "rulesVersion": {
+                    "type": "string"
+                },
+                "parserVersions": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2Cstring%3E%3E"
+                },
+                "sourceDigest": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "inventory": {
+                    "$ref": "#/definitions/Inventory"
+                },
+                "projects": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Project"
+                    }
+                },
+                "requirements": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Requirement"
+                    }
+                },
+                "coverage": {
+                    "$ref": "#/definitions/Coverage"
+                },
+                "limitations": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "privacy": {
+                    "$ref": "#/definitions/PrivacyReport"
+                },
+                "host": {
+                    "$ref": "#/definitions/HostSnapshot"
+                },
+                "collectorCoverage": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "name": {
+                                "type": "string"
+                            },
+                            "version": {
+                                "type": "string"
+                            },
+                            "formats": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "required": [
+                            "name",
+                            "version",
+                            "formats"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "declarations": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "kind": {
+                                "type": "string"
+                            },
+                            "context": {
+                                "type": "string",
+                                "enum": [
+                                    "requirement",
+                                    "ci-matrix",
+                                    "advisory"
+                                ]
+                            },
+                            "subject": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            },
+                            "evidenceClass": {
+                                "type": "string",
+                                "enum": [
+                                    "declared",
+                                    "observed",
+                                    "inferred",
+                                    "verified"
+                                ]
+                            },
+                            "collector": {
+                                "type": "object",
+                                "properties": {
+                                    "name": {
+                                        "type": "string"
+                                    },
+                                    "version": {
+                                        "type": "string"
+                                    }
+                                },
+                                "required": [
+                                    "name",
+                                    "version"
+                                ],
+                                "additionalProperties": false
+                            },
+                            "source": {
+                                "$ref": "#/definitions/SourceReference"
+                            },
+                            "limitations": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "required": [
+                            "collector",
+                            "context",
+                            "evidenceClass",
+                            "kind",
+                            "limitations",
+                            "source",
+                            "subject",
+                            "value"
+                        ]
+                    }
+                },
+                "facts": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "kind": {
+                                "type": "string"
+                            },
+                            "subject": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            },
+                            "evidenceClass": {
+                                "type": "string",
+                                "enum": [
+                                    "declared",
+                                    "observed",
+                                    "inferred",
+                                    "verified"
+                                ]
+                            },
+                            "collector": {
+                                "type": "object",
+                                "properties": {
+                                    "name": {
+                                        "type": "string"
+                                    },
+                                    "version": {
+                                        "type": "string"
+                                    }
+                                },
+                                "required": [
+                                    "name",
+                                    "version"
+                                ],
+                                "additionalProperties": false
+                            },
+                            "source": {
+                                "$ref": "#/definitions/SourceReference"
+                            },
+                            "limitations": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "required": [
+                            "collector",
+                            "evidenceClass",
+                            "kind",
+                            "limitations",
+                            "source",
+                            "subject",
+                            "value"
+                        ]
+                    },
+                    "description": "Provenance index for structural runtime/dependency/command fields."
+                },
+                "discovery": {
+                    "$ref": "#/definitions/DiscoveryGraph"
+                }
+            },
+            "required": [
+                "schemaVersion",
+                "rulesVersion",
+                "parserVersions",
+                "sourceDigest",
+                "inventory",
+                "projects",
+                "requirements",
+                "coverage",
+                "limitations"
+            ],
+            "additionalProperties": false
+        },
+        "PrivacyReport": {
+            "type": "object",
+            "properties": {
+                "redacted": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "truncated": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "omitted": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "required": [
+                "redacted",
+                "truncated",
+                "omitted"
+            ],
+            "additionalProperties": false
+        },
+        "HostSnapshot": {
+            "type": "object",
+            "properties": {
+                "provider": {
+                    "type": "string"
+                },
+                "version": {
+                    "type": "string"
+                },
+                "observedAt": {
+                    "type": "string"
+                },
+                "action": {
+                    "type": "string"
+                },
+                "artifact": {
+                    "$ref": "#/definitions/Result%3CArtifactReference%3E"
+                },
+                "properties": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2CResult%3Cstructure-src_types.ts-11470-11545-src_types.ts-11462-11546-src_types.ts-11448-11547-src_types.ts-11438-11548-src_types.ts-11415-11549-src_types.ts-11220-11617-src_types.ts-0-21290%3E%3E%3E"
+                },
+                "environment": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2CResult%3Cstring%3E%3E%3E"
+                }
+            },
+            "required": [
+                "provider",
+                "version",
+                "observedAt",
+                "action",
+                "artifact",
+                "properties",
+                "environment"
+            ],
+            "additionalProperties": false
+        },
+        "Result<ArtifactReference>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "$ref": "#/definitions/ArtifactReference"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "ArtifactReference": {
+            "type": "object",
+            "properties": {
+                "path": {
+                    "type": "string"
+                },
+                "digest": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "bytes": {
+                    "type": "number"
+                },
+                "mediaType": {
+                    "type": "string"
+                },
+                "role": {
+                    "type": "string"
+                },
+                "required": {
+                    "type": "boolean"
+                },
+                "sanitized": {
+                    "type": "boolean"
+                },
+                "completeness": {
+                    "type": "string",
+                    "enum": [
+                        "complete",
+                        "truncated",
+                        "partial"
+                    ]
+                }
+            },
+            "required": [
+                "path",
+                "digest",
+                "bytes",
+                "mediaType",
+                "role",
+                "required",
+                "sanitized",
+                "completeness"
+            ],
+            "additionalProperties": false
+        },
+        "Readonly<Record<string,Result<structure-src_types.ts-11470-11545-src_types.ts-11462-11546-src_types.ts-11448-11547-src_types.ts-11438-11548-src_types.ts-11415-11549-src_types.ts-11220-11617-src_types.ts-0-21290>>>": {
+            "type": "object",
+            "additionalProperties": {
+                "$ref": "#/definitions/Result%3Cstructure-src_types.ts-11470-11545-src_types.ts-11462-11546-src_types.ts-11448-11547-src_types.ts-11438-11548-src_types.ts-11415-11549-src_types.ts-11220-11617-src_types.ts-0-21290%3E"
+            }
+        },
+        "Result<structure-src_types.ts-11470-11545-src_types.ts-11462-11546-src_types.ts-11448-11547-src_types.ts-11438-11548-src_types.ts-11415-11549-src_types.ts-11220-11617-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "value": {
+                                    "type": [
+                                        "string",
+                                        "number",
+                                        "boolean"
+                                    ]
+                                },
+                                "unit": {
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            },
+                            "required": [
+                                "value",
+                                "unit"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Readonly<Record<string,Result<string>>>": {
+            "type": "object",
+            "additionalProperties": {
+                "$ref": "#/definitions/Result%3Cstring%3E"
+            }
+        },
+        "DiscoveryGraph": {
+            "type": "object",
+            "properties": {
+                "version": {
+                    "type": "string",
+                    "const": "1.0.0"
+                },
+                "associations": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/ProjectAssociation"
+                    }
+                },
+                "relationships": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/ProjectRelationship"
+                    }
+                },
+                "containers": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/DiscoveryContainer"
+                    }
+                },
+                "capabilities": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "ecosystem": {
+                                "type": "string"
+                            },
+                            "discovery": {
+                                "type": "string",
+                                "enum": [
+                                    "supported",
+                                    "collector-required",
+                                    "unsupported"
+                                ]
+                            },
+                            "preparation": {
+                                "type": "string",
+                                "enum": [
+                                    "host-required",
+                                    "unsupported"
+                                ]
+                            },
+                            "execution": {
+                                "type": "string",
+                                "enum": [
+                                    "host-required",
+                                    "unsupported"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "ecosystem",
+                            "discovery",
+                            "preparation",
+                            "execution"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "limitations": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "required": [
+                "version",
+                "associations",
+                "relationships",
+                "capabilities",
+                "limitations"
+            ],
+            "additionalProperties": false
+        },
+        "ProjectAssociation": {
+            "type": "object",
+            "properties": {
+                "project": {
+                    "type": "string"
+                },
+                "identity": {
+                    "type": "string"
+                },
+                "manifest": {
+                    "$ref": "#/definitions/SourceReference"
+                },
+                "installProject": {
+                    "$ref": "#/definitions/Result%3Cstring%3E"
+                },
+                "files": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "path": {
+                                "type": "string"
+                            },
+                            "basis": {
+                                "type": "string",
+                                "enum": [
+                                    "directory-fallback",
+                                    "declared-source"
+                                ]
+                            },
+                            "status": {
+                                "type": "string",
+                                "enum": [
+                                    "associated",
+                                    "ambiguous",
+                                    "shared"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "path",
+                            "basis",
+                            "status"
+                        ],
+                        "additionalProperties": false
+                    }
+                }
+            },
+            "required": [
+                "project",
+                "identity",
+                "manifest",
+                "installProject",
+                "files"
+            ],
+            "additionalProperties": false,
+            "description": "Association describes dependency scope, never authorization or exact compiler inputs."
+        },
+        "ProjectRelationship": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "source": {
+                    "type": "string"
+                },
+                "target": {
+                    "type": "string"
+                },
+                "kind": {
+                    "type": "string",
+                    "enum": [
+                        "workspace",
+                        "solution",
+                        "package",
+                        "build",
+                        "artifact",
+                        "service",
+                        "integration-test"
+                    ]
+                },
+                "required": {
+                    "type": "boolean"
+                },
+                "evidence": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/SourceReference"
+                    }
+                },
+                "resolution": {
+                    "$ref": "#/definitions/Result%3Cstring%3E"
+                }
+            },
+            "required": [
+                "id",
+                "source",
+                "target",
+                "kind",
+                "required",
+                "evidence",
+                "resolution"
+            ],
+            "additionalProperties": false
+        },
+        "DiscoveryContainer": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "kind": {
+                    "type": "string",
+                    "const": "solution"
+                },
+                "source": {
+                    "$ref": "#/definitions/SourceReference"
+                },
+                "members": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "target": {
+                                "type": "string"
+                            },
+                            "resolution": {
+                                "$ref": "#/definitions/Result%3Cstring%3E"
+                            }
+                        },
+                        "required": [
+                            "target",
+                            "resolution"
+                        ],
+                        "additionalProperties": false
+                    }
+                }
+            },
+            "required": [
+                "id",
+                "kind",
+                "source",
+                "members"
+            ],
+            "additionalProperties": false
+        },
+        "CollectorResult": {
+            "type": "object",
+            "properties": {
+                "declarations": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "kind": {
+                                "type": "string"
+                            },
+                            "context": {
+                                "type": "string",
+                                "enum": [
+                                    "requirement",
+                                    "ci-matrix",
+                                    "advisory"
+                                ]
+                            },
+                            "subject": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            },
+                            "evidenceClass": {
+                                "type": "string",
+                                "enum": [
+                                    "declared",
+                                    "observed",
+                                    "inferred",
+                                    "verified"
+                                ]
+                            },
+                            "collector": {
+                                "type": "object",
+                                "properties": {
+                                    "name": {
+                                        "type": "string"
+                                    },
+                                    "version": {
+                                        "type": "string"
+                                    }
+                                },
+                                "required": [
+                                    "name",
+                                    "version"
+                                ],
+                                "additionalProperties": false
+                            },
+                            "source": {
+                                "$ref": "#/definitions/SourceReference"
+                            },
+                            "limitations": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "required": [
+                            "collector",
+                            "context",
+                            "evidenceClass",
+                            "kind",
+                            "limitations",
+                            "source",
+                            "subject",
+                            "value"
+                        ]
+                    }
+                },
+                "projects": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Project"
+                    }
+                },
+                "requirements": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Requirement"
+                    }
+                },
+                "limitations": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "handledPaths": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "relationships": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/ProjectRelationship"
+                    }
+                },
+                "containers": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/DiscoveryContainer"
+                    }
+                }
+            },
+            "required": [
+                "projects",
+                "requirements",
+                "limitations",
+                "handledPaths"
+            ],
+            "additionalProperties": false
+        },
+        "ExecutionLimits": {
+            "type": "object",
+            "properties": {
+                "timeoutMs": {
+                    "type": "number"
+                },
+                "memoryBytes": {
+                    "type": "number"
+                },
+                "cpu": {
+                    "type": "number"
+                },
+                "maxOutputBytes": {
+                    "type": "number"
+                },
+                "network": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "restricted",
+                        "allowed"
+                    ]
+                },
+                "maxCommands": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "timeoutMs",
+                "memoryBytes",
+                "cpu",
+                "maxOutputBytes",
+                "network",
+                "maxCommands"
+            ],
+            "additionalProperties": false
+        },
+        "PlanningInputs": {
+            "type": "object",
+            "properties": {
+                "catalog": {
+                    "$ref": "#/definitions/Catalog"
+                },
+                "policy": {
+                    "$ref": "#/definitions/Policy"
+                },
+                "userChoices": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2Cstring%3E%3E"
+                },
+                "capabilities": {
+                    "type": "object",
+                    "properties": {
+                        "identity": {
+                            "type": "string"
+                        },
+                        "tools": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "required": [
+                        "identity",
+                        "tools"
+                    ],
+                    "additionalProperties": false
+                },
+                "execution": {
+                    "$ref": "#/definitions/ExecutionPlanningInputs"
+                },
+                "context": {
+                    "type": "object",
+                    "properties": {
+                        "identity": {
+                            "type": "string"
+                        },
+                        "overlays": {
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "properties": {
+                                    "identity": {
+                                        "type": "string"
+                                    },
+                                    "origin": {
+                                        "type": "string",
+                                        "enum": [
+                                            "cached",
+                                            "generated"
+                                        ]
+                                    },
+                                    "sourceDigest": {
+                                        "$ref": "#/definitions/Digest"
+                                    },
+                                    "path": {
+                                        "type": "string"
+                                    },
+                                    "digest": {
+                                        "$ref": "#/definitions/Digest"
+                                    },
+                                    "artifact": {
+                                        "type": "string"
+                                    }
+                                },
+                                "required": [
+                                    "identity",
+                                    "origin",
+                                    "sourceDigest",
+                                    "path",
+                                    "digest"
+                                ],
+                                "additionalProperties": false
+                            }
+                        },
+                        "exclusions": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "managedToolchains": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "platform": {
+                            "$ref": "#/definitions/Result%3Cstructure-src_types.ts-12297-12351-src_types.ts-12289-12352-src_types.ts-12266-12353-src_types.ts-11925-12915-src_types.ts-11904-12916-src_types.ts-11617-12918-src_types.ts-0-21290%3E"
+                        },
+                        "limits": {
+                            "$ref": "#/definitions/Result%3CExecutionLimits%3E"
+                        },
+                        "approvalRequirements": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "replay": {
+                            "type": "object",
+                            "properties": {
+                                "required": {
+                                    "type": "boolean"
+                                },
+                                "predicates": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "string"
+                                    }
+                                }
+                            },
+                            "required": [
+                                "required",
+                                "predicates"
+                            ],
+                            "additionalProperties": false
+                        },
+                        "hostCommands": {
+                            "type": "object",
+                            "properties": {
+                                "sourceDigest": {
+                                    "$ref": "#/definitions/Digest"
+                                },
+                                "provider": {
+                                    "type": "string"
+                                },
+                                "projects": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "object",
+                                        "properties": {
+                                            "project": {
+                                                "type": "string"
+                                            },
+                                            "commands": {
+                                                "type": "array",
+                                                "items": {
+                                                    "$ref": "#/definitions/Command"
+                                                }
+                                            }
+                                        },
+                                        "required": [
+                                            "project",
+                                            "commands"
+                                        ],
+                                        "additionalProperties": false
+                                    }
+                                }
+                            },
+                            "required": [
+                                "sourceDigest",
+                                "provider",
+                                "projects"
+                            ],
+                            "additionalProperties": false,
+                            "description": "Source-bound CDAS adaptations (offline setup, native paths, generated harnesses). These are instructions, never evidence of successful execution or approval."
+                        }
+                    },
+                    "required": [
+                        "identity",
+                        "overlays",
+                        "exclusions",
+                        "managedToolchains",
+                        "platform",
+                        "limits",
+                        "approvalRequirements",
+                        "replay"
+                    ],
+                    "additionalProperties": false
+                }
+            },
+            "required": [
+                "catalog",
+                "policy",
+                "userChoices",
+                "capabilities"
+            ],
+            "additionalProperties": false
+        },
+        "ExecutionPlanningInputs": {
+            "type": "object",
+            "properties": {
+                "version": {
+                    "type": "string",
+                    "const": "1.0.0"
+                },
+                "sourceDigest": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "provider": {
+                    "type": "string"
+                },
+                "projectChoices": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2CReadonly%3CRecord%3Cstring%2Cstring%3E%3E%3E%3E"
+                },
+                "projects": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "project": {
+                                "type": "string"
+                            },
+                            "libc": {
+                                "type": "string"
+                            },
+                            "abi": {
+                                "type": "string"
+                            },
+                            "isolation": {
+                                "type": "string"
+                            }
+                        },
+                        "required": [
+                            "project",
+                            "libc",
+                            "abi",
+                            "isolation"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "profiles": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "os": {
+                                "type": "string"
+                            },
+                            "architecture": {
+                                "type": "string"
+                            },
+                            "libc": {
+                                "type": "string"
+                            },
+                            "abi": {
+                                "type": "string"
+                            },
+                            "tools": {
+                                "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2Cstring%3E%3E"
+                            }
+                        },
+                        "required": [
+                            "id",
+                            "os",
+                            "architecture",
+                            "libc",
+                            "abi",
+                            "tools"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "requirements": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "project": {
+                                "type": "string"
+                            },
+                            "tool": {
+                                "type": "string"
+                            },
+                            "role": {
+                                "type": "string",
+                                "enum": [
+                                    "runtime",
+                                    "compiler",
+                                    "sdk",
+                                    "package-manager",
+                                    "build-system"
+                                ]
+                            },
+                            "actions": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                },
+                                "description": "Empty means all actions in the project."
+                            },
+                            "declarations": {
+                                "type": "array",
+                                "items": {
+                                    "$ref": "#/definitions/VersionDeclaration"
+                                }
+                            },
+                            "evidence": {
+                                "type": "array",
+                                "items": {
+                                    "$ref": "#/definitions/SourceReference"
+                                }
+                            }
+                        },
+                        "required": [
+                            "project",
+                            "tool",
+                            "role",
+                            "actions",
+                            "declarations",
+                            "evidence"
+                        ],
+                        "additionalProperties": false
+                    }
+                }
+            },
+            "required": [
+                "version",
+                "sourceDigest",
+                "provider",
+                "projectChoices",
+                "projects",
+                "profiles",
+                "requirements"
+            ],
+            "additionalProperties": false,
+            "description": "Required semantics when present; compatibility declarations are not worker observations."
+        },
+        "Readonly<Record<string,Readonly<Record<string,string>>>>": {
+            "type": "object",
+            "additionalProperties": {
+                "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2Cstring%3E%3E"
+            }
+        },
+        "Result<structure-src_types.ts-12297-12351-src_types.ts-12289-12352-src_types.ts-12266-12353-src_types.ts-11925-12915-src_types.ts-11904-12916-src_types.ts-11617-12918-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "os": {
+                                    "type": "string"
+                                },
+                                "architecture": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "os",
+                                "architecture"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Result<ExecutionLimits>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "$ref": "#/definitions/ExecutionLimits"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Recipe": {
+            "type": "object",
+            "properties": {
+                "project": {
+                    "type": "string"
+                },
+                "cwd": {
+                    "type": "string"
+                },
+                "runtime": {
+                    "$ref": "#/definitions/VersionSelection"
+                },
+                "packageManager": {
+                    "type": "string"
+                },
+                "manifest": {
+                    "$ref": "#/definitions/SourceReference"
+                },
+                "lock": {
+                    "$ref": "#/definitions/Result%3CSourceReference%3E"
+                },
+                "lockOrigin": {
+                    "type": "string",
+                    "enum": [
+                        "repository",
+                        "cached",
+                        "generated",
+                        "absent"
+                    ]
+                },
+                "commands": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Command"
+                    }
+                },
+                "unresolved": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "recipeId": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "setupOrder": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "requestedLimits": {
+                    "$ref": "#/definitions/Result%3CExecutionLimits%3E"
+                },
+                "approvalRequirements": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "alternatives": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "required": [
+                "project",
+                "cwd",
+                "runtime",
+                "packageManager",
+                "manifest",
+                "lock",
+                "commands",
+                "unresolved"
+            ],
+            "additionalProperties": false
+        },
+        "Plan": {
+            "type": "object",
+            "properties": {
+                "schemaVersion": {
+                    "type": "string"
+                },
+                "rulesVersion": {
+                    "type": "string"
+                },
+                "sourceDigest": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "environmentId": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "inputs": {
+                    "$ref": "#/definitions/PlanningInputs"
+                },
+                "requirements": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Requirement"
+                    }
+                },
+                "recipes": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Recipe"
+                    }
+                },
+                "cancelled": {
+                    "type": "boolean"
+                },
+                "execution": {
+                    "$ref": "#/definitions/CombinedExecutionPlan"
+                }
+            },
+            "required": [
+                "schemaVersion",
+                "rulesVersion",
+                "sourceDigest",
+                "environmentId",
+                "inputs",
+                "requirements",
+                "recipes",
+                "cancelled"
+            ],
+            "additionalProperties": false
+        },
+        "CombinedExecutionPlan": {
+            "type": "object",
+            "properties": {
+                "version": {
+                    "type": "string",
+                    "const": "1.0.0"
+                },
+                "tools": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/ScopedToolSelection"
+                    }
+                },
+                "groups": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "projects": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "profile": {
+                                "$ref": "#/definitions/Result%3Cstructure-src_types.ts-14394-14592-src_types.ts-14394-14594-src_types.ts-14385-14594-src_types.ts-14364-14595-src_types.ts-13893-14986-src_types.ts-0-21290%3E"
+                            },
+                            "status": {
+                                "type": "string",
+                                "enum": [
+                                    "planned",
+                                    "blocked"
+                                ]
+                            },
+                            "reasons": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "required": [
+                            "id",
+                            "projects",
+                            "profile",
+                            "status",
+                            "reasons"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "actions": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "project": {
+                                "type": "string"
+                            },
+                            "group": {
+                                "type": "string"
+                            },
+                            "command": {
+                                "type": "string"
+                            },
+                            "tools": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "prerequisites": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "status": {
+                                "type": "string",
+                                "enum": [
+                                    "planned",
+                                    "blocked"
+                                ]
+                            },
+                            "reasons": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "required": [
+                            "id",
+                            "project",
+                            "group",
+                            "command",
+                            "tools",
+                            "prerequisites",
+                            "status",
+                            "reasons"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "order": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "unresolved": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "required": [
+                "version",
+                "tools",
+                "groups",
+                "actions",
+                "order",
+                "unresolved"
+            ],
+            "additionalProperties": false
+        },
+        "ScopedToolSelection": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "project": {
+                    "type": "string"
+                },
+                "role": {
+                    "type": "string",
+                    "enum": [
+                        "runtime",
+                        "compiler",
+                        "sdk",
+                        "package-manager",
+                        "build-system"
+                    ]
+                },
+                "actions": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "selection": {
+                    "$ref": "#/definitions/VersionSelection"
+                },
+                "evidence": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/SourceReference"
+                    }
+                }
+            },
+            "required": [
+                "id",
+                "project",
+                "role",
+                "actions",
+                "selection",
+                "evidence"
+            ],
+            "additionalProperties": false
+        },
+        "Result<structure-src_types.ts-14394-14592-src_types.ts-14394-14594-src_types.ts-14385-14594-src_types.ts-14364-14595-src_types.ts-13893-14986-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "id": {
+                                    "type": "string"
+                                },
+                                "os": {
+                                    "type": "string"
+                                },
+                                "architecture": {
+                                    "type": "string"
+                                },
+                                "libc": {
+                                    "type": "string"
+                                },
+                                "abi": {
+                                    "type": "string"
+                                },
+                                "tools": {
+                                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2Cstring%3E%3E"
+                                }
+                            },
+                            "required": [
+                                "id",
+                                "os",
+                                "architecture",
+                                "libc",
+                                "abi",
+                                "tools"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Observation": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "sequence": {
+                    "type": "number"
+                },
+                "sourceDigest": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "scopeIdentity": {
+                    "type": "string"
+                },
+                "policyIdentity": {
+                    "type": "string"
+                },
+                "environmentId": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "recipeId": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "project": {
+                    "type": "string"
+                },
+                "action": {
+                    "type": "string"
+                },
+                "kind": {
+                    "type": "string",
+                    "enum": [
+                        "acquisition",
+                        "installation",
+                        "property",
+                        "execution",
+                        "replay"
+                    ]
+                },
+                "outcome": {
+                    "type": "string",
+                    "enum": [
+                        "succeeded",
+                        "failed",
+                        "cancelled",
+                        "timed-out",
+                        "denied",
+                        "unavailable"
+                    ]
+                },
+                "command": {
+                    "$ref": "#/definitions/Result%3CCommand%3E"
+                },
+                "cwd": {
+                    "type": "string"
+                },
+                "executor": {
+                    "type": "string"
+                },
+                "startedAt": {
+                    "type": "string"
+                },
+                "endedAt": {
+                    "type": "string"
+                },
+                "durationMs": {
+                    "type": "number"
+                },
+                "exitCode": {
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "signal": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "artifacts": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/ArtifactReference"
+                    }
+                },
+                "output": {
+                    "type": "object",
+                    "properties": {
+                        "completeness": {
+                            "type": "string",
+                            "enum": [
+                                "complete",
+                                "partial",
+                                "truncated"
+                            ]
+                        },
+                        "capBytes": {
+                            "type": "number"
+                        },
+                        "capturedBytes": {
+                            "type": "number"
+                        }
+                    },
+                    "required": [
+                        "completeness",
+                        "capBytes",
+                        "capturedBytes"
+                    ],
+                    "additionalProperties": false
+                },
+                "properties": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2CResult%3C(string%7Cnumber%7Cboolean)%3E%3E%3E"
+                },
+                "environment": {
+                    "$ref": "#/definitions/Readonly%3CRecord%3Cstring%2CResult%3Cstring%3E%3E%3E"
+                },
+                "controls": {
+                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-17475-17682-src_types.ts-17467-17683-src_types.ts-17446-17684-src_types.ts-16363-18349-src_types.ts-0-21290%3E"
+                },
+                "acquisition": {
+                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-17716-17874-src_types.ts-17708-17875-src_types.ts-17684-17876-src_types.ts-16363-18349-src_types.ts-0-21290%3E"
+                },
+                "hostResults": {
+                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-17908-18345-src_types.ts-17900-18346-src_types.ts-17876-18347-src_types.ts-16363-18349-src_types.ts-0-21290%3E"
+                }
+            },
+            "required": [
+                "id",
+                "sequence",
+                "sourceDigest",
+                "scopeIdentity",
+                "policyIdentity",
+                "environmentId",
+                "recipeId",
+                "project",
+                "action",
+                "kind",
+                "outcome",
+                "command",
+                "cwd",
+                "executor",
+                "startedAt",
+                "endedAt",
+                "durationMs",
+                "exitCode",
+                "signal",
+                "artifacts",
+                "output",
+                "properties",
+                "environment",
+                "controls",
+                "acquisition",
+                "hostResults"
+            ],
+            "additionalProperties": false
+        },
+        "Result<Command>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "$ref": "#/definitions/Command"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Readonly<Record<string,Result<(string|number|boolean)>>>": {
+            "type": "object",
+            "additionalProperties": {
+                "$ref": "#/definitions/Result%3C(string%7Cnumber%7Cboolean)%3E"
+            }
+        },
+        "Result<(string|number|boolean)>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": [
+                                "string",
+                                "number",
+                                "boolean"
+                            ]
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Result<structure-src_types.ts-17475-17682-src_types.ts-17467-17683-src_types.ts-17446-17684-src_types.ts-16363-18349-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "limits": {
+                                    "$ref": "#/definitions/ExecutionLimits"
+                                },
+                                "platform": {
+                                    "type": "string"
+                                },
+                                "architecture": {
+                                    "type": "string"
+                                },
+                                "user": {
+                                    "type": "string"
+                                },
+                                "isolation": {
+                                    "type": "string"
+                                },
+                                "mounts": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "string"
+                                    }
+                                },
+                                "network": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "limits",
+                                "platform",
+                                "architecture",
+                                "user",
+                                "isolation",
+                                "mounts",
+                                "network"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Result<structure-src_types.ts-17716-17874-src_types.ts-17708-17875-src_types.ts-17684-17876-src_types.ts-16363-18349-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "digest": {
+                                    "$ref": "#/definitions/Digest"
+                                },
+                                "expected": {
+                                    "$ref": "#/definitions/Result%3CDigest%3E"
+                                },
+                                "expectedProvenance": {
+                                    "type": "string"
+                                },
+                                "comparison": {
+                                    "type": "string",
+                                    "enum": [
+                                        "match",
+                                        "mismatch",
+                                        "unavailable"
+                                    ]
+                                }
+                            },
+                            "required": [
+                                "digest",
+                                "expected",
+                                "expectedProvenance",
+                                "comparison"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Result<Digest>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "$ref": "#/definitions/Digest"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Result<structure-src_types.ts-17908-18345-src_types.ts-17900-18346-src_types.ts-17876-18347-src_types.ts-16363-18349-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "authority": {
+                                    "type": "string"
+                                },
+                                "verdict": {
+                                    "type": "string"
+                                },
+                                "discovered": {
+                                    "type": [
+                                        "number",
+                                        "null"
+                                    ]
+                                },
+                                "executed": {
+                                    "type": [
+                                        "number",
+                                        "null"
+                                    ]
+                                },
+                                "passed": {
+                                    "type": [
+                                        "number",
+                                        "null"
+                                    ]
+                                },
+                                "failed": {
+                                    "type": [
+                                        "number",
+                                        "null"
+                                    ]
+                                },
+                                "skipped": {
+                                    "type": [
+                                        "number",
+                                        "null"
+                                    ]
+                                },
+                                "parser": {
+                                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-18155-18229-src_types.ts-18147-18230-src_types.ts-18130-18231-src_types.ts-17908-18345-src_types.ts-17900-18346-src_types.ts-17876-18347-src_types.ts-16363-18349-src_types.ts-0-21290%3E"
+                                },
+                                "complete": {
+                                    "type": "boolean"
+                                },
+                                "individual": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "object",
+                                        "properties": {
+                                            "name": {
+                                                "type": "string"
+                                            },
+                                            "outcome": {
+                                                "type": "string"
+                                            }
+                                        },
+                                        "required": [
+                                            "name",
+                                            "outcome"
+                                        ],
+                                        "additionalProperties": false
+                                    }
+                                }
+                            },
+                            "required": [
+                                "authority",
+                                "verdict",
+                                "discovered",
+                                "executed",
+                                "passed",
+                                "failed",
+                                "skipped",
+                                "parser",
+                                "complete",
+                                "individual"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Result<structure-src_types.ts-18155-18229-src_types.ts-18147-18230-src_types.ts-18130-18231-src_types.ts-17908-18345-src_types.ts-17900-18346-src_types.ts-17876-18347-src_types.ts-16363-18349-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "id": {
+                                    "type": "string"
+                                },
+                                "version": {
+                                    "type": "string"
+                                },
+                                "format": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "id",
+                                "version",
+                                "format"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "Comparison": {
+            "type": "object",
+            "properties": {
+                "requirement": {
+                    "type": "string"
+                },
+                "project": {
+                    "type": "string"
+                },
+                "property": {
+                    "type": "string"
+                },
+                "expected": {
+                    "type": "string"
+                },
+                "observed": {
+                    "$ref": "#/definitions/Result%3Cstring%3E"
+                },
+                "status": {
+                    "type": "string",
+                    "enum": [
+                        "match",
+                        "mismatch",
+                        "unknown"
+                    ]
+                },
+                "observations": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "reason": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "requirement",
+                "project",
+                "property",
+                "expected",
+                "observed",
+                "status",
+                "observations",
+                "reason"
+            ],
+            "additionalProperties": false
+        },
+        "Gap": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "project": {
+                    "type": "string"
+                },
+                "requirement": {
+                    "type": "string"
+                },
+                "owner": {
+                    "type": "string",
+                    "const": "CDAS"
+                },
+                "expected": {
+                    "type": "string"
+                },
+                "observed": {
+                    "$ref": "#/definitions/Result%3Cstring%3E"
+                },
+                "disposition": {
+                    "type": "string",
+                    "enum": [
+                        "open",
+                        "scheduled",
+                        "resolved",
+                        "blocked",
+                        "waived"
+                    ]
+                },
+                "history": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "authority": {
+                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-19009-19064-src_types.ts-19001-19065-src_types.ts-18979-19066-src_types.ts-18660-19109-src_types.ts-0-21290%3E"
+                },
+                "proposals": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "required": [
+                "id",
+                "project",
+                "requirement",
+                "owner",
+                "expected",
+                "observed",
+                "disposition",
+                "history",
+                "authority",
+                "proposals"
+            ],
+            "additionalProperties": false
+        },
+        "Result<structure-src_types.ts-19009-19064-src_types.ts-19001-19065-src_types.ts-18979-19066-src_types.ts-18660-19109-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "authority": {
+                                    "type": "string"
+                                },
+                                "reason": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "authority",
+                                "reason"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "RemedyPolicy": {
+            "type": "object",
+            "properties": {
+                "identity": {
+                    "type": "string"
+                },
+                "remainingActions": {
+                    "type": "number"
+                },
+                "maxAttemptsPerRequirement": {
+                    "type": "number"
+                },
+                "allowTransientRetry": {
+                    "type": "boolean"
+                },
+                "approval": {
+                    "type": "string",
+                    "enum": [
+                        "required",
+                        "denied"
+                    ]
+                }
+            },
+            "required": [
+                "identity",
+                "remainingActions",
+                "maxAttemptsPerRequirement",
+                "allowTransientRetry",
+                "approval"
+            ],
+            "additionalProperties": false
+        },
+        "Attempt": {
+            "type": "object",
+            "properties": {
+                "requirement": {
+                    "type": "string"
+                },
+                "state": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "classification": {
+                    "type": "string",
+                    "enum": [
+                        "transient",
+                        "permanent",
+                        "changed-input"
+                    ]
+                },
+                "action": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "requirement",
+                "state",
+                "classification",
+                "action"
+            ],
+            "additionalProperties": false
+        },
+        "Proposal": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "project": {
+                    "type": "string"
+                },
+                "requirement": {
+                    "type": "string"
+                },
+                "kind": {
+                    "type": "string",
+                    "enum": [
+                        "provision-runtime",
+                        "install-dependencies",
+                        "probe-property",
+                        "transient-rerun"
+                    ]
+                },
+                "recipeId": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "prerequisites": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "state": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "authority": {
+                    "type": "string",
+                    "const": "host-authorization-required"
+                }
+            },
+            "required": [
+                "id",
+                "project",
+                "requirement",
+                "kind",
+                "recipeId",
+                "prerequisites",
+                "state",
+                "authority"
+            ],
+            "additionalProperties": false
+        },
+        "Reconciliation": {
+            "type": "object",
+            "properties": {
+                "observationsDigest": {
+                    "$ref": "#/definitions/Digest"
+                },
+                "observations": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Observation"
+                    }
+                },
+                "comparisons": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Comparison"
+                    }
+                },
+                "gaps": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Gap"
+                    }
+                },
+                "proposals": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Proposal"
+                    }
+                },
+                "ineligible": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "observation": {
+                                "type": "string"
+                            },
+                            "reason": {
+                                "type": "string"
+                            }
+                        },
+                        "required": [
+                            "observation",
+                            "reason"
+                        ],
+                        "additionalProperties": false
+                    }
+                },
+                "limitations": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "cancelled": {
+                    "type": "boolean"
+                },
+                "privacy": {
+                    "$ref": "#/definitions/PrivacyReport"
+                }
+            },
+            "required": [
+                "observationsDigest",
+                "observations",
+                "comparisons",
+                "gaps",
+                "proposals",
+                "ineligible",
+                "limitations",
+                "cancelled",
+                "privacy"
+            ],
+            "additionalProperties": false
+        },
+        "EnvironmentDocument": {
+            "type": "object",
+            "properties": {
+                "schemaVersion": {
+                    "type": "string",
+                    "const": "1.0.0"
+                },
+                "profile": {
+                    "$ref": "#/definitions/Profile"
+                },
+                "plan": {
+                    "$ref": "#/definitions/Plan"
+                },
+                "reconciliation": {
+                    "$ref": "#/definitions/Reconciliation"
+                },
+                "artifacts": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/ArtifactReference"
+                    }
+                },
+                "privacy": {
+                    "$ref": "#/definitions/PrivacyReport"
+                },
+                "signature": {
+                    "$ref": "#/definitions/Result%3Cstructure-src_types.ts-20629-20767-src_types.ts-20621-20768-src_types.ts-20599-20769-src_types.ts-20343-20810-src_types.ts-0-21290%3E"
+                },
+                "loaderInstructions": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "schemaVersion",
+                "profile",
+                "plan",
+                "reconciliation",
+                "artifacts",
+                "privacy",
+                "signature",
+                "loaderInstructions"
+            ],
+            "additionalProperties": false
+        },
+        "Result<structure-src_types.ts-20629-20767-src_types.ts-20621-20768-src_types.ts-20599-20769-src_types.ts-20343-20810-src_types.ts-0-21290>": {
+            "anyOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "type": "string",
+                            "const": "available"
+                        },
+                        "value": {
+                            "type": "object",
+                            "properties": {
+                                "signer": {
+                                    "type": "string"
+                                },
+                                "outcome": {
+                                    "type": "string",
+                                    "enum": [
+                                        "trusted",
+                                        "untrusted",
+                                        "invalid"
+                                    ]
+                                },
+                                "policy": {
+                                    "type": "string"
+                                },
+                                "signedDigest": {
+                                    "$ref": "#/definitions/Digest"
+                                }
+                            },
+                            "required": [
+                                "signer",
+                                "outcome",
+                                "policy",
+                                "signedDigest"
+                            ],
+                            "additionalProperties": false
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "value"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "status": {
+                            "$ref": "#/definitions/Exclude%3CAvailability%2C%22available%22%3E"
+                        },
+                        "reason": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "status",
+                        "reason"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "PortableBundle": {
+            "type": "object",
+            "properties": {
+                "schemaVersion": {
+                    "type": "string",
+                    "const": "1.0.0"
+                },
+                "document": {
+                    "$ref": "#/definitions/EnvironmentDocument"
+                },
+                "documentDigest": {
+                    "$ref": "#/definitions/Digest"
+                }
+            },
+            "required": [
+                "schemaVersion",
+                "document",
+                "documentDigest"
+            ],
+            "additionalProperties": false
+        },
+        "DedeError": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "message": {
+                    "type": "string"
+                },
+                "stack": {
+                    "type": "string"
+                },
+                "code": {
+                    "type": "string",
+                    "enum": [
+                        "INVALID_INPUT",
+                        "BINDING_MISMATCH",
+                        "INTEGRITY_MISMATCH",
+                        "SCHEMA_INVALID",
+                        "ARTIFACT_UNAVAILABLE",
+                        "AUTHORIZATION_REQUIRED",
+                        "UNSUPPORTED_VERSION",
+                        "SIGNATURE_REQUIRED",
+                        "CANCELLED"
+                    ]
+                }
+            },
+            "required": [
+                "code",
+                "message",
+                "name"
+            ],
+            "additionalProperties": false
+        }
+    },
+    "$id": "https://cdas.local/schemas/dede/1.0.0"
+}

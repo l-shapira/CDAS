@@ -1,0 +1,213 @@
+{
+  "schema": "cdas.validation.toolchain-inventory-summary.v1",
+  "operation": "inventory",
+  "server_build_id": "aea66afdee68cb8b",
+  "started_utc": "2026-12-11T01:24:43.597Z",
+  "completed_utc": "2026-12-11T01:27:13.435Z",
+  "inventory_elapsed_ms": 171224,
+  "response_bytes": 17623,
+  "component_count": 22,
+  "completed_components": 13,
+  "failed_components": 9,
+  "components": [
+    {
+      "component_id": "python-3.11-runtime",
+      "state": "completed",
+      "installed_count": "2",
+      "available_count": "4",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "21387"
+    },
+    {
+      "component_id": "python-3.11-builder",
+      "state": "completed",
+      "installed_count": "0",
+      "available_count": "4",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "22706"
+    },
+    {
+      "component_id": "python-3.12-runtime",
+      "state": "completed",
+      "installed_count": "2",
+      "available_count": "4",
+      "selected_version": "3.12.15",
+      "verification": "PASS",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "UPDATE_AVAILABLE",
+      "elapsed_ms": "34690"
+    },
+    {
+      "component_id": "python-3.12-builder",
+      "state": "completed",
+      "installed_count": "0",
+      "available_count": "4",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "19451"
+    },
+    {
+      "component_id": "python-3.13-runtime",
+      "state": "completed",
+      "installed_count": "2",
+      "available_count": "4",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "19446"
+    },
+    {
+      "component_id": "python-3.13-builder",
+      "state": "completed",
+      "installed_count": "0",
+      "available_count": "4",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "16928"
+    },
+    {
+      "component_id": "python-3.14-runtime",
+      "state": "failed",
+      "elapsed_ms": "7798",
+      "error_name": "Error"
+    },
+    {
+      "component_id": "python-3.14-builder",
+      "state": "failed",
+      "elapsed_ms": "1477",
+      "error_name": "Error"
+    },
+    {
+      "component_id": "node-26.12.1",
+      "state": "failed",
+      "elapsed_ms": "1485",
+      "error_name": "Error"
+    },
+    {
+      "component_id": "node-24.22.1",
+      "state": "failed",
+      "elapsed_ms": "1466",
+      "error_name": "Error"
+    },
+    {
+      "component_id": "gcc-14.4.0",
+      "state": "failed",
+      "elapsed_ms": "1273",
+      "error_name": "Error"
+    },
+    {
+      "component_id": "dotnet-sdk-10.0.402-linux",
+      "state": "completed",
+      "installed_count": "1",
+      "available_count": "2",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "1955"
+    },
+    {
+      "component_id": "dotnet-sdk-8.0.426-linux",
+      "state": "completed",
+      "installed_count": "1",
+      "available_count": "2",
+      "selected_version": "8.0.426",
+      "verification": "PASS",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "UPDATE_AVAILABLE",
+      "elapsed_ms": "4333"
+    },
+    {
+      "component_id": "dotnet-sdk-8.0.426-windows-ltsc2019",
+      "state": "completed",
+      "installed_count": "0",
+      "available_count": "1",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "1218"
+    },
+    {
+      "component_id": "dotnet-sdk-10.0.402-windows-ltsc2022",
+      "state": "completed",
+      "installed_count": "0",
+      "available_count": "2",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "2282"
+    },
+    {
+      "component_id": "dotnet-sdk-8.0.426-windows-ltsc2022",
+      "state": "completed",
+      "installed_count": "0",
+      "available_count": "2",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "1800"
+    },
+    {
+      "component_id": "cdas.supply_chain.gitleaks",
+      "state": "failed",
+      "elapsed_ms": "1194",
+      "error_name": "Error"
+    },
+    {
+      "component_id": "cdas.supply_chain.trivy",
+      "state": "failed",
+      "elapsed_ms": "1175",
+      "error_name": "Error"
+    },
+    {
+      "component_id": "cdas.supply_chain.osv_scanner",
+      "state": "completed",
+      "installed_count": "0",
+      "available_count": "1",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "5595"
+    },
+    {
+      "component_id": "cdas.supply_chain.dependency_check",
+      "state": "completed",
+      "installed_count": "0",
+      "available_count": "1",
+      "selected_version": "null",
+      "verification": "NOT_CHECKED",
+      "vulnerability_status": "NOT_CHECKED",
+      "update_status": "NOT_CHECKED",
+      "elapsed_ms": "1108"
+    },
+    {
+      "component_id": "companion-zap",
+      "state": "failed",
+      "elapsed_ms": "1218",
+      "error_name": "Error"
+    },
+    {
+      "component_id": "companion-nuclei",
+      "state": "failed",
+      "elapsed_ms": "1219",
+      "error_name": "Error"
+    }
+  ],
+  "evidence_log": "E:\\temp\\cache\\logs\\2026-12-11.log",
+  "raw_mcp_response": "not retained by collector; structured summary parsed from CDAS run log"
+}

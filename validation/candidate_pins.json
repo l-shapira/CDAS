@@ -1,0 +1,526 @@
+{
+  "status": "candidate_only",
+  "resolved_at_utc": "2026-12-10T16:46:39.783984+00:00",
+  "repositories": [
+    {
+      "family": "python",
+      "repository": "pallets/flask",
+      "url": "https://github.com/pallets/flask.git",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "pallets/click",
+      "url": "https://github.com/pallets/click.git",
+      "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "pallets/jinja",
+      "url": "https://github.com/pallets/jinja.git",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "pallets/werkzeug",
+      "url": "https://github.com/pallets/werkzeug.git",
+      "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "psf/requests",
+      "url": "https://github.com/psf/requests.git",
+      "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "encode/httpx",
+      "url": "https://github.com/encode/httpx.git",
+      "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "pytest-dev/pytest",
+      "url": "https://github.com/pytest-dev/pytest.git",
+      "commit": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic.git",
+      "commit": "5f7bc4174d0e053fc896eea3354e770583961d99",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "tiangolo/fastapi",
+      "url": "https://github.com/tiangolo/fastapi.git",
+      "commit": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "django/django",
+      "url": "https://github.com/django/django.git",
+      "commit": "27c5302811c4141416842c28ab675a35681187b4",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "psf/black",
+      "url": "https://github.com/psf/black.git",
+      "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "python-attrs/attrs",
+      "url": "https://github.com/python-attrs/attrs.git",
+      "commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "python",
+      "repository": "pypa/packaging",
+      "url": "https://github.com/pypa/packaging.git",
+      "commit": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "expressjs/express",
+      "url": "https://github.com/expressjs/express.git",
+      "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "fastify/fastify",
+      "url": "https://github.com/fastify/fastify.git",
+      "commit": "ac21a4c86d3cb750571918ba0fc7f852dbf0e478",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "lodash/lodash",
+      "url": "https://github.com/lodash/lodash.git",
+      "commit": "2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "axios/axios",
+      "url": "https://github.com/axios/axios.git",
+      "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "chalk/chalk",
+      "url": "https://github.com/chalk/chalk.git",
+      "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "commander-js/commander.js",
+      "url": "https://github.com/commander-js/commander.js.git",
+      "commit": null,
+      "exit_code": 128,
+      "error": "remote: Repository not found.\nfatal: repository 'https://github.com/commander-js/commander.js.git/' not found",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "motdotla/dotenv",
+      "url": "https://github.com/motdotla/dotenv.git",
+      "commit": "4c5450405612e4368e0d46d44da01942cf22a707",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "colinhacks/zod",
+      "url": "https://github.com/colinhacks/zod.git",
+      "commit": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "sindresorhus/got",
+      "url": "https://github.com/sindresorhus/got.git",
+      "commit": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "jestjs/jest",
+      "url": "https://github.com/jestjs/jest.git",
+      "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "vitest-dev/vitest",
+      "url": "https://github.com/vitest-dev/vitest.git",
+      "commit": "53f2b9da8f4010887345e13379b3f224ee909d24",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "koa/koa",
+      "url": "https://github.com/koa/koa.git",
+      "commit": null,
+      "exit_code": 128,
+      "error": "remote: Repository not found.\nfatal: repository 'https://github.com/koa/koa.git/' not found",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "node",
+      "repository": "expressjs/cors",
+      "url": "https://github.com/expressjs/cors.git",
+      "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "Humanizr/Humanizer",
+      "url": "https://github.com/Humanizr/Humanizer.git",
+      "commit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "App-vNext/Polly",
+      "url": "https://github.com/App-vNext/Polly.git",
+      "commit": "b10be127a2645fc59655c6df594f8ea1620b5419",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "DapperLib/Dapper",
+      "url": "https://github.com/DapperLib/Dapper.git",
+      "commit": "050288cf5c186af282848fbe760322c25de9a9ae",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "FluentValidation/FluentValidation",
+      "url": "https://github.com/FluentValidation/FluentValidation.git",
+      "commit": "5903fa65863ec66dabf10646b9c09b33130a03e8",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "AutoMapper/AutoMapper",
+      "url": "https://github.com/AutoMapper/AutoMapper.git",
+      "commit": "6fb123e235695267d63355a5871773c206db200b",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "JamesNK/Newtonsoft.Json",
+      "url": "https://github.com/JamesNK/Newtonsoft.Json.git",
+      "commit": "52fa3aef1f2cadcd3a3f874251eddc98d3efbbaa",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "serilog/serilog",
+      "url": "https://github.com/serilog/serilog.git",
+      "commit": "85e3cbadf4efd1e3fcd3516201f06297cc8ac9d6",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "nunit/nunit",
+      "url": "https://github.com/nunit/nunit.git",
+      "commit": "c5efff51c633e71400360f027f8f2232c35aa0bd",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "xunit/xunit",
+      "url": "https://github.com/xunit/xunit.git",
+      "commit": "223689559ad749755763f225e229560b05a310fc",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "dotnet/runtime",
+      "url": "https://github.com/dotnet/runtime.git",
+      "commit": "a136eff423514b6d5009991d0ec4c0ea81ba3a1b",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "dotnet/aspnetcore",
+      "url": "https://github.com/dotnet/aspnetcore.git",
+      "commit": "f5b1c4753df80c9774b04b69ff908e0360a5b223",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "dotnet",
+      "repository": "StackExchange/StackExchange.Redis",
+      "url": "https://github.com/StackExchange/StackExchange.Redis.git",
+      "commit": "8617e93d6ecf5788a5cabaee533fe3d2e0efbf3f",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "fmtlib/fmt",
+      "url": "https://github.com/fmtlib/fmt.git",
+      "commit": "f66293d715a216080032708ff9e725b6d4e5017f",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "gabime/spdlog",
+      "url": "https://github.com/gabime/spdlog.git",
+      "commit": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "catchorg/Catch2",
+      "url": "https://github.com/catchorg/Catch2.git",
+      "commit": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "google/googletest",
+      "url": "https://github.com/google/googletest.git",
+      "commit": "c502cb4da473fc2596097cd49317690171900688",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "nlohmann/json",
+      "url": "https://github.com/nlohmann/json.git",
+      "commit": "0d64be771432e05b25eca119918c666cf8e9aa0e",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "google/benchmark",
+      "url": "https://github.com/google/benchmark.git",
+      "commit": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "neargye/magic_enum",
+      "url": "https://github.com/neargye/magic_enum.git",
+      "commit": "dfb82b30f6e4ed5b7233a9ca026b7c22b284b3b3",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "jarro2783/cxxopts",
+      "url": "https://github.com/jarro2783/cxxopts.git",
+      "commit": "2f6a03ff0449048091804f3f967b2c6c71ae7d40",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "CLIUtils/CLI11",
+      "url": "https://github.com/CLIUtils/CLI11.git",
+      "commit": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "libuv/libuv",
+      "url": "https://github.com/libuv/libuv.git",
+      "commit": "26f0ed0d723770a01cb8057a1f01595e65bd21cc",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "madler/zlib",
+      "url": "https://github.com/madler/zlib.git",
+      "commit": "358aaf67b33c3f87cbf03e6bd988507f896e05f6",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "Cyan4973/xxHash",
+      "url": "https://github.com/Cyan4973/xxHash.git",
+      "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "p-ranav/indicators",
+      "url": "https://github.com/p-ranav/indicators.git",
+      "commit": "3872f37abd90d7557bac5f834bfb45bd6c75259a",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    },
+    {
+      "family": "cpp",
+      "repository": "onqtam/doctest",
+      "url": "https://github.com/onqtam/doctest.git",
+      "commit": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+      "exit_code": 0,
+      "error": "",
+      "ground_truth": "not established",
+      "eligibility": "unverified"
+    }
+  ]
+}
