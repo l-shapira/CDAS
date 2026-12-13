@@ -1,4 +1,5 @@
 # Codebase Deep Analysis System (CDAS)
+For: C# (.Net SDK or ASP.Net), C++, Node.JS/Javascript, Python
 
 CDAS is a code-review tool you connect to an AI assistant. Give it the path to a project and it can inventory the source, explain what the project needs to build and test, and save a report of what it found. Where the environment supports it, CDAS can also run builds and tests with your approval. 
 
